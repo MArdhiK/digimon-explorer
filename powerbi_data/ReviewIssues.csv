@@ -236,10 +236,14 @@ group_not_in_group_dataset,Meicrackmon Vicious Mode,groups,Infected Digimon,http
 group_not_in_group_dataset,Trailmon (Ball),groups,Norimon,https://digimon.fandom.com/wiki/Trailmon_(Ball)
 group_not_in_group_dataset,Veedramon,groups,Ancient Species,https://digimon.fandom.com/wiki/Veedramon
 group_not_in_group_dataset,Vortexdramon,groups,Vortex Warrior,https://digimon.fandom.com/wiki/Vortexdramon
+missing_local_image,Babymon,image,,https://digimon.fandom.com/wiki/Babymon
+missing_local_image,Kuchitamamon,image,,https://digimon.fandom.com/wiki/Kuchitamamon
+missing_local_image,Marumon,image,,https://digimon.fandom.com/wiki/Marumon
 missing_local_image,Navimon,image,,https://digimon.fandom.com/wiki/Navimon
 missing_local_image,PalaPandashou,image,,https://digimon.fandom.com/wiki/PalaPandashou
 missing_local_image,Sakuradamon,image,,https://digimon.fandom.com/wiki/Sakuradamon
 missing_local_image,Shoutmon X10,image,,https://digimon.fandom.com/wiki/Shoutmon_X10
+missing_local_image,Tamamon,image,,https://digimon.fandom.com/wiki/Tamamon
 relationship_compound_participants,Arresterdramon Superior Mode (Brave Snatcher),lateral_forms,Arresterdramon Superior Mode + Brave Snatcher,https://digimon.fandom.com/wiki/Arresterdramon_Superior_Mode_(Brave_Snatcher)
 relationship_conditional_requirement,Imperialdramon Fighter Mode,lateral_next_forms,Imperialdramon Paladin Mode (w/ Omnimon's data),https://digimon.fandom.com/wiki/Imperialdramon_Fighter_Mode
 relationship_conditional_requirement,Titamon,lateral_next_forms,Titamon (Berserk) (w/ Chronomon's power),https://digimon.fandom.com/wiki/Titamon
@@ -706,7 +710,6 @@ relationship_unresolved_name,BioSupinomon,prior_forms,Ivan,https://digimon.fando
 relationship_unresolved_name,BioThunderbirdmon,prior_forms,Kouki Tsubasa,https://digimon.fandom.com/wiki/BioThunderbirdmon
 relationship_unresolved_name,GrandisKuwagamon,prior_forms,Jewelbeemon,https://digimon.fandom.com/wiki/GrandisKuwagamon
 relationship_unresolved_name,MagnaGarurumon,prior_forms,MagnaGarurumon Spirit,https://digimon.fandom.com/wiki/MagnaGarurumon
-relationship_unresolved_name,MetalGreymon (Virus),prior_forms,BlackGreymon,https://digimon.fandom.com/wiki/MetalGreymon_(Virus)
 relationship_unresolved_name,Monzaemon,prior_forms,Seven Evidence of Sin,https://digimon.fandom.com/wiki/Monzaemon
 relationship_unresolved_name,Neptunemon,prior_forms,Whamon (Ultimate),https://digimon.fandom.com/wiki/Neptunemon
 relationship_unresolved_name,Oinkmon,prior_forms,Humans without Matrix Data,https://digimon.fandom.com/wiki/Oinkmon
@@ -1034,6 +1037,8 @@ source_warning,Azulongmon,warnings,"Attack has no description: Raijin-no-Mai (�
 source_warning,Baalmon,warnings,Attack has no description: Leak Information,https://digimon.fandom.com/wiki/Baalmon
 source_warning,Babamon,warnings,Attack has no description: Dark Broom,https://digimon.fandom.com/wiki/Babamon
 source_warning,Babamon,warnings,Attack has no description: Tri Banish,https://digimon.fandom.com/wiki/Babamon
+source_warning,Babymon,warnings,Main infobox image not found.,https://digimon.fandom.com/wiki/Babymon
+source_warning,Babymon,warnings,No attack heading found; check this page manually.,https://digimon.fandom.com/wiki/Babymon
 source_warning,Bagramon,warnings,"Attack has no description: Kyoku Invisible Snake-eyes (極インビジブルスネークアイズ Kyoku Inbijiburu Sunēkuaizu, lit. ""Extreme Invisible Snake-eyes"")",https://digimon.fandom.com/wiki/Bagramon
 source_warning,Bagramon,warnings,Attack has no description: Scarlet Blood-wine,https://digimon.fandom.com/wiki/Bagramon
 source_warning,Bagramon,warnings,Unrecognized content after attack heading: Attacks in Digimon X Arena,https://digimon.fandom.com/wiki/Bagramon
@@ -1227,6 +1232,7 @@ source_warning,Ebonwumon,warnings,"Attack has no description: Kokuhyo (黒雹 Ko
 source_warning,Ebonwumon,warnings,"Attack has no description: Souryūha (双竜波 lit. ""Double-dragon Wave"")",https://digimon.fandom.com/wiki/Ebonwumon
 source_warning,Elecmon,warnings,"Attack has no description: Body Attack (たいあたり Tai Atari, lit. ""Body Blow"")",https://digimon.fandom.com/wiki/Elecmon
 source_warning,Elephantmon,warnings,Attack has no description: Tusk Missile,https://digimon.fandom.com/wiki/Elephantmon
+source_warning,Elfmon,warnings,No attack heading found; check this page manually.,https://digimon.fandom.com/wiki/Elfmon
 source_warning,EmperorGreymon,warnings,Attack has no description: Dragon Crusher,https://digimon.fandom.com/wiki/EmperorGreymon
 source_warning,Enmamon,warnings,Attack has no description: Mirror of Retribution,https://digimon.fandom.com/wiki/Enmamon
 source_warning,Etemon,warnings,Attack has no description: Dark Network △ C,https://digimon.fandom.com/wiki/Etemon
@@ -1277,7 +1283,6 @@ source_warning,Gatomon,warnings,Attack has no description: Power Cat Hammer Slam
 source_warning,Gekomon,warnings,Attack has no description: Frog Jump,https://digimon.fandom.com/wiki/Gekomon
 source_warning,Gekomon,warnings,Attack has no description: Noisy Echo,https://digimon.fandom.com/wiki/Gekomon
 source_warning,Gekomon,warnings,Attack has no description: Tongue Attack (ベロ攻撃 Bero Kougeki),https://digimon.fandom.com/wiki/Gekomon
-source_warning,Gemmon,warnings,No attack heading found; check this page manually.,https://digimon.fandom.com/wiki/Gemmon
 source_warning,Generamon,warnings,Attack has no description: Nova Slash,https://digimon.fandom.com/wiki/Generamon
 source_warning,Geremon,warnings,Attack has no description: Dirty Puddle,https://digimon.fandom.com/wiki/Geremon
 source_warning,Geremon,warnings,Attack has no description: Polka Dots,https://digimon.fandom.com/wiki/Geremon
@@ -1288,6 +1293,7 @@ source_warning,Gesomon,warnings,Attack has no description: Knight's Dome (Squire
 source_warning,Gigadramon,warnings,Attack has no description: Giga Heat,https://digimon.fandom.com/wiki/Gigadramon
 source_warning,Gigadramon,warnings,Attack has no description: Guilty Wind,https://digimon.fandom.com/wiki/Gigadramon
 source_warning,Gigasmon,warnings,Unrecognized content after attack heading: Unison Attacks,https://digimon.fandom.com/wiki/Gigasmon
+source_warning,Ginjiromon,warnings,No attack heading found; check this page manually.,https://digimon.fandom.com/wiki/Ginjiromon
 source_warning,Giromon,warnings,Attack has no description: Chainsaw (Giro Chainsaw),https://digimon.fandom.com/wiki/Giromon
 source_warning,Giromon,warnings,"Attack has no description: Guillo-Chain Saw (分解チェーンソー Bunkai Chainsaw, lit. ""Disassembly Chainsaw"")",https://digimon.fandom.com/wiki/Giromon
 source_warning,Giromon,warnings,Attack has no description: Over Run,https://digimon.fandom.com/wiki/Giromon
@@ -1353,6 +1359,7 @@ source_warning,Hawkmon,warnings,Attack has no description: Hawk Claw (Loop the H
 source_warning,HerculesKabuterimon,warnings,"Attack has no description: Giga Scissor Claw (巨大はさみ Kyodai Hasami, lit. ""Giant Pincers"")",https://digimon.fandom.com/wiki/HerculesKabuterimon
 source_warning,HerculesKabuterimon,warnings,"Attack has no description: Horn Buster II (ホーンバスター改 Horn Buster Kai, lit. ""Horn Buster Revision"")",https://digimon.fandom.com/wiki/HerculesKabuterimon
 source_warning,Hermmon,warnings,No attack heading found; check this page manually.,https://digimon.fandom.com/wiki/Hermmon
+source_warning,HighElfmon,warnings,No attack heading found; check this page manually.,https://digimon.fandom.com/wiki/HighElfmon
 source_warning,Hinukamuy,warnings,No attack heading found; check this page manually.,https://digimon.fandom.com/wiki/Hinukamuy
 source_warning,HippoGryphonmon,warnings,Attack has no description: Sonic Voice,https://digimon.fandom.com/wiki/HippoGryphonmon
 source_warning,HolyDigitamamon,warnings,Attack has no description: Holy Dream,https://digimon.fandom.com/wiki/HolyDigitamamon
@@ -1424,6 +1431,9 @@ source_warning,Kongoumon,warnings,Attack has no description: Vajra,https://digim
 source_warning,Korikakumon,warnings,"Attack has no description: Proton Slam, Avalanche Axes (Plasma Double Tomahawk) A unison attack with Beetlemon; combines the snow-imbued ""Eji"" and ""Oji"" axes with lightning to unleash an electrified snowstorm.",https://digimon.fandom.com/wiki/Korikakumon
 source_warning,Korikakumon,warnings,Unrecognized content after attack heading: Unison Attacks,https://digimon.fandom.com/wiki/Korikakumon
 source_warning,Kotemon,warnings,Attack has no description: Thunder Gauntlet,https://digimon.fandom.com/wiki/Kotemon
+source_warning,Kuchipamon,warnings,No attack heading found; check this page manually.,https://digimon.fandom.com/wiki/Kuchipamon
+source_warning,Kuchitamamon,warnings,Main infobox image not found.,https://digimon.fandom.com/wiki/Kuchitamamon
+source_warning,Kuchitamamon,warnings,No attack heading found; check this page manually.,https://digimon.fandom.com/wiki/Kuchitamamon
 source_warning,Kumbhiramon,warnings,"Attack has no description: Bǎo Chǔ (宝杵? lit. ""Treasure Pestle"")",https://digimon.fandom.com/wiki/Kumbhiramon
 source_warning,Kunemon,warnings,Attack has no description: Fox Tail (Tail Strike),https://digimon.fandom.com/wiki/Kunemon
 source_warning,Kunemon,warnings,Attack has no description: Poison Ride,https://digimon.fandom.com/wiki/Kunemon
@@ -1468,6 +1478,7 @@ source_warning,Majiramon,warnings,"Attack has no description: Bǎo Shǐ (宝矢?
 source_warning,MaloMyotismon,warnings,Attack has no description: Screaming Darkness(Howling Blood) Fires large spheres of black energy from Sodom and Gomorrah.,https://digimon.fandom.com/wiki/MaloMyotismon
 source_warning,Mamemon,warnings,Attack has no description: One-Two Punch (One-Two Rush),https://digimon.fandom.com/wiki/Mamemon
 source_warning,Mamemon,warnings,Attack has no description: Sparkling Blow (Strike Upper),https://digimon.fandom.com/wiki/Mamemon
+source_warning,Mametchimon,warnings,No attack heading found; check this page manually.,https://digimon.fandom.com/wiki/Mametchimon
 source_warning,Manbomon,warnings,Attack has no description: Balloon Bomb,https://digimon.fandom.com/wiki/Manbomon
 source_warning,Manbomon,warnings,Attack has no description: Water Knuckle,https://digimon.fandom.com/wiki/Manbomon
 source_warning,Mantaraymon X,warnings,Attack has no description: Torpedo Ray,https://digimon.fandom.com/wiki/Mantaraymon_X
@@ -1475,6 +1486,9 @@ source_warning,MarineAngemon,warnings,Attack has no description: Extra Smile,htt
 source_warning,MarineAngemon,warnings,Attack has no description: Marine Shot (Marine Squadron),https://digimon.fandom.com/wiki/MarineAngemon
 source_warning,MarineDevimon,warnings,"Attack has no description: Evil Wing (しめつけ Shimetsuke, lit. ""Pressure"")",https://digimon.fandom.com/wiki/MarineDevimon
 source_warning,MarineDevimon,warnings,Attack has no description: Neck Hanging,https://digimon.fandom.com/wiki/MarineDevimon
+source_warning,Marumon,warnings,Main infobox image not found.,https://digimon.fandom.com/wiki/Marumon
+source_warning,Marumon,warnings,No attack heading found; check this page manually.,https://digimon.fandom.com/wiki/Marumon
+source_warning,Maskmon,warnings,No attack heading found; check this page manually.,https://digimon.fandom.com/wiki/Maskmon
 source_warning,MasterV-dramon,warnings,Attack has no description: V-Breath Arrow,https://digimon.fandom.com/wiki/MasterV-dramon
 source_warning,Matadormon,warnings,"Attack has no description: Burudoggu (武舞独繰 lit. ""War-dance of a Single Spin"")",https://digimon.fandom.com/wiki/Matadormon
 source_warning,MegaBlackShoutmon X7,warnings,No attack heading found; check this page manually.,https://digimon.fandom.com/wiki/MegaBlackShoutmon_X7
@@ -1559,6 +1573,7 @@ source_warning,Numemon,warnings,"Attack has no description: Junk Attack (ウン�
 source_warning,Numemon,warnings,"Attack has no description: Yucky Tongue (イヤ～な舌 Iya~ na Shita, lit. ""Unpleasant Togue"") Licks the enemy in a disgusting way.",https://digimon.fandom.com/wiki/Numemon
 source_warning,Nutufushou,warnings,No attack heading found; check this page manually.,https://digimon.fandom.com/wiki/Nutufushou
 source_warning,Nutufushou,warnings,Opening description is empty.,https://digimon.fandom.com/wiki/Nutufushou
+source_warning,Nyoromon,warnings,No attack heading found; check this page manually.,https://digimon.fandom.com/wiki/Nyoromon
 source_warning,OchiMusyamon,warnings,No attack heading found; check this page manually.,https://digimon.fandom.com/wiki/OchiMusyamon
 source_warning,Octomon,warnings,Attack has no description: Octopus Trap (Fujitsumon),https://digimon.fandom.com/wiki/Octomon
 source_warning,Ogremon,warnings,Attack has no description: Faint Punch (Feint Punch),https://digimon.fandom.com/wiki/Ogremon
@@ -1693,7 +1708,6 @@ source_warning,Seahomon,warnings,Attack has no description: Dragon Drop,https://
 source_warning,Seahomon,warnings,Attack has no description: Dragon Noise,https://digimon.fandom.com/wiki/Seahomon
 source_warning,Searchmon,warnings,Attack has no description: Hertz Jamming (Jamming Hertz),https://digimon.fandom.com/wiki/Searchmon
 source_warning,Seasarmon,warnings,Attack has no description: Sharp Claws,https://digimon.fandom.com/wiki/Seasarmon
-source_warning,Sekkamon,warnings,No attack heading found; check this page manually.,https://digimon.fandom.com/wiki/Sekkamon
 source_warning,Seraphimon,warnings,"Attack has no description: Chokkagata Heaven's Kick (直下型ヘウンズキック lit. ""Falling Heaven's Kick"")",https://digimon.fandom.com/wiki/Seraphimon
 source_warning,Seraphimon,warnings,Attack has no description: Heaven's Kick,https://digimon.fandom.com/wiki/Seraphimon
 source_warning,Seraphimon,warnings,"Attack has no description: Kūchū Seven Heavens (空中セブンヘブンズ lit. ""Aerial Seven Heavens"")",https://digimon.fandom.com/wiki/Seraphimon
@@ -1736,6 +1750,7 @@ source_warning,Shurimon,warnings,Attack has no description: Aqua Skim,https://di
 source_warning,Shurimon,warnings,Attack has no description: Jumping Drill (Tendril Jump),https://digimon.fandom.com/wiki/Shurimon
 source_warning,Silphymon,warnings,Attack has no description: Air Field,https://digimon.fandom.com/wiki/Silphymon
 source_warning,Silphymon,warnings,Attack has no description: Dual Sonic Laser,https://digimon.fandom.com/wiki/Silphymon
+source_warning,Silvamon,warnings,No attack heading found; check this page manually.,https://digimon.fandom.com/wiki/Silvamon
 source_warning,Sinduramon,warnings,"Attack has no description: Bǎo Chǔ (宝杵? lit. ""Treasure Pestle"")",https://digimon.fandom.com/wiki/Sinduramon
 source_warning,Sistermon Blanc (Awakened),warnings,Unrecognized content after attack heading: Unison Attacks,https://digimon.fandom.com/wiki/Sistermon_Blanc_(Awakened)
 source_warning,Sistermon Blanc,warnings,Attack has no description: Cross Barbée,https://digimon.fandom.com/wiki/Sistermon_Blanc
@@ -1784,17 +1799,19 @@ source_warning,Tactimon,warnings,Attack has no description: Star Splitter (星�
 source_warning,Takutoumon,warnings,"Attack has no description: Cháoshuǐ Yǒngdòng (潮水涌动? lit. ""Tidal Surge"")",https://digimon.fandom.com/wiki/Takutoumon
 source_warning,Takutoumon,warnings,"Attack has no description: Jūnshén Zhòngquán (军神重拳? lit. ""Martial God Barrage"")",https://digimon.fandom.com/wiki/Takutoumon
 source_warning,TalaPandashou,warnings,No attack heading found; check this page manually.,https://digimon.fandom.com/wiki/TalaPandashou
+source_warning,Tamamon,warnings,Main infobox image not found.,https://digimon.fandom.com/wiki/Tamamon
+source_warning,Tamamon,warnings,No attack heading found; check this page manually.,https://digimon.fandom.com/wiki/Tamamon
 source_warning,Tankmon,warnings,Attack has no description: Machine Gun Arms (Machine Gun Arm),https://digimon.fandom.com/wiki/Tankmon
 source_warning,Tankmon,warnings,Attack has no description: Poison Drive (Hell Drive),https://digimon.fandom.com/wiki/Tankmon
 source_warning,Tankmon,warnings,Attack has no description: Sub Machine Gun (Sub Vulcan),https://digimon.fandom.com/wiki/Tankmon
 source_warning,Taomon,warnings,Unrecognized content after attack heading: Unison Attacks,https://digimon.fandom.com/wiki/Taomon
 source_warning,Tapirmon,warnings,Attack has no description: Deleting Virus (Virus Delete),https://digimon.fandom.com/wiki/Tapirmon
 source_warning,Tapirmon,warnings,Unrecognized content after attack heading: Unison Attacks,https://digimon.fandom.com/wiki/Tapirmon
+source_warning,Tarakomon,warnings,No attack heading found; check this page manually.,https://digimon.fandom.com/wiki/Tarakomon
 source_warning,Technodramon,warnings,Attack has no description: Techno Ball,https://digimon.fandom.com/wiki/Technodramon
 source_warning,Tekkamon,warnings,Attack has no description: Frag Bomb (Fragment Bomb),https://digimon.fandom.com/wiki/Tekkamon
 source_warning,Tekkamon,warnings,Attack has no description: Slamming Skull,https://digimon.fandom.com/wiki/Tekkamon
 source_warning,Tengumon,warnings,"Attack has no description: Sonten Firestorm (尊天大烈風 Sonten Daireppū, lit. ""Sonten Great Gale"") Channels all of its Genriki into its war fan to, with just a single wave, unleash a tornado capable of sweeping up even boulders.",https://digimon.fandom.com/wiki/Tengumon
-source_warning,Tenkomon,warnings,No attack heading found; check this page manually.,https://digimon.fandom.com/wiki/Tenkomon
 source_warning,Tentomon,warnings,Attack has no description: Double Punch (Twice Arm) Slices the enemy with both claws.,https://digimon.fandom.com/wiki/Tentomon
 source_warning,Tentomon,warnings,Attack has no description: Rolling Guard Combo,https://digimon.fandom.com/wiki/Tentomon
 source_warning,Tentomon,warnings,Attack has no description: Super Shocker Slam,https://digimon.fandom.com/wiki/Tentomon
@@ -1903,7 +1920,6 @@ source_warning,Yanmamon,warnings,Attack has no description: Somersault Attack (S
 source_warning,Yasyamon,warnings,Attack has no description: Double Arm Guards,https://digimon.fandom.com/wiki/Yasyamon
 source_warning,Yasyamon,warnings,"Attack has no description: Double Strike (一刀両断 Ittouryoudan, lit. ""Single-stroke Bisection"")",https://digimon.fandom.com/wiki/Yasyamon
 source_warning,Yasyamon,warnings,"Attack has no description: Puppet Master (クグツの術 Kugutsu no Jutsu, lit. ""Puppet Technique"")",https://digimon.fandom.com/wiki/Yasyamon
-source_warning,Yukinamon,warnings,Attack has no description: Ice Beast Caricatures,https://digimon.fandom.com/wiki/Yukinamon
 source_warning,Zephagamon,warnings,Attack has no description: Zephagamon ACE,https://digimon.fandom.com/wiki/Zephagamon
 source_warning,Zephyrmon,warnings,Unrecognized content after attack heading: Unison Attacks,https://digimon.fandom.com/wiki/Zephyrmon
 source_warning,Zhilongshou,warnings,No attack heading found; check this page manually.,https://digimon.fandom.com/wiki/Zhilongshou

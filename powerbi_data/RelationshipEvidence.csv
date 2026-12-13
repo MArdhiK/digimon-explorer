@@ -146,6 +146,8 @@ D10867,lateral_forms,D10207,Cherubimon (Good),matched,https://digimon.fandom.com
 D10867,variation,D10207,Cherubimon (Good),matched,https://digimon.fandom.com/wiki/Cherubimon_(Evil)
 D109188,prior_forms,D109262,Lamiamon,matched,https://digimon.fandom.com/wiki/Medusamon
 D109188,lateral_next_forms,D111710,Styracomon,matched,https://digimon.fandom.com/wiki/Medusamon
+D109190,next_forms,D113617,Liskmon,matched,https://digimon.fandom.com/wiki/Gemmon
+D109190,prior_forms,D3736,Tokomon,matched,https://digimon.fandom.com/wiki/Gemmon
 D109262,prior_forms,D106020,Dimetromon,matched,https://digimon.fandom.com/wiki/Lamiamon
 D109262,next_forms,D109188,Medusamon,matched,https://digimon.fandom.com/wiki/Lamiamon
 D109270,prior_forms,D2971,Calmaramon,matched,https://digimon.fandom.com/wiki/Shagaramon
@@ -224,6 +226,11 @@ D111760,next_forms,D113622,ScourgeChiropmon,matched,https://digimon.fandom.com/w
 D111766,prior_forms,,Haruko Yamada + Shademon,compound_participants,https://digimon.fandom.com/wiki/Shademon_(Haruko_Version)
 D111766,variation,D45007,Shademon (Nene Version),matched,https://digimon.fandom.com/wiki/Shademon_(Haruko_Version)
 D111766,variation,D32820,Shademon,matched,https://digimon.fandom.com/wiki/Shademon_(Haruko_Version)
+D111819,prior_forms,D5489,Renamon,matched,https://digimon.fandom.com/wiki/Tenkomon
+D111819,next_forms,D111820,Sekkamon,matched,https://digimon.fandom.com/wiki/Tenkomon
+D111820,prior_forms,D111819,Tenkomon,matched,https://digimon.fandom.com/wiki/Sekkamon
+D111820,next_forms,D111821,Yukinamon,matched,https://digimon.fandom.com/wiki/Sekkamon
+D111821,prior_forms,D111820,Sekkamon,matched,https://digimon.fandom.com/wiki/Yukinamon
 D111822,prior_forms,D109907,Gekkomon,matched,https://digimon.fandom.com/wiki/Armalizamon
 D111822,next_forms,D113422,Monarchlizamon,matched,https://digimon.fandom.com/wiki/Armalizamon
 D111960,prior_forms,,Metatromon + Dalphomon,fusion_recipe_matched,https://digimon.fandom.com/wiki/ExMaquinamon
@@ -245,6 +252,9 @@ D113422,next_forms,D113497,Atratusmon,matched,https://digimon.fandom.com/wiki/Mo
 D113497,next_forms,,Volvemon (w/ Albatusmon),conditional_requirement,https://digimon.fandom.com/wiki/Atratusmon
 D113497,variation,D115028,Albatusmon,matched,https://digimon.fandom.com/wiki/Atratusmon
 D113497,prior_forms,D113422,Monarchlizamon,matched,https://digimon.fandom.com/wiki/Atratusmon
+D113617,prior_forms,D109190,Gemmon,matched,https://digimon.fandom.com/wiki/Liskmon
+D113617,next_forms,D115641,Reptilimon,matched,https://digimon.fandom.com/wiki/Liskmon
+D113619,prior_forms,D115641,Reptilimon,matched,https://digimon.fandom.com/wiki/Rubeusdramon
 D113622,prior_forms,D111760,NightChiropmon,matched,https://digimon.fandom.com/wiki/ScourgeChiropmon
 D113622,next_forms,D115132,Nosferamon,matched,https://digimon.fandom.com/wiki/ScourgeChiropmon
 D113902,next_forms,D115135,Artiomon,matched,https://digimon.fandom.com/wiki/Bearcatmon
@@ -275,6 +285,8 @@ D115289,prior_forms,D115256,Suzumon,matched,https://digimon.fandom.com/wiki/Seki
 D115290,next_forms,D3698,DarkTyrannomon,matched,https://digimon.fandom.com/wiki/Rootmon
 D115290,next_forms,D115291,Ficusmon,matched,https://digimon.fandom.com/wiki/Rootmon
 D115291,prior_forms,D115290,Rootmon,matched,https://digimon.fandom.com/wiki/Ficusmon
+D115641,prior_forms,D113617,Liskmon,matched,https://digimon.fandom.com/wiki/Reptilimon
+D115641,next_forms,D113619,Rubeusdramon,matched,https://digimon.fandom.com/wiki/Reptilimon
 D13381,variation,D7981,Agumon (2006 anime),matched,https://digimon.fandom.com/wiki/SnowAgumon_(2006_anime)
 D13381,variation,D10319,Agumon (Black) (2006 anime),matched,https://digimon.fandom.com/wiki/SnowAgumon_(2006_anime)
 D13381,variation,D3530,SnowAgumon,matched,https://digimon.fandom.com/wiki/SnowAgumon_(2006_anime)
@@ -2665,6 +2677,7 @@ D3734,next_forms,D3591,Rapidmon (Armor),matched,https://digimon.fandom.com/wiki/
 D3734,next_forms,D3144,Rapidmon,matched,https://digimon.fandom.com/wiki/Gargomon
 D3734,prior_forms,D5491,Terriermon,matched,https://digimon.fandom.com/wiki/Gargomon
 D3736,next_forms,D3445,Coronamon,matched,https://digimon.fandom.com/wiki/Tokomon
+D3736,next_forms,D109190,Gemmon,matched,https://digimon.fandom.com/wiki/Tokomon
 D3736,next_forms,D3700,Kokatorimon,matched,https://digimon.fandom.com/wiki/Tokomon
 D3736,next_forms,D3411,Muchomon,matched,https://digimon.fandom.com/wiki/Tokomon
 D3736,next_forms,D3940,Parrotmon,matched,https://digimon.fandom.com/wiki/Tokomon
@@ -3868,6 +3881,7 @@ D5489,prior_forms,D3708,Dodomon,matched,https://digimon.fandom.com/wiki/Renamon
 D5489,next_forms,D3729,Kyubimon,matched,https://digimon.fandom.com/wiki/Renamon
 D5489,prior_forms,D5900,Puttimon,matched,https://digimon.fandom.com/wiki/Renamon
 D5489,variation,D80871,Renamon X,matched,https://digimon.fandom.com/wiki/Renamon
+D5489,next_forms,D111819,Tenkomon,matched,https://digimon.fandom.com/wiki/Renamon
 D5489,prior_forms,D3629,Viximon,matched,https://digimon.fandom.com/wiki/Renamon
 D5489,next_forms,D3556,Youkomon,matched,https://digimon.fandom.com/wiki/Renamon
 D5490,next_forms,D3761,Kabuterimon,matched,https://digimon.fandom.com/wiki/Tentomon
@@ -4342,11 +4356,11 @@ D7033,prior_forms,D3788,Airdramon,matched,https://digimon.fandom.com/wiki/MetalG
 D7033,next_forms,D3897,BlackWarGreymon,matched,https://digimon.fandom.com/wiki/MetalGreymon_(Virus)
 D7033,next_forms,D73847,BlitzGreymon,matched,https://digimon.fandom.com/wiki/MetalGreymon_(Virus)
 D7033,variation,D6285,Death MetalGreymon,matched,https://digimon.fandom.com/wiki/MetalGreymon_(Virus)
+D7033,prior_forms,D2955,Greymon (Blue),matched,https://digimon.fandom.com/wiki/MetalGreymon_(Virus)
 D7033,prior_forms,D2906,Greymon,matched,https://digimon.fandom.com/wiki/MetalGreymon_(Virus)
 D7033,variation,D23077,MetalGreymon (2010 anime),matched,https://digimon.fandom.com/wiki/MetalGreymon_(Virus)
 D7033,variation,D7034,MetalGreymon (Vaccine),matched,https://digimon.fandom.com/wiki/MetalGreymon_(Virus)
 D7033,variation,D113371,"MetalGreymon (Virus) ""G"" Erosion Mode",matched,https://digimon.fandom.com/wiki/MetalGreymon_(Virus)
-D7033,prior_forms,,BlackGreymon,unresolved_name,https://digimon.fandom.com/wiki/MetalGreymon_(Virus)
 D7033,variation,,MetalGreymon X (Virus),unresolved_name,https://digimon.fandom.com/wiki/MetalGreymon_(Virus)
 D7034,next_forms,,Omnimon (w/ WereGarurumon),conditional_requirement,https://digimon.fandom.com/wiki/MetalGreymon_(Vaccine)
 D7034,next_forms,D1456,AncientGreymon,matched,https://digimon.fandom.com/wiki/MetalGreymon_(Vaccine)

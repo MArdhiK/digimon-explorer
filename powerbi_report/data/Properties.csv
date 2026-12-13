@@ -642,6 +642,12 @@ D113422,Attribute,Data
 D113497,Level,Mega
 D113497,Type,Mutant
 D113497,Attribute,Data
+D113617,Level,Champion
+D113617,Type,Bird Dragon
+D113617,Attribute,Vaccine
+D113619,Level,Mega
+D113619,Type,Dragon Warrior
+D113619,Attribute,Vaccine
 D113622,Level,Ultimate
 D113622,Type,Machine
 D113622,Attribute,Virus
@@ -696,6 +702,28 @@ D115290,Attribute,None
 D115291,Level,Champion
 D115291,Type,Parasite
 D115291,Attribute,Virus
+D115641,Level,Ultimate
+D115641,Type,Dragon Warrior
+D115641,Attribute,Vaccine
+D115694,Level,Champion
+D115695,Level,Champion
+D115696,Level,Champion
+D115697,Level,Champion
+D115698,Level,Champion
+D115699,Level,Champion
+D115700,Level,Fresh
+D115701,Level,In-Training
+D115702,Level,Rookie
+D115703,Level,Rookie
+D115713,Level,Champion
+D115713,Type,Fairy
+D115713,Attribute,Vaccine
+D115714,Level,Ultimate
+D115714,Type,Fairy
+D115714,Attribute,Vaccine
+D115715,Level,Mega
+D115715,Type,Vegetation
+D115715,Attribute,Vaccine
 D13368,Level,None
 D13368,Type,None
 D13368,Type,Shellfish

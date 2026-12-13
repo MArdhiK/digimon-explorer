@@ -32,6 +32,7 @@ Lamiamon,Dimetromon
 Invisimon,Oblivimon
 Proganomon,Landramon
 Pyramidimon,Proganomon
+Liskmon,Gemmon
 Medusamon,Lamiamon
 MockingBirdmon,Mulemon
 Metatromon,MockingBirdmon
@@ -56,15 +57,19 @@ Fangmon,Hyemon
 Callismon,GreatGrizzlymon
 Titamon + SkullBaluchimon,Titamon + SkullBaluchimon
 ScourgeChiropmon,NightChiropmon
+Sekkamon,Tenkomon
+Yukinamon,Sekkamon
 Monarchlizamon,Armalizamon
 Azhdarmon,Rhamphomon
 Atratusmon,Monarchlizamon
+Reptilimon,Liskmon
 Nosferamon,ScourgeChiropmon
 Artiomon,Bearcatmon
 Albatusmon,HeliosBoamon
 Sekiryumon,Suzumon
 Ficusmon,Rootmon
 DarkTyrannomon,Rootmon
+Rubeusdramon,Reptilimon
 Peckmon,Falcomon (2006 anime)
 Armageddemon,Kuramon
 Tsumemon,Kuramon
@@ -641,6 +646,7 @@ Sakuyamon,Taomon
 PolarBearmon,Frigimon
 Rapidmon,Gargomon
 Rapidmon (Armor),Gargomon
+Gemmon,Tokomon
 Muchomon,Tokomon
 Coronamon,Tokomon
 Kokatorimon,Tokomon
@@ -958,6 +964,7 @@ Wendigomon,Lopmon
 Sunflowmon,Palmon
 Togemon,Palmon
 Woodmon,Palmon
+Tenkomon,Renamon
 Youkomon,Renamon
 Kyubimon,Renamon
 Kabuterimon,Tentomon

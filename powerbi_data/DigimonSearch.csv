@@ -148,6 +148,7 @@ Baalmon,D23536,Baalmon,canonical
 Babamon,D2115,Babamon,canonical
 Baboongamon,D87413,Baboongamon,canonical
 Babydmon,D1824,Babydmon,canonical
+Babymon,D115700,Babymon,canonical
 Bacchusmon (Deisui Mode),D63624,Bacchusmon (Deisui Mode),canonical
 Bacchusmon,D59079,Bacchusmon,canonical
 Bagramon,D22439,Bagramon,canonical
@@ -605,6 +606,7 @@ Elecmon (Violet),D3372,Elecmon (Violet),canonical
 Elecmon,D3771,Elecmon,canonical
 Elephamon,D3396,Elephantmon,alias
 Elephantmon,D3396,Elephantmon,canonical
+Elfmon,D115713,Elfmon,canonical
 Elizamon,D105772,Elizamon,canonical
 KaiserGreymon,D3741,EmperorGreymon,alias
 EmperorGreymon,D3741,EmperorGreymon,canonical
@@ -756,6 +758,7 @@ GigaWaruMonzaemon,D30309,GigaWaruMonzaemon,canonical
 Gigadramon,D4042,Gigadramon,canonical
 Gigasmon,D3041,Gigasmon,canonical
 Gigimon,D3520,Gigimon,canonical
+Ginjiromon,D115695,Ginjiromon,canonical
 Ginkakumon Promote,D40445,Ginkakumon Promote,canonical
 Ginkakumon,D39899,Ginkakumon,canonical
 Ginryumon,D3487,Ginryumon,canonical
@@ -885,6 +888,7 @@ Hi-VisionMonitamon,D29374,Hi-VisionMonitamon,canonical
 HiAndromon,D3958,HiAndromon,canonical
 HiMugendramon,D26753,HiMachineDramon,alias
 HiMachineDramon,D26753,HiMachineDramon,canonical
+HighElfmon,D115714,HighElfmon,canonical
 Hinukamuy,D57873,Hinukamuy,canonical
 Hippogriffomon,D4032,HippoGryphonmon,alias
 HippoGryphonmon,D4032,HippoGryphonmon,canonical
@@ -1042,6 +1046,8 @@ Korikakumon,D6170,Korikakumon,canonical
 Koromon,D1882,Koromon,canonical
 Kotemon,D1511,Kotemon,canonical
 Kozenimon,D39861,Kozenimon,canonical
+Kuchipamon,D115697,Kuchipamon,canonical
+Kuchitamamon,D115703,Kuchitamamon,canonical
 Kudamon (2006 anime),D15416,Kudamon (2006 anime),canonical
 Kudamon,D5396,Kudamon,canonical
 Chackmon,D1515,Kumamon,alias
@@ -1102,6 +1108,7 @@ Lillymon X,D3310,Lillymon X,canonical
 Lilimon,D3806,Lillymon,alias
 Lillymon,D3806,Lillymon,canonical
 Liollmon,D3600,Liollmon,canonical
+Liskmon,D113617,Liskmon,canonical
 LoaderLiomon,D3872,LoaderLiomon,canonical
 Wolfmon,D3648,Lobomon,alias
 Lobomon,D3648,Lobomon,canonical
@@ -1173,6 +1180,7 @@ MameTyramon,D4092,MameTyramon,canonical
 Mamemon (X-Antibody),D3315,Mamemon X,alias
 Mamemon X,D3315,Mamemon X,canonical
 Mamemon,D4050,Mamemon,canonical
+Mametchimon,D115694,Mametchimon,canonical
 Mammon (X-Antibody),D3316,Mammothmon X,alias
 Mammothmon X,D3316,Mammothmon X,canonical
 Mammon,D4052,Mammothmon,alias
@@ -1194,6 +1202,8 @@ MarineChimairamon,D87427,MarineChimairamon,canonical
 MarinDevimon,D1989,MarineDevimon,alias
 MarineDevimon,D1989,MarineDevimon,canonical
 Marsmon,D3457,Marsmon,canonical
+Marumon,D115701,Marumon,canonical
+Maskmon,D115696,Maskmon,canonical
 Mastemon,D65469,Mastemon,canonical
 Master,D100358,Master,canonical
 MasterBlimpmon,D110660,MasterBlimpmon,canonical
@@ -1381,6 +1391,7 @@ Nutufushou,D113816,Nutufushou,canonical
 Nyabootmon,D109938,Nyabootmon,canonical
 Nyaromon,D3686,Nyaromon,canonical
 Nyokimon,D3653,Nyokimon,canonical
+Nyoromon,D115698,Nyoromon,canonical
 Oblivimon,D106188,Oblivimon,canonical
 Oboromon,D99747,Oboromon,canonical
 OchiMusyamon,D26285,OchiMusyamon,canonical
@@ -1612,6 +1623,7 @@ Rene,D65541,Rene,canonical
 Reppamon,D3573,Reppamon,canonical
 Raptordramon,D3501,Reptiledramon,alias
 Reptiledramon,D3501,Reptiledramon,canonical
+Reptilimon,D115641,Reptilimon,canonical
 Reverse Weddinmon,D28850,Reverse Weddinmon,canonical
 Rhamphomon,D111961,Rhamphomon,canonical
 Raihimon,D18843,Rhihimon,alias
@@ -1636,6 +1648,7 @@ Rosemon Burst Mode,D3352,Rosemon Burst Mode,canonical
 Rosemon (X-Antibody),D3353,Rosemon X,alias
 Rosemon X,D3353,Rosemon X,canonical
 Rosemon,D1462,Rosemon,canonical
+Rubeusdramon,D113619,Rubeusdramon,canonical
 Runnermon,D91334,Runnermon,canonical
 Rurimon,D91900,Rurimon,canonical
 RustTyranomon,D86683,RustTyranomon,canonical
@@ -1773,6 +1786,7 @@ Shoutmon,D20965,Shoutmon,canonical
 Shroudmon,D93052,Shroudmon,canonical
 Shurimon,D3695,Shurimon,canonical
 Silphymon,D3784,Silphymon,canonical
+Silvamon,D115715,Silvamon,canonical
 Sinduramon,D3593,Sinduramon,canonical
 Sirenmon,D54178,Sirenmon,canonical
 Siriusmon,D101444,Siriusmon,canonical
@@ -1871,6 +1885,7 @@ Takutoumon Wrath Mode,D104489,Takutoumon Wrath Mode,canonical
 Takutoumon,D104010,Takutoumon,canonical
 TǎlāPāndáshòu,D83978,TalaPandashou,alias
 TalaPandashou,D83978,TalaPandashou,canonical
+Tamamon,D115702,Tamamon,canonical
 Tanemon,D3627,Tanemon,canonical
 Tankdramon,D4030,Tankdramon,canonical
 Tankmon,D3532,Tankmon,canonical
@@ -1880,6 +1895,7 @@ Taotiemon,D111583,Taotiemon,canonical
 Taowumon,D111639,Taowumon,canonical
 Bakumon,D3797,Tapirmon,alias
 Tapirmon,D3797,Tapirmon,canonical
+Tarakomon,D115699,Tarakomon,canonical
 Targetmon,D34874,Targetmon,canonical
 Technodramon,D4231,Technodramon,canonical
 Tekkamon,D4093,Tekkamon,canonical

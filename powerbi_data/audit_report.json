@@ -1,35 +1,31 @@
 {
   "cache_sha256": {
-    "full_output/cache": "d38515f58d563b47fbc676e315fb56b48b7983cd24784aa50c1df247b8b9b7ae",
-    "groups_output/cache": "c8799b4800884565653a0604e321ab158af5ebc3fd0222031a9a457947c69c8d"
+    "full_output/cache": "4447785609a9d00a8f3733b5c3ac4f964d8abcd3966430a25325faf77d9ad144",
+    "groups_output/cache": "b7f131253cee7a1226253a831d0d5111395fc50d90dea123cdc78adf4cfd2aed"
   },
   "dataset_version": {
     "baseline": false,
-    "change_count": 1,
-    "current_version": "b910d0eeed929b0527caea332c6119458b14e8a87a84a7cd12a0cf574bb077f1",
-    "previous_version": "e016383eadbd2b3aa81859f7ab9199553af690f211dc15169549af008c1de7c0"
+    "change_count": 2179,
+    "current_version": "07142afb04c22cb7b839e45c573620a314f2babedc1a4c48ad91c31f8f1fe4ca",
+    "previous_version": "b910d0eeed929b0527caea332c6119458b14e8a87a84a7cd12a0cf574bb077f1"
   },
   "fusion_status_counts": {
     "matched": 407,
     "requirements_need_review": 68,
     "unresolved_participant_or_result": 161
   },
-  "image_assets": {
-    "missing_source": 47,
-    "png_verified_hosting_required": 1624
-  },
+  "image_assets": {},
   "input_rows": {
     "digifuse_recipes": 463,
     "groups": 72,
-    "species": 1589
+    "species": 1605
   },
   "input_sha256": {
     "data_corrections.csv": "ec566ac14e9b49a4c77e6900cb1e96c74be3dbe8790981eb8a5f2bf606f4d40b",
-    "digifuse_output/recipes.json": "cacf5c2b88d45d629ebf70bea146f364554adb2a8e687d0d23220c96bb67ea44",
-    "full_output/records.json": "4f4412daaeb290b344cc02c75c9ef493104c322239793098da9e389ddc52d4d5",
-    "groups_output/group_records.json": "182bf966f95779cec24617c4a2b72bf536b33752d72a9c99dd5682fb1fc1de61",
-    "groups_output/members.csv": "dc58ecaf00bbac8f8a1800aa62e307911fb5d448b56339e1c384a6841779b724",
-    "powerbi_assets/manifest.csv": "95f4731790882e6362c56abd353d5941690be6eafd01cd3e7301eeb2be45ce9d"
+    "digifuse_output/recipes.json": "0e7c44f91db952ba92952a41b6fe9ba8c968428f30fe41cfdddf7ba9c3166144",
+    "full_output/records.json": "beb21352ca6cf531ed479a2b5e3b59f1022b658b8eb6cfd913899a28a590e58e",
+    "groups_output/group_records.json": "2433f4b789584728b11cf331b27da4ba7dbe6ac7e33a9faad9e53facc63398a3",
+    "groups_output/members.csv": "8cb0e5b81e1ba9c09b894429726985b3c9bb2fe73be8dd7a34d1a5855f5be19c"
   },
   "issue_counts": {
     "ambiguous_alias": 63,
@@ -44,39 +40,39 @@
     "group_member_unlinked_name_needs_review": 25,
     "group_not_in_group_dataset": 10,
     "missing_description": 1,
-    "missing_local_image": 4,
+    "missing_local_image": 8,
     "relationship_compound_participants": 146,
     "relationship_conditional_requirement": 231,
     "relationship_non_species_reference": 164,
-    "relationship_unresolved_name": 47,
-    "source_warning": 933
+    "relationship_unresolved_name": 46,
+    "source_warning": 946
   },
   "output_rows": {
     "Alias": 535,
     "AliasEvidence": 534,
     "AppliedCorrection": 1,
     "ConditionalEvolution": 219,
-    "DatasetChanges": 1,
-    "Digimon": 1589,
-    "DigimonAttack": 5078,
-    "DigimonGroup": 3315,
-    "DigimonProperty": 8142,
-    "DigimonSearch": 2124,
+    "DatasetChanges": 2179,
+    "Digimon": 1605,
+    "DigimonAttack": 5094,
+    "DigimonGroup": 3314,
+    "DigimonProperty": 8170,
+    "DigimonSearch": 2140,
     "DigimonVariation": 1469,
-    "Digivolution": 1142,
+    "Digivolution": 1149,
     "EvolutionContextReview": 12,
     "EvolutionCycleEdge": 1,
-    "EvolutionPath": 5207,
+    "EvolutionPath": 5230,
     "FusionIngredient": 2173,
     "FusionPair": 256,
     "FusionPairEvidence": 508,
     "FusionRecipe": 636,
     "Group": 82,
-    "ImageAsset": 1671,
-    "RelationshipEvidence": 4845,
-    "ReverseEvolution": 1142,
+    "ImageAsset": 0,
+    "RelationshipEvidence": 4859,
+    "ReverseEvolution": 1149,
     "ReverseFusion": 1131,
-    "ReviewIssues": 1918,
+    "ReviewIssues": 1934,
     "SampleValidation": 8
   },
   "paths": {
@@ -87,7 +83,7 @@
     "termination_counts": {
       "cycle_blocked": 1,
       "depth_limit": 46,
-      "leaf": 5160
+      "leaf": 5183
     }
   },
   "sample_validation": {
@@ -95,16 +91,10 @@
   },
   "source_reports": {
     "digifuse_output/report.json": [],
-    "full_output/field_report.json": [
-      {
-        "error": "No species infobox found; refusing to create an empty row.",
-        "page": "Trailmon",
-        "stage": "article"
-      }
-    ],
+    "full_output/field_report.json": [],
     "groups_output/group_report.json": []
   },
-  "unique_evolution_edges": 1142,
+  "unique_evolution_edges": 1149,
   "unique_fusion_pairs": 256,
   "validation": {
     "foreign_keys_valid": true,
