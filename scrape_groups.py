@@ -6,6 +6,8 @@ The species CSV is read for comparison only; it is never changed.
 
 from __future__ import annotations
 
+from incremental_wiki import check_pages, save_stats
+
 import argparse
 import csv
 import hashlib
@@ -276,7 +278,7 @@ def extract_members(root: Tag, group_name: str, warnings: list[str]) -> list[dic
 class GroupClient(WikiClient):
     def group_pages(self) -> list[dict]:
         path = self.cache / "groups_category.json"
-        if path.exists():
+        if path.exists() and not self.incremental:
             return json.loads(path.read_text(encoding="utf-8"))
         rows, continuation = [], {}
         while True:
@@ -463,6 +465,7 @@ def main() -> int:
     parser.add_argument("--output", type=Path, default=Path("groups_output"))
     parser.add_argument("--limit", type=int, help="Only the first N group entries (default: all).")
     parser.add_argument("--offline", action="store_true", help="Reuse cached API responses and images only.")
+    parser.add_argument("--incremental", action="store_true")
     parser.add_argument("--delay", type=float, default=1.5)
     args = parser.parse_args()
     if not args.species_csv.exists():
@@ -475,13 +478,18 @@ def main() -> int:
     category_ids = {p["pageid"] for p in category}
     if not category:
         parser.error("The species category cache is required beside the CSV at cache/category.json.")
-    client = GroupClient(args.output, args.delay, args.offline)
+    client = GroupClient(args.output, args.delay, args.offline, args.incremental)
+    if args.incremental:
+        # Redirects/membership resolution are inexpensive batched metadata, not article downloads.
+        (client.cache / "resolved_titles.json").unlink(missing_ok=True)
     records, errors, resolved = [], [], {}
     requested = 0
     try:
         pages = [p for p in client.group_pages() if p["ns"] == 0]
         pages = pages[:args.limit] if args.limit else pages
         requested = len(pages)
+        if args.incremental:
+            check_pages(client, [p["title"] for p in pages])
         resolved_groups = client.resolve([p["title"] for p in pages])
         for index, page in enumerate(pages, 1):
             title = page["title"]
@@ -514,6 +522,8 @@ def main() -> int:
         report = export_groups(records, resolved, species_names, species_ids, category_ids,
                                args.output, args.species_csv, errors, requested)
         client.session.close()
+        if args.incremental:
+            save_stats(client)
     print(f"Saved {len(records)} groups and {report['downloaded_images']} images to {args.output}.")
     print(f"Unmatched membership entries: {report['unmatched_entries']}; see missing_members.csv.")
     print(f"Errors: {len(errors)}; see group_report.json.")

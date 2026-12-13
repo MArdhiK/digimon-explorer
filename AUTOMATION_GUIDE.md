@@ -12,18 +12,18 @@ Repositori GitHub: https://github.com/MArdhiK/digimon-explorer.
 Penjadwal cloud belum diaktifkan. Jangan menganggap
 otomatisasi sudah berjalan sebelum uji cloud pertama berhasil.
 
-Snapshot mentah yang sekarang tersimpan mencatat satu kegagalan artikel
-`Trailmon`: tidak ditemukan species infobox. Pembaruan live akan mencoba
-mengambil ulang halaman itu. Jika struktur tersebut tetap sama, kita perlu
-meninjau cakupan/parser halaman tersebut sebelum run dapat dipublikasikan.
-Jangan menghapus error secara massal untuk meloloskan pipeline.
+Halaman umum `Trailmon` tidak memiliki species infobox pada snapshot tersimpan.
+Scraper mencatatnya di `skipped_pages` dan tetap menyertakan spesies Trailmon
+individual. Pengecualian ini hanya berlaku untuk halaman tepat `Trailmon` dengan
+error tanpa infobox; bila halaman memperoleh infobox, ia akan diproses biasa.
+Halaman lain yang tidak dapat diparsing tetap menghentikan publikasi.
 Koreksi QC001 di `data_corrections.csv` juga mengunci revisi Monzaemon;
 jika sumber berubah, tinjau bukti dan perbarui aturan sebelum menjalankan ulang.
 
 ## 1. Periksa hasil lokal
 
 ```powershell
-.\.venv\Scripts\python.exe -m unittest test_refresh_dataset -v
+.\.venv\Scripts\python.exe -m unittest test_refresh_dataset test_incremental_wiki -v
 # Latihan offline, tidak mengganti dataset aktif:
 .\.venv\Scripts\python.exe -u refresh_dataset.py --from-snapshot
 ```
@@ -41,8 +41,22 @@ Run live (mengambil seluruh sumber, dapat berlangsung lama):
 .\.venv\Scripts\python.exe -u refresh_dataset.py --publish
 ```
 
-Setiap run memakai folder mentah baru, sehingga kategori, artikel, dan gambar
-tidak memakai cache lama. Pipeline menghentikan publikasi jika scraper gagal,
+Secara default, setiap run memulihkan `scraper_state/snapshot.zip` ke folder kerja
+terpisah. Daftar kategori selalu diambil ulang. Metadata artikel diperiksa per
+40 judul melalui API: page ID, revisi, dan `touched` dibandingkan dengan snapshot.
+Hanya isi artikel baru/berubah yang diunduh; record spesies, HTML, dan preview lama digunakan ulang
+untuk artikel yang tidak berubah. Grup dan chart DigiFuse mengikuti aturan sama.
+Daftar chart ditemukan ulang dari halaman indeks; redirect ke anggota grup
+diperiksa ulang lewat metadata berkelompok. Semua tabel Power BI tetap dibangun
+ulang secara lokal dari gabungan data lengkap.
+
+Snapshot awal dibuat dari data yang sudah dimiliki, bukan scraping penuh baru.
+Pemeriksaan pertama memakai revisi dalam HTML tersimpan dan mulai mencatat
+`touched`; pemeriksaan selanjutnya juga mendeteksi invalidasi template melalui
+nilai tersebut. Penggantian berkas gambar pada URL yang sama tanpa perubahan
+metadata artikel belum diperiksa terpisah. Gambar pada URL baru diunduh otomatis.
+
+Pipeline menghentikan publikasi jika scraper gagal,
 aturan koreksi kedaluwarsa, pembuatan thumbnail gagal, struktur CSV report berubah,
 atau ID spesies lama menghilang. Penambahan spesies dan perubahan isi didukung;
 perubahan struktur sumber/laporan memerlukan peninjauan. Tidak ada pipeline
@@ -54,6 +68,23 @@ di tabel Digimon disimpan relatif terhadap akar proyek agar perubahan folder
 runner tidak dihitung sebagai perubahan data pada setiap run.
 Run pertama setelah perubahan ini dapat mencatat banyak perubahan `image_path`
 karena migrasi dari path absolut lama ke path relatif; itu bukan Digimon baru.
+
+Snapshot menyimpan preview kecil, bukan gambar sumber resolusi penuh. Setelah
+validasi berhasil, snapshot dan dataset di-commit bersama agar run berikutnya
+menggunakan baseline yang sama. Snapshot dibatasi 95 MiB; jika terlampaui,
+publikasi dihentikan agar paket dapat dipecah terlebih dahulu.
+
+Untuk membuat baseline awal dari raw data lokal (sudah dilakukan pada proyek ini):
+
+```powershell
+.\.venv\Scripts\python.exe scraper_state.py --seed
+```
+
+Untuk audit yang memang memerlukan unduhan ulang seluruh sumber:
+
+```powershell
+.\.venv\Scripts\python.exe -u refresh_dataset.py --full
+```
 
 ## 2. Buat repositori dan unggah proyek
 
@@ -74,8 +105,8 @@ git push -u origin main
 
 Periksa daftar sebelum commit. Lewati inisialisasi dan penambahan remote jika sudah dilakukan.
 `.gitignore` menyertakan PBIX v5 dan mengecualikan versi lama, backup,
-virtual environment, raw cache, gambar resolusi penuh, dan pengaturan Desktop.
-Dataset siap pakai tetap disertakan; thumbnail sudah berada di CSV report.
+virtual environment, folder raw cache terpisah, gambar resolusi penuh, dan pengaturan Desktop.
+Dataset siap pakai dan snapshot terkompresi tetap disertakan; thumbnail sudah berada di CSV report.
 Appmon tidak menjadi input laporan Digimon ini dan tidak dijalankan pipeline.
 Persyaratan GitHub untuk file besar:
 https://docs.github.com/en/repositories/working-with-files/managing-large-files
@@ -86,6 +117,11 @@ https://docs.github.com/en/repositories/working-with-files/managing-large-files
 2. Tunggu sampai langkah scraping, validasi, dan commit selesai.
 3. Periksa commit baru dan `refresh_summary.json` untuk waktu, versi, dan perubahan.
 4. Jika gagal, periksa log Actions dan artifact `refresh-diagnostics`.
+
+Bagian `scraping` pada ringkasan mencatat jumlah permintaan metadata, artikel
+tetap sama, daftar baru/berubah, serta jumlah unduhan artikel dan gambar untuk
+setiap sumber. Run pertama dapat lebih lama bila banyak revisi berubah sejak
+snapshot awal. Hindari memulai run baru selama run lama masih berjalan.
 
 Workflow memerlukan izin `contents: write`. Kebijakan organisasi atau proteksi
 branch dapat memblokir push bot; jika itu terjadi, sesuaikan alur publikasi dengan

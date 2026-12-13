@@ -17,15 +17,19 @@ not scrape Fandom when a viewer opens or refreshes it.
 
 ## Dataset updates
 
-The **Refresh Digimon dataset** GitHub Actions workflow can fetch fresh source
-pages, prepare the datasets, validate them, and commit the results. A Cloudflare
+The **Refresh Digimon dataset** GitHub Actions workflow checks the latest article
+list and page metadata in batches, downloads only new or changed articles, then
+prepares, validates, and commits the complete dataset. Unchanged articles and
+image previews come from the versioned `scraper_state/snapshot.zip` baseline.
+A Cloudflare
 scheduler example triggers this workflow every June and December once deployed.
 **The cloud schedule is not yet active.** See the automation guide for setup,
 known source issues, and how to check a run's outcome.
 
-Raw scraping caches, full-resolution images, local backups, and older PBIX
-versions are excluded from this repository. Prepared datasets and the latest
-PBIX are included. Source data and artwork come from the linked wiki pages;
+Uncompressed scraping folders, full-resolution images, local backups, and older
+PBIX versions are excluded from this repository. The compressed baseline contains
+public wiki snapshots and small image previews for incremental runs. Prepared
+datasets and the latest PBIX are included. Source data and artwork come from the linked wiki pages;
 this is an independent portfolio project.
 
 ## Scraper instructions

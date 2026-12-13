@@ -9,6 +9,7 @@ import tempfile
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
+from scraper_state import ARCHIVE, FOLDERS, pack, restore
 
 ROOT = Path(__file__).resolve().parent
 
@@ -45,10 +46,10 @@ def validate_report_data(candidate, current):
         raise ValueError("Portrait exceeds Power BI cell limit")
 
 
-def run(root, *, snapshot=False, publish=False):
+def run(root, *, snapshot=False, publish=False, full=False):
     runs = root / ".refresh-runs"
     runs.mkdir(exist_ok=True)
-    # Retain failed workspaces for diagnosis. No prior output is used as a web cache.
+    # Work only in a disposable copy; replace the baseline after successful validation.
     stage = Path(tempfile.mkdtemp(prefix="run-", dir=runs))
     print("Workspace:", stage, flush=True)
     for source in root.glob("*.py"):
@@ -61,12 +62,21 @@ def run(root, *, snapshot=False, publish=False):
         subprocess.run([sys.executable, "-X", "utf8", *args], cwd=stage, check=True)
 
     if snapshot:
-        for folder in ("full_output", "groups_output", "digifuse_output"):
-            shutil.copytree(root / folder, stage / folder)
+        if (root / ARCHIVE).is_file():
+            restore(stage, root / ARCHIVE)
+            command("scrape_digimon.py", "--all", "--offline", "--output", "full_output")
+            command("scrape_groups.py", "--offline")
+            command("scrape_digifuse.py", "--offline")
+        else:
+            for folder in FOLDERS:
+                shutil.copytree(root / folder, stage / folder)
     else:
-        command("scrape_digimon.py", "--all", "--output", "full_output")
-        command("scrape_groups.py")
-        command("scrape_digifuse.py")
+        if not full:
+            restore(stage, root / ARCHIVE)
+        options = [] if full else ["--incremental"]
+        command("scrape_digimon.py", "--all", "--output", "full_output", *options)
+        command("scrape_groups.py", *options)
+        command("scrape_digifuse.py", *options)
 
     for filename, error_key in (
         ("full_output/field_report.json", "errors"),
@@ -82,10 +92,10 @@ def run(root, *, snapshot=False, publish=False):
     # DigiFuse's CLI also rejects parser warnings in a live run.
     command("prepare_powerbi.py")
     command("build_powerbi_report.py", "--data-only")
-    return finish(root, stage, snapshot=snapshot, publish=publish)
+    return finish(root, stage, snapshot=snapshot, publish=publish, full=full)
 
 
-def finish(root, stage, *, snapshot, publish):
+def finish(root, stage, *, snapshot, publish, full=False):
     """Validate prepared files before publishing; also usable for offline diagnosis."""
     audit = json.loads((stage / "powerbi_data/audit_report.json").read_text())
     if not audit["validation"] or not all(audit["validation"].values()):
@@ -98,20 +108,26 @@ def finish(root, stage, *, snapshot, publish):
         raise ValueError(f"{len(before - after)} existing species disappeared; review the source before publishing")
     summary = {
         "completed_at_utc": datetime.now(timezone.utc).isoformat(),
-        "source_mode": "saved_snapshot" if snapshot else "fresh_scrape",
+        "source_mode": "saved_snapshot" if snapshot else "full_scrape" if full else "incremental",
         "species": len(after), "added_species": sorted(after - before),
         "changes": dict(Counter(r["change_type"] for r in rows(stage / "powerbi_data/DatasetChanges.csv"))),
         "dataset_version": audit["dataset_version"],
         "pbix_updated": False,
+        "scraping": {folder: json.loads((stage / folder / "incremental_report.json").read_text(encoding="utf-8"))
+                     for folder in FOLDERS if not snapshot and (stage / folder / "incremental_report.json").exists()},
     }
     (stage / "refresh_summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     if publish:
+        # Pack before copying any published outputs, so archive failures are safe.
+        pack(stage, stage / ARCHIVE)
         # GitHub publishes all files together in one commit after this command succeeds.
         for folder in ("powerbi_data", "powerbi_report/data"):
             shutil.copytree(stage / folder, root / folder, dirs_exist_ok=True)
         for name in ("data_build_summary.json",):
             shutil.copy2(stage / "powerbi_report" / name, root / "powerbi_report" / name)
         shutil.copy2(stage / "refresh_summary.json", root / "refresh_summary.json")
+        (root / ARCHIVE).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(stage / ARCHIVE, root / ARCHIVE)
     print(json.dumps(summary, indent=2), flush=True)
     print("Published locally." if publish else "Validation complete; current dataset unchanged.")
     return stage
@@ -121,5 +137,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--from-snapshot", action="store_true", help="Offline rehearsal using saved raw inputs")
     parser.add_argument("--publish", action="store_true", help="Copy validated results into the project")
+    parser.add_argument("--full", action="store_true", help="Explicit full scrape instead of the default incremental update")
     args = parser.parse_args()
-    run(ROOT, snapshot=args.from_snapshot, publish=args.publish)
+    if args.full and args.from_snapshot:
+        parser.error("--full cannot be combined with --from-snapshot")
+    run(ROOT, snapshot=args.from_snapshot, publish=args.publish, full=args.full)

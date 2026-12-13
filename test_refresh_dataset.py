@@ -58,7 +58,7 @@ class RefreshValidationTests(unittest.TestCase):
         published.mkdir()
         sentinel = published / "Digimon.csv"
         sentinel.write_text("existing dataset\n")
-        with patch("refresh_dataset.subprocess.run", side_effect=subprocess.CalledProcessError(1, "scraper")):
+        with patch("refresh_dataset.restore"), patch("refresh_dataset.subprocess.run", side_effect=subprocess.CalledProcessError(1, "scraper")):
             with self.assertRaises(subprocess.CalledProcessError):
                 run(root, publish=True)
         self.assertEqual(sentinel.read_text(), "existing dataset\n")

@@ -296,14 +296,19 @@ def build(data_only=False):
             picture = cached_portraits[r["digimon_id"]]
         elif image_path.exists():
             with Image.open(image_path) as image:
-                image.thumbnail((160, 160), Image.Resampling.LANCZOS)
-                background = Image.new("RGB", image.size, "#F1F4F8")
-                if image.mode == "RGBA":
-                    background.paste(image, mask=image.getchannel("A"))
+                if data_only and image.format == "JPEG" and max(image.size) <= 160:
+                    # State previews already contain report JPEGs. Preserve bytes
+                    # to prevent repeated lossy compression and needless CSV diffs.
+                    stream = io.BytesIO(image_path.read_bytes())
                 else:
-                    background.paste(image.convert("RGB"))
-                stream = io.BytesIO()
-                background.save(stream, format="JPEG", quality=76, optimize=True)
+                    image.thumbnail((160, 160), Image.Resampling.LANCZOS)
+                    background = Image.new("RGB", image.size, "#F1F4F8")
+                    if image.mode == "RGBA":
+                        background.paste(image, mask=image.getchannel("A"))
+                    else:
+                        background.paste(image.convert("RGB"))
+                    stream = io.BytesIO()
+                    background.save(stream, format="JPEG", quality=76, optimize=True)
                 picture = "data:image/jpeg;base64," + base64.b64encode(stream.getvalue()).decode()
                 if len(picture) > 32000:
                     raise ValueError("Image exceeds Power BI text cell budget: " + r["name"])

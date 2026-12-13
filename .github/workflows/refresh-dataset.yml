@@ -25,7 +25,7 @@ jobs:
       - name: Install dependencies
         run: python -m pip install -r requirements.txt
       - name: Check pipeline safeguards
-        run: python -m unittest test_refresh_dataset -v
+        run: python -m unittest test_refresh_dataset test_incremental_wiki -v
       - name: Scrape, prepare, and validate
         run: python -u refresh_dataset.py --publish
       - name: Commit validated dataset
@@ -34,7 +34,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add powerbi_data powerbi_report/data powerbi_report/data_build_summary.json refresh_summary.json
+          git add powerbi_data powerbi_report/data powerbi_report/data_build_summary.json refresh_summary.json scraper_state/snapshot.zip
           if ! git diff --cached --quiet; then
             git commit -m 'data: refresh Digimon dataset from Fandom'
             git push origin "HEAD:$TARGET_BRANCH"
@@ -52,3 +52,4 @@ jobs:
             .refresh-runs/*/digifuse_output/report.json
             .refresh-runs/*/powerbi_data/audit_report.json
             .refresh-runs/*/refresh_summary.json
+            .refresh-runs/*/*_output/incremental_report.json

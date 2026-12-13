@@ -23,6 +23,7 @@ from pathlib import Path
 from urllib.parse import quote, unquote, urljoin, urlparse
 
 import requests
+from incremental_wiki import check_pages, save_stats
 from bs4 import BeautifulSoup, NavigableString, Tag
 
 BASE_URL = "https://digimon.fandom.com"
@@ -258,12 +259,18 @@ def apply_trailmon_description(record: dict, parent_article: dict) -> bool:
 class WikiClient:
     """Sequential requests, disk caching, and bounded backoff for the public API."""
 
-    def __init__(self, output: Path, delay: float, offline: bool = False):
+    def __init__(self, output: Path, delay: float, offline: bool = False, incremental: bool = False):
         self.output = output
         self.cache = output / "cache"
         self.cache.mkdir(parents=True, exist_ok=True)
         self.delay = delay
         self.offline = offline
+        self.incremental = incremental
+        self.checked_pages = set()
+        self.incremental_stats = dict(metadata_requests=0, unchanged=0, new_or_changed=[],
+                                      articles_downloaded=0, images_downloaded=0, records_reused=0)
+        if incremental and offline:
+            raise ValueError("Incremental checks require network access")
         self.last_request = 0.0
         self.session = requests.Session()
         self.session.headers.update({"User-Agent": USER_AGENT})
@@ -298,7 +305,7 @@ class WikiClient:
 
     def category_pages(self) -> list[dict]:
         cache_path = self.cache / "category.json"
-        if cache_path.exists():
+        if cache_path.exists() and not self.incremental:
             return json.loads(cache_path.read_text(encoding="utf-8"))
         pages, continuation = [], {}
         while True:
@@ -312,11 +319,14 @@ class WikiClient:
         return pages
 
     def article(self, title: str) -> dict:
+        if self.incremental:
+            check_pages(self, [title])
         digest = hashlib.sha256(title.encode("utf-8")).hexdigest()[:20]
         cache_path = self.cache / (digest + ".json")
         if cache_path.exists():
             return json.loads(cache_path.read_text(encoding="utf-8"))
         result = self.api(action="parse", page=title, prop="text|revid", redirects=1)["parse"]
+        self.incremental_stats["articles_downloaded"] += 1
         cache_path.write_text(json.dumps(result, ensure_ascii=False), encoding="utf-8")
         return result
 
@@ -336,6 +346,7 @@ class WikiClient:
             record["image_status"] = "downloaded"
             return
         response = self.get(url)
+        self.incremental_stats["images_downloaded"] += 1
         content_type = response.headers.get("Content-Type", "").split(";")[0].lower()
         if not content_type.startswith("image/") or not response.content:
             raise ValueError("Image URL returned non-image or empty content: " + content_type)
@@ -351,7 +362,7 @@ class WikiClient:
         record["image_status"] = "downloaded"
 
 
-def export_results(records: list[dict], errors: list[dict], output: Path, requested: int, filename: str = "digimon.csv", standard_fields: list[str] | None = None) -> None:
+def export_results(records: list[dict], errors: list[dict], output: Path, requested: int, filename: str = "digimon.csv", standard_fields: list[str] | None = None, skipped_pages=None) -> None:
     """Calculate maximum list lengths before writing numbered CSV columns."""
     standard_fields = STANDARD_FIELDS if standard_fields is None else standard_fields
     counts = defaultdict(int)
@@ -388,6 +399,7 @@ def export_results(records: list[dict], errors: list[dict], output: Path, reques
         "additional_fields": {k: v for k, v in observed.items() if k not in standard_fields},
         "maximum_values_per_field": dict(counts),
         "errors": errors,
+        "skipped_pages": skipped_pages or [],
         "description_overrides": {r["name"]: r["description_source_url"] for r in records
                                   if r.get("description_source_url")},
         "warnings": {r["name"]: r["warnings"] for r in records if r["warnings"]},
@@ -409,11 +421,12 @@ def main() -> int:
     parser.add_argument("--output", type=Path, default=Path("output"), help="Output folder (default: output).")
     parser.add_argument("--delay", type=float, default=1.5, help="Minimum seconds between requests (default: 1.5).")
     parser.add_argument("--offline", action="store_true", help="Re-parse cached pages and reuse downloaded images only.")
+    parser.add_argument("--incremental", action="store_true", help="Check current revisions; download only new/changed articles.")
     args = parser.parse_args()
     if args.limit is not None and args.limit < 1 or args.delay < 0:
         parser.error("--limit must be positive and --delay must be nonnegative.")
     args.output.mkdir(parents=True, exist_ok=True)
-    client = WikiClient(args.output, args.delay, args.offline)
+    client = WikiClient(args.output, args.delay, args.offline, args.incremental)
     if args.update_trailmon_descriptions:
         try:
             records = json.loads((args.output / "records.json").read_text(encoding="utf-8"))
@@ -427,6 +440,10 @@ def main() -> int:
         finally:
             client.session.close()
     records, errors, seen = [], [], set()
+    skipped_pages = []
+    previous_records = {}
+    if (args.incremental or args.offline) and (args.output / "records.json").exists():
+        previous_records = {r["page_id"]: r for r in json.loads((args.output / "records.json").read_text(encoding="utf-8"))}
     requested = 0
     interrupted = False
     try:
@@ -438,9 +455,11 @@ def main() -> int:
         else:
             titles = args.pages or SAMPLE_PAGES
         titles = unique(titles)
+        if args.incremental:
+            print(f"Checking article metadata for {len(titles)} category entries...", flush=True)
+            check_pages(client, titles)
         requested = len(titles)
         for index, title in enumerate(titles, 1):
-            print(f"[{index}/{requested}] {title}", flush=True)
             try:
                 article = client.article(title)
                 canonical = article["title"]
@@ -449,7 +468,22 @@ def main() -> int:
                 html = article["text"]
                 if isinstance(html, dict):
                     html = html["*"]
-                record = parse_species(html, canonical, article.get("pageid"))
+                previous = previous_records.get(article.get("pageid"))
+                if (previous and previous.get("revision_id") == article.get("revid")
+                        and previous.get("name") == canonical
+                        and title not in client.incremental_stats["new_or_changed"]):
+                    record = deepcopy(previous)
+                    client.incremental_stats["records_reused"] += 1
+                else:
+                    print(f"[{index}/{requested}] Parsing new/changed article: {title}", flush=True)
+                    try:
+                        record = parse_species(html, canonical, article.get("pageid"))
+                    except ValueError as exc:
+                        if canonical == "Trailmon" and str(exc) == "No species infobox found; refusing to create an empty row.":
+                            skipped_pages.append(dict(page=canonical, revision_id=article.get("revid"),
+                                                      reason="General Trailmon page has no species infobox; individual Trailmon species remain included."))
+                            continue
+                        raise
                 record["revision_id"] = article.get("revid")
                 if "trailmon" in canonical.casefold():
                     apply_trailmon_description(record, client.article("Trailmon"))
@@ -471,9 +505,12 @@ def main() -> int:
         errors.append({"stage": "discovery", "error": str(exc)})
         print("Discovery failed: " + str(exc), file=sys.stderr)
     finally:
-        export_results(records, errors, args.output, requested)
+        export_results(records, errors, args.output, requested, skipped_pages=skipped_pages)
+        if args.incremental:
+            save_stats(client)
         client.session.close()
     print(f"Saved {len(records)} rows to {args.output / 'digimon.csv'}; {len(errors)} errors.")
+    print(f"Reused {client.incremental_stats['records_reused']} parsed records; downloaded {client.incremental_stats['articles_downloaded']} articles and {client.incremental_stats['images_downloaded']} images.")
     print(f"Field and missing-data report: {args.output / 'field_report.json'}")
     return 130 if interrupted else (1 if errors else 0)
 

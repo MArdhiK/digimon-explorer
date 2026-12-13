@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+from incremental_wiki import check_pages, save_stats
 import csv
 import json
 import re
@@ -123,8 +124,9 @@ def main():
     parser.add_argument('--output', type=Path, default=Path('digifuse_output'))
     parser.add_argument('--species', type=Path, default=Path('full_output/digimon.csv'))
     parser.add_argument('--offline', action='store_true')
+    parser.add_argument('--incremental', action='store_true')
     args = parser.parse_args()
-    client = WikiClient(args.output, delay=1.5, offline=args.offline)
+    client = WikiClient(args.output, delay=1.5, offline=args.offline, incremental=args.incremental)
     index = client.article('DigiFuse Charts')
     root = BeautifulSoup(index['text']['*'], 'html.parser')
     titles = list(dict.fromkeys(unquote(urlparse(a['href']).path[6:]).replace('_', ' ')
@@ -132,6 +134,8 @@ def main():
                                if urlparse(a['href']).path.startswith('/wiki/DigiFuse_Charts/')))
     if not titles:
         raise ValueError('Index contains no linked charts')
+    if args.incremental:
+        check_pages(client, titles)
     recipes, failures, warnings, chart_counts = [], [], [], {}
     for i, title in enumerate(titles, 1):
         try:
@@ -187,6 +191,8 @@ def main():
               'failures': failures, 'warnings': warnings,
               'matching_note': 'Exact normalized source page URL or article title/name; redirects/aliases are not guessed. Unmatched entries may include collectives or unnamed combinations.'}
     (args.output / 'report.json').write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
+    if args.incremental:
+        save_stats(client)
     print(json.dumps({k: v for k, v in report.items() if k not in {'chart_recipe_counts', 'matching_note'}}, ensure_ascii=False), flush=True)
     return 1 if failures or warnings else 0
 
