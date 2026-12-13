@@ -51,6 +51,11 @@ def cache_fingerprint(directory):
     return digest.hexdigest()
 
 
+def cache_evidence_path(path):
+    """Stable source-folder/cache/file reference across temporary runner folders."""
+    return (Path(path.parent.parent.name) / path.parent.name / path.name).as_posix()
+
+
 class Resolver:
     """Exact names/URLs plus saved, unambiguous MediaWiki redirect evidence."""
     def __init__(self, records, cache_dir):
@@ -69,7 +74,7 @@ class Resolver:
                 did = "D" + str(info.get("page_id"))
                 if info.get("exists") and not info.get("fragment") and did in known_ids:
                     candidates[key(alias)].add(did)
-                    self.evidence[key(alias)] = saved_titles.as_posix()
+                    self.evidence[key(alias)] = cache_evidence_path(saved_titles)
         for path in sorted(cache_dir.glob("*.json")):
             data = read_json(path)
             batches = data if isinstance(data, list) else [data]
@@ -82,7 +87,7 @@ class Resolver:
                         candidates[key(redirect["from"])].update(
                             [self.exact[key(redirect["to"])]] if key(redirect["to"]) in self.exact else []
                         )
-                        self.evidence[key(redirect["from"])] = path.as_posix()
+                        self.evidence[key(redirect["from"])] = cache_evidence_path(path)
         self.redirects = {k: next(iter(v)) for k, v in candidates.items() if len(v) == 1 and k not in self.exact}
 
     def resolve(self, value):
@@ -118,7 +123,7 @@ class Resolver:
                 proposals[key(alias)].add(target)
                 evidence.append(dict(alias=alias, digimon_id=target, evidence_kind=kind,
                                      source_url=known[did]["source_url"], revision_id=data.get("revid", ""),
-                                     evidence_file=path.as_posix()))
+                                     evidence_file=cache_evidence_path(path)))
         self.alias_evidence = []
         self.alias_conflicts = []
         for row in evidence:

@@ -7,10 +7,25 @@ setelah mengatur folder sumber. Pipeline tidak membuka atau menyimpan PBIX.
 
 ## Status saat ini
 
-Kode pipeline, workflow GitHub, dan contoh penjadwal cloud tersedia.
+Kode pipeline, workflow GitHub, dan Worker penjadwal Cloudflare sudah terpasang.
 Repositori GitHub: https://github.com/MArdhiK/digimon-explorer.
-Penjadwal cloud belum diaktifkan. Jangan menganggap
-otomatisasi sudah berjalan sebelum uji cloud pertama berhasil.
+Jadwal aktif: **1 Juni dan 1 Desember, pukul 09.17 WIB**. Jadwal berikutnya:
+**1 Juni 2027**. Komputer lokal tidak perlu menyala untuk menjalankannya.
+
+Pada 13 Desember 2026, uji handler melalui remote preview Cloudflare dengan
+Secret tersimpan berhasil memicu run GitHub berikut:
+https://github.com/MArdhiK/digimon-explorer/actions/runs/49118851602.
+Run tersebut menyelesaikan pengolahan, validasi, dan publikasi dataset dengan
+status **success**, sehingga alur Cloudflare sampai GitHub telah diuji lengkap.
+Uji ini memakai akses sementara terautentikasi yang kedaluwarsa dalam lima menit;
+preview sudah dihentikan dan versi produksi tetap `8101bb5b`. Waktu eksekusi cron
+sesuai tanggal kalender belum diamati karena jadwal pertama masih akan datang.
+Secret `GITHUB_TOKEN` tersimpan di Cloudflare, bukan di repositori.
+
+Pantau hasil lewat GitHub Actions dan `refresh_summary.json`. Perbarui token
+GitHub di Secret Cloudflare sebelum masa berlakunya habis (tanggal yang disarankan
+saat setup: 13 Desember 2027). Menjalankan workflow secara manual di GitHub
+tidak memerlukan perubahan jadwal Cloudflare.
 
 Halaman umum `Trailmon` tidak memiliki species infobox pada snapshot tersimpan.
 Scraper mencatatnya di `skipped_pages` dan tetap menyertakan spesies Trailmon
@@ -68,6 +83,10 @@ di tabel Digimon disimpan relatif terhadap akar proyek agar perubahan folder
 runner tidak dihitung sebagai perubahan data pada setiap run.
 Run pertama setelah perubahan ini dapat mencatat banyak perubahan `image_path`
 karena migrasi dari path absolut lama ke path relatif; itu bukan Digimon baru.
+Referensi `evidence_file` pada Alias/AliasEvidence juga memakai path relatif
+`full_output/cache/...` atau `groups_output/cache/...` agar nama folder runner
+tidak menciptakan perubahan palsu. Migrasi dari referensi absolut lama dapat
+muncul sekali dalam DatasetChanges pada pembaruan berikutnya.
 
 Snapshot menyimpan preview kecil, bukan gambar sumber resolusi penuh. Setelah
 validasi berhasil, snapshot dan dataset di-commit bersama agar run berikutnya

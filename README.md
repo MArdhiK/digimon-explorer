@@ -21,10 +21,11 @@ The **Refresh Digimon dataset** GitHub Actions workflow checks the latest articl
 list and page metadata in batches, downloads only new or changed articles, then
 prepares, validates, and commits the complete dataset. Unchanged articles and
 image previews come from the versioned `scraper_state/snapshot.zip` baseline.
-A Cloudflare
-scheduler example triggers this workflow every June and December once deployed.
-**The cloud schedule is not yet active.** See the automation guide for setup,
-known source issues, and how to check a run's outcome.
+The deployed Cloudflare scheduler triggers this workflow on **June 1 and
+December 1 at 02:17 UTC (09:17 WIB)**. Its scheduled handler successfully
+dispatched GitHub Actions in a remote preview test on December 13, 2026.
+The next scheduled run is June 1, 2027. See the automation guide for setup,
+token renewal, known source issues, and how to check a run's outcome.
 
 Uncompressed scraping folders, full-resolution images, local backups, and older
 PBIX versions are excluded from this repository. The compressed baseline contains

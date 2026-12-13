@@ -11,6 +11,7 @@ from PIL import Image
 from incremental_wiki import article_path, check_pages
 from scrape_digimon import WikiClient, main
 from scraper_state import pack, restore
+from prepare_powerbi import Resolver
 
 
 class IncrementalTests(unittest.TestCase):
@@ -131,6 +132,28 @@ class IncrementalTests(unittest.TestCase):
             self.assertEqual(main(), 0)
         saved = json.loads((self.root / "records.json").read_text(encoding="utf-8"))
         self.assertEqual(saved[0]["description"], "retained description")
+
+
+class PortableEvidenceTests(unittest.TestCase):
+    def test_aliases_do_not_change_when_runner_directory_changes(self):
+        records = [{"page_id": 1, "name": "Agumon", "source_url": "https://digimon.fandom.com/wiki/Agumon"}]
+        with tempfile.TemporaryDirectory() as temporary:
+            outputs = []
+            for name in ("first-run", "second-run"):
+                root = Path(temporary) / name
+                groups = root / "groups_output/cache"
+                full = root / "full_output/cache"
+                groups.mkdir(parents=True)
+                full.mkdir(parents=True)
+                (groups / "resolved_titles.json").write_text(json.dumps({"Agumon alias": {"page_id": 1, "exists": True}}))
+                (groups / "query.json").write_text(json.dumps({"query": {"redirects": [{"from": "Agumon redirect", "to": "Agumon"}]}}))
+                (full / "article.json").write_text(json.dumps({"pageid": 1, "revid": 10, "text": {"*": '<aside><div data-source="name"><span lang="ja-Latn-hepburn">Agumon Romanized</span></div></aside>'}}))
+                resolver = Resolver(records, groups)
+                resolver.enrich(records, full)
+                outputs.append((resolver.redirects, resolver.evidence, resolver.alias_evidence))
+            self.assertEqual(outputs[0], outputs[1])
+            self.assertTrue(outputs[0][2])
+            self.assertTrue(all(value.startswith(("groups_output/cache/", "full_output/cache/")) for value in outputs[0][1].values()))
 
 
 class StateTests(unittest.TestCase):
