@@ -1,0 +1,24 @@
+{
+  "status": "saved_and_observed_in_power_bi_desktop",
+  "pbix_file": "Digimon.pbix",
+  "pbix_bytes": 49527227,
+  "pbix_sha256": "d8722111109e265bc099137a6ac76368bb51e2f93115ff837a7c7453bc69555b",
+  "pages": [
+    "Overview",
+    "Digimon Details",
+    "Fusion",
+    "Digivolution"
+  ],
+  "data_model_present": true,
+  "observed_checks": [
+    "Overview displays Agumon portrait and profile",
+    "Details displays source description and attacks",
+    "WarGreymon partner dropdown shows MetalGarurumon",
+    "Fusion result includes Omnimon with portrait",
+    "Digivolution displays Agumon to Greymon to MetalGreymon (Vaccine) to WarGreymon",
+    "Final Overview headings display without clipping"
+  ],
+  "clear_selections": "native Power BI action configured; Ctrl-click needed in edit mode",
+  "dax_measures": 0,
+  "scope_note": "Functional native-visual first version; media contexts are combined as documented"
+}

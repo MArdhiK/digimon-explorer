@@ -1,0 +1,3546 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "Digivolution",
+  "displayName": "Digivolution",
+  "displayOption": "FitToPage",
+  "width": 1280,
+  "height": 720,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#0B1424'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "Digivolution_brand",
+      "target": "Digivolution_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "Digivolution_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "Digivolution_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "Digivolution_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "Digivolution_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "Digivolution_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "Digivolution_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "evolution_image1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "evolution_image2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "evolution_stage3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "evolution_image3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "evolution_stage4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "evolution_image4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "evolution_stage5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "evolution_image5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "evolution_stage6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "evolution_image6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "evolution_context",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "reverse_evolution_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "reverse_evolution_table",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "lateral_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_brand",
+      "target": "lateral_forms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "Digivolution_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "Digivolution_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "Digivolution_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "Digivolution_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "Digivolution_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "Digivolution_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "Digivolution_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "evolution_image1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "evolution_image2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "evolution_stage3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "evolution_image3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "evolution_stage4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "evolution_image4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "evolution_stage5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "evolution_image5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "evolution_stage6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "evolution_image6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "evolution_context",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "reverse_evolution_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "reverse_evolution_table",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "lateral_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Overview",
+      "target": "lateral_forms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "Digivolution_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "Digivolution_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "Digivolution_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "Digivolution_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "Digivolution_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "Digivolution_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "Digivolution_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "Digivolution_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "evolution_image1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "evolution_image2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "evolution_stage3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "evolution_image3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "evolution_stage4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "evolution_image4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "evolution_stage5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "evolution_image5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "evolution_stage6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "evolution_image6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "evolution_context",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "reverse_evolution_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "reverse_evolution_table",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "lateral_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_DigimonDetails",
+      "target": "lateral_forms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "Digivolution_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "Digivolution_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "Digivolution_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "Digivolution_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "Digivolution_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "Digivolution_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "Digivolution_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "evolution_image1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "evolution_image2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "evolution_stage3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "evolution_image3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "evolution_stage4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "evolution_image4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "evolution_stage5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "evolution_image5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "evolution_stage6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "evolution_image6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "evolution_context",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "reverse_evolution_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "reverse_evolution_table",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "lateral_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Groups",
+      "target": "lateral_forms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "Digivolution_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "Digivolution_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "Digivolution_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "Digivolution_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "Digivolution_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "Digivolution_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "Digivolution_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "evolution_image1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "evolution_image2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "evolution_stage3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "evolution_image3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "evolution_stage4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "evolution_image4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "evolution_stage5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "evolution_image5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "evolution_stage6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "evolution_image6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "evolution_context",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "reverse_evolution_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "reverse_evolution_table",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "lateral_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Fusion",
+      "target": "lateral_forms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "Digivolution_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "Digivolution_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "Digivolution_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "Digivolution_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "Digivolution_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "Digivolution_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "Digivolution_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "Digivolution_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "evolution_image1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "evolution_image2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "evolution_stage3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "evolution_image3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "evolution_stage4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "evolution_image4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "evolution_stage5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "evolution_image5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "evolution_stage6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "evolution_image6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "evolution_context",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "reverse_evolution_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "reverse_evolution_table",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "lateral_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_nav_Digivolution",
+      "target": "lateral_forms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "Digivolution_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "Digivolution_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "Digivolution_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "Digivolution_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "Digivolution_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "Digivolution_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "Digivolution_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "evolution_image1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "evolution_image2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "evolution_stage3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "evolution_image3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "evolution_stage4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "evolution_image4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "evolution_stage5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "evolution_image5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "evolution_stage6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "evolution_image6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "evolution_context",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "reverse_evolution_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "reverse_evolution_table",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "lateral_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_title",
+      "target": "lateral_forms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "Digivolution_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "Digivolution_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "Digivolution_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "Digivolution_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "Digivolution_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "Digivolution_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "Digivolution_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "evolution_image1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "evolution_image2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "evolution_stage3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "evolution_image3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "evolution_stage4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "evolution_image4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "evolution_stage5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "evolution_image5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "evolution_stage6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "evolution_image6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "evolution_context",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "reverse_evolution_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "reverse_evolution_table",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "lateral_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_subtitle",
+      "target": "lateral_forms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "Digivolution_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "Digivolution_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "Digivolution_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "Digivolution_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "Digivolution_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "Digivolution_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "Digivolution_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "evolution_image1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "evolution_image2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "evolution_stage3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "evolution_image3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "evolution_stage4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "evolution_image4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "evolution_stage5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "evolution_image5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "evolution_stage6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "evolution_image6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "evolution_context",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "reverse_evolution_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "reverse_evolution_table",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "lateral_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_footer",
+      "target": "lateral_forms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "Digivolution_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "Digivolution_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "Digivolution_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "Digivolution_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "Digivolution_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "Digivolution_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "Digivolution_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "evolution_image1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "evolution_image2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "evolution_stage3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "evolution_image3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "evolution_stage4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "evolution_image4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "evolution_stage5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "evolution_image5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "evolution_stage6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "evolution_image6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "evolution_context",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "reverse_evolution_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "reverse_evolution_table",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "lateral_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Digivolution_clear",
+      "target": "lateral_forms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "Digivolution_brand",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "Digivolution_nav_Overview",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "Digivolution_nav_Groups",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "Digivolution_nav_Fusion",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "Digivolution_title",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "Digivolution_subtitle",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "Digivolution_footer",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "Digivolution_clear",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "evolution_image1",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "evolution_stage2",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "evolution_image2",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "evolution_stage3",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "evolution_image3",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "evolution_stage4",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "evolution_image4",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "evolution_stage5",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "evolution_image5",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "evolution_stage6",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "evolution_image6",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "evolution_context",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "reverse_evolution_name",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "reverse_evolution_table",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "lateral_name",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage1",
+      "target": "lateral_forms",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "Digivolution_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "Digivolution_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "Digivolution_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "Digivolution_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "Digivolution_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "Digivolution_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "Digivolution_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "Digivolution_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "evolution_image2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "evolution_stage3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "evolution_image3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "evolution_stage4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "evolution_image4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "evolution_stage5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "evolution_image5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "evolution_stage6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "evolution_image6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "evolution_context",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "reverse_evolution_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "reverse_evolution_table",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "lateral_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image1",
+      "target": "lateral_forms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "Digivolution_brand",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "Digivolution_nav_Overview",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "Digivolution_nav_Groups",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "Digivolution_nav_Fusion",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "Digivolution_title",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "Digivolution_subtitle",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "Digivolution_footer",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "Digivolution_clear",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "evolution_image1",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "evolution_image2",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "evolution_stage3",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "evolution_image3",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "evolution_stage4",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "evolution_image4",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "evolution_stage5",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "evolution_image5",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "evolution_stage6",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "evolution_image6",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "evolution_context",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "reverse_evolution_name",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "reverse_evolution_table",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "lateral_name",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage2",
+      "target": "lateral_forms",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "Digivolution_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "Digivolution_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "Digivolution_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "Digivolution_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "Digivolution_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "Digivolution_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "Digivolution_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "Digivolution_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "evolution_image1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "evolution_stage3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "evolution_image3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "evolution_stage4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "evolution_image4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "evolution_stage5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "evolution_image5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "evolution_stage6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "evolution_image6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "evolution_context",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "reverse_evolution_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "reverse_evolution_table",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "lateral_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image2",
+      "target": "lateral_forms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "Digivolution_brand",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "Digivolution_nav_Overview",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "Digivolution_nav_Groups",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "Digivolution_nav_Fusion",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "Digivolution_title",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "Digivolution_subtitle",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "Digivolution_footer",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "Digivolution_clear",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "evolution_image1",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "evolution_image2",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "evolution_image3",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "evolution_stage4",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "evolution_image4",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "evolution_stage5",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "evolution_image5",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "evolution_stage6",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "evolution_image6",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "evolution_context",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "reverse_evolution_name",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "reverse_evolution_table",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "lateral_name",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage3",
+      "target": "lateral_forms",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "Digivolution_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "Digivolution_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "Digivolution_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "Digivolution_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "Digivolution_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "Digivolution_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "Digivolution_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "Digivolution_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "evolution_image1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "evolution_image2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "evolution_stage3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "evolution_stage4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "evolution_image4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "evolution_stage5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "evolution_image5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "evolution_stage6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "evolution_image6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "evolution_context",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "reverse_evolution_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "reverse_evolution_table",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "lateral_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image3",
+      "target": "lateral_forms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "Digivolution_brand",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "Digivolution_nav_Overview",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "Digivolution_nav_Groups",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "Digivolution_nav_Fusion",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "Digivolution_title",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "Digivolution_subtitle",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "Digivolution_footer",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "Digivolution_clear",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "evolution_image1",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "evolution_image2",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "evolution_stage3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "evolution_image3",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "evolution_image4",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "evolution_stage5",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "evolution_image5",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "evolution_stage6",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "evolution_image6",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "evolution_context",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "reverse_evolution_name",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "reverse_evolution_table",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "lateral_name",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage4",
+      "target": "lateral_forms",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "Digivolution_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "Digivolution_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "Digivolution_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "Digivolution_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "Digivolution_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "Digivolution_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "Digivolution_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "Digivolution_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "evolution_image1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "evolution_image2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "evolution_stage3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "evolution_image3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "evolution_stage4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "evolution_stage5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "evolution_image5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "evolution_stage6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "evolution_image6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "evolution_context",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "reverse_evolution_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "reverse_evolution_table",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "lateral_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image4",
+      "target": "lateral_forms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "Digivolution_brand",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "Digivolution_nav_Overview",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "Digivolution_nav_Groups",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "Digivolution_nav_Fusion",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "Digivolution_title",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "Digivolution_subtitle",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "Digivolution_footer",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "Digivolution_clear",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "evolution_image1",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "evolution_image2",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "evolution_stage3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "evolution_image3",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "evolution_stage4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "evolution_image4",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "evolution_image5",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "evolution_stage6",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "evolution_image6",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "evolution_context",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "reverse_evolution_name",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "reverse_evolution_table",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "lateral_name",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage5",
+      "target": "lateral_forms",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "Digivolution_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "Digivolution_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "Digivolution_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "Digivolution_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "Digivolution_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "Digivolution_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "Digivolution_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "Digivolution_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "evolution_image1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "evolution_image2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "evolution_stage3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "evolution_image3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "evolution_stage4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "evolution_image4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "evolution_stage5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "evolution_stage6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "evolution_image6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "evolution_context",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "reverse_evolution_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "reverse_evolution_table",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "lateral_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image5",
+      "target": "lateral_forms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "Digivolution_brand",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "Digivolution_nav_Overview",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "Digivolution_nav_Groups",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "Digivolution_nav_Fusion",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "Digivolution_title",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "Digivolution_subtitle",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "Digivolution_footer",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "Digivolution_clear",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "evolution_image1",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "evolution_image2",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "evolution_stage3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "evolution_image3",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "evolution_stage4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "evolution_image4",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "evolution_stage5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "evolution_image5",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "evolution_image6",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "evolution_context",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "reverse_evolution_name",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "reverse_evolution_table",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "lateral_name",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_stage6",
+      "target": "lateral_forms",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "Digivolution_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "Digivolution_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "Digivolution_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "Digivolution_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "Digivolution_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "Digivolution_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "Digivolution_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "Digivolution_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "evolution_image1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "evolution_image2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "evolution_stage3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "evolution_image3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "evolution_stage4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "evolution_image4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "evolution_stage5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "evolution_image5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "evolution_stage6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "evolution_context",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "reverse_evolution_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "reverse_evolution_table",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "lateral_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_image6",
+      "target": "lateral_forms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "Digivolution_brand",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "Digivolution_nav_Overview",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "Digivolution_nav_Groups",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "Digivolution_nav_Fusion",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "Digivolution_title",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "Digivolution_subtitle",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "Digivolution_footer",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "Digivolution_clear",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "evolution_image1",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "evolution_image2",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "evolution_stage3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "evolution_image3",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "evolution_stage4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "evolution_image4",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "evolution_stage5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "evolution_image5",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "evolution_stage6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "evolution_image6",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "reverse_evolution_name",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "reverse_evolution_table",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "lateral_name",
+      "type": "DataFilter"
+    },
+    {
+      "source": "evolution_context",
+      "target": "lateral_forms",
+      "type": "DataFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "Digivolution_brand",
+      "type": "DataFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "Digivolution_nav_Overview",
+      "type": "DataFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "DataFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "Digivolution_nav_Groups",
+      "type": "DataFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "Digivolution_nav_Fusion",
+      "type": "DataFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "DataFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "Digivolution_title",
+      "type": "DataFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "Digivolution_subtitle",
+      "type": "DataFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "Digivolution_footer",
+      "type": "DataFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "Digivolution_clear",
+      "type": "DataFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "evolution_image1",
+      "type": "DataFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "evolution_image2",
+      "type": "DataFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "evolution_stage3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "evolution_image3",
+      "type": "DataFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "evolution_stage4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "evolution_image4",
+      "type": "DataFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "evolution_stage5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "evolution_image5",
+      "type": "DataFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "evolution_stage6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "evolution_image6",
+      "type": "DataFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "evolution_context",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "reverse_evolution_table",
+      "type": "DataFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "lateral_name",
+      "type": "DataFilter"
+    },
+    {
+      "source": "reverse_evolution_name",
+      "target": "lateral_forms",
+      "type": "DataFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "Digivolution_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "Digivolution_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "Digivolution_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "Digivolution_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "Digivolution_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "Digivolution_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "Digivolution_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "Digivolution_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "evolution_image1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "evolution_image2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "evolution_stage3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "evolution_image3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "evolution_stage4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "evolution_image4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "evolution_stage5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "evolution_image5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "evolution_stage6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "evolution_image6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "evolution_context",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "reverse_evolution_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "lateral_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "reverse_evolution_table",
+      "target": "lateral_forms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "Digivolution_brand",
+      "type": "DataFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "Digivolution_nav_Overview",
+      "type": "DataFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "DataFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "Digivolution_nav_Groups",
+      "type": "DataFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "Digivolution_nav_Fusion",
+      "type": "DataFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "DataFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "Digivolution_title",
+      "type": "DataFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "Digivolution_subtitle",
+      "type": "DataFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "Digivolution_footer",
+      "type": "DataFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "Digivolution_clear",
+      "type": "DataFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "evolution_image1",
+      "type": "DataFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "evolution_image2",
+      "type": "DataFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "evolution_stage3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "evolution_image3",
+      "type": "DataFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "evolution_stage4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "evolution_image4",
+      "type": "DataFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "evolution_stage5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "evolution_image5",
+      "type": "DataFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "evolution_stage6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "evolution_image6",
+      "type": "DataFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "evolution_context",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "reverse_evolution_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "reverse_evolution_table",
+      "type": "DataFilter"
+    },
+    {
+      "source": "lateral_name",
+      "target": "lateral_forms",
+      "type": "DataFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "Digivolution_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "Digivolution_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "Digivolution_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "Digivolution_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "Digivolution_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "Digivolution_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "Digivolution_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "Digivolution_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "Digivolution_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "Digivolution_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "evolution_stage1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "evolution_image1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "evolution_stage2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "evolution_image2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "evolution_stage3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "evolution_image3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "evolution_stage4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "evolution_image4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "evolution_stage5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "evolution_image5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "evolution_stage6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "evolution_image6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "evolution_context",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "reverse_evolution_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "reverse_evolution_table",
+      "type": "NoFilter"
+    },
+    {
+      "source": "lateral_forms",
+      "target": "lateral_name",
+      "type": "NoFilter"
+    }
+  ]
+}

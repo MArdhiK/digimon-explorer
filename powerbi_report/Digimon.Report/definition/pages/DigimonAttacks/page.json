@@ -1,0 +1,1567 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "DigimonAttacks",
+  "displayName": "Attacks",
+  "displayOption": "FitToPage",
+  "width": 1280,
+  "height": 720,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#0B1424'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "DigimonAttacks_brand",
+      "target": "DigimonAttacks_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_brand",
+      "target": "DigimonAttacks_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_brand",
+      "target": "DigimonAttacks_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_brand",
+      "target": "DigimonAttacks_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_brand",
+      "target": "DigimonAttacks_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_brand",
+      "target": "DigimonAttacks_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_brand",
+      "target": "DigimonAttacks_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_brand",
+      "target": "DigimonAttacks_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_brand",
+      "target": "DigimonAttacks_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_brand",
+      "target": "attacks_mode_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_brand",
+      "target": "attacks_mode_DigimonAttacks",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_brand",
+      "target": "attacks_mode_DigimonForms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_brand",
+      "target": "attacks_profile_sync",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_brand",
+      "target": "attacks_selected_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_brand",
+      "target": "attacks_choose",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_brand",
+      "target": "attacks_portrait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_brand",
+      "target": "attacks_list",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Overview",
+      "target": "DigimonAttacks_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Overview",
+      "target": "DigimonAttacks_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Overview",
+      "target": "DigimonAttacks_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Overview",
+      "target": "DigimonAttacks_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Overview",
+      "target": "DigimonAttacks_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Overview",
+      "target": "DigimonAttacks_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Overview",
+      "target": "DigimonAttacks_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Overview",
+      "target": "DigimonAttacks_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Overview",
+      "target": "DigimonAttacks_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Overview",
+      "target": "attacks_mode_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Overview",
+      "target": "attacks_mode_DigimonAttacks",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Overview",
+      "target": "attacks_mode_DigimonForms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Overview",
+      "target": "attacks_profile_sync",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Overview",
+      "target": "attacks_selected_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Overview",
+      "target": "attacks_choose",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Overview",
+      "target": "attacks_portrait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Overview",
+      "target": "attacks_list",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_DigimonDetails",
+      "target": "DigimonAttacks_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_DigimonDetails",
+      "target": "DigimonAttacks_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_DigimonDetails",
+      "target": "DigimonAttacks_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_DigimonDetails",
+      "target": "DigimonAttacks_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_DigimonDetails",
+      "target": "DigimonAttacks_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_DigimonDetails",
+      "target": "DigimonAttacks_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_DigimonDetails",
+      "target": "DigimonAttacks_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_DigimonDetails",
+      "target": "DigimonAttacks_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_DigimonDetails",
+      "target": "DigimonAttacks_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_DigimonDetails",
+      "target": "attacks_mode_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_DigimonDetails",
+      "target": "attacks_mode_DigimonAttacks",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_DigimonDetails",
+      "target": "attacks_mode_DigimonForms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_DigimonDetails",
+      "target": "attacks_profile_sync",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_DigimonDetails",
+      "target": "attacks_selected_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_DigimonDetails",
+      "target": "attacks_choose",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_DigimonDetails",
+      "target": "attacks_portrait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_DigimonDetails",
+      "target": "attacks_list",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Groups",
+      "target": "DigimonAttacks_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Groups",
+      "target": "DigimonAttacks_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Groups",
+      "target": "DigimonAttacks_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Groups",
+      "target": "DigimonAttacks_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Groups",
+      "target": "DigimonAttacks_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Groups",
+      "target": "DigimonAttacks_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Groups",
+      "target": "DigimonAttacks_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Groups",
+      "target": "DigimonAttacks_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Groups",
+      "target": "DigimonAttacks_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Groups",
+      "target": "attacks_mode_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Groups",
+      "target": "attacks_mode_DigimonAttacks",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Groups",
+      "target": "attacks_mode_DigimonForms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Groups",
+      "target": "attacks_profile_sync",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Groups",
+      "target": "attacks_selected_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Groups",
+      "target": "attacks_choose",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Groups",
+      "target": "attacks_portrait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Groups",
+      "target": "attacks_list",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Fusion",
+      "target": "DigimonAttacks_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Fusion",
+      "target": "DigimonAttacks_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Fusion",
+      "target": "DigimonAttacks_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Fusion",
+      "target": "DigimonAttacks_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Fusion",
+      "target": "DigimonAttacks_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Fusion",
+      "target": "DigimonAttacks_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Fusion",
+      "target": "DigimonAttacks_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Fusion",
+      "target": "DigimonAttacks_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Fusion",
+      "target": "DigimonAttacks_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Fusion",
+      "target": "attacks_mode_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Fusion",
+      "target": "attacks_mode_DigimonAttacks",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Fusion",
+      "target": "attacks_mode_DigimonForms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Fusion",
+      "target": "attacks_profile_sync",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Fusion",
+      "target": "attacks_selected_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Fusion",
+      "target": "attacks_choose",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Fusion",
+      "target": "attacks_portrait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Fusion",
+      "target": "attacks_list",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Digivolution",
+      "target": "DigimonAttacks_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Digivolution",
+      "target": "DigimonAttacks_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Digivolution",
+      "target": "DigimonAttacks_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Digivolution",
+      "target": "DigimonAttacks_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Digivolution",
+      "target": "DigimonAttacks_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Digivolution",
+      "target": "DigimonAttacks_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Digivolution",
+      "target": "DigimonAttacks_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Digivolution",
+      "target": "DigimonAttacks_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Digivolution",
+      "target": "DigimonAttacks_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Digivolution",
+      "target": "attacks_mode_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Digivolution",
+      "target": "attacks_mode_DigimonAttacks",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Digivolution",
+      "target": "attacks_mode_DigimonForms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Digivolution",
+      "target": "attacks_profile_sync",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Digivolution",
+      "target": "attacks_selected_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Digivolution",
+      "target": "attacks_choose",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Digivolution",
+      "target": "attacks_portrait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_nav_Digivolution",
+      "target": "attacks_list",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_title",
+      "target": "DigimonAttacks_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_title",
+      "target": "DigimonAttacks_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_title",
+      "target": "DigimonAttacks_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_title",
+      "target": "DigimonAttacks_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_title",
+      "target": "DigimonAttacks_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_title",
+      "target": "DigimonAttacks_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_title",
+      "target": "DigimonAttacks_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_title",
+      "target": "DigimonAttacks_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_title",
+      "target": "DigimonAttacks_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_title",
+      "target": "attacks_mode_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_title",
+      "target": "attacks_mode_DigimonAttacks",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_title",
+      "target": "attacks_mode_DigimonForms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_title",
+      "target": "attacks_profile_sync",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_title",
+      "target": "attacks_selected_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_title",
+      "target": "attacks_choose",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_title",
+      "target": "attacks_portrait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_title",
+      "target": "attacks_list",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_subtitle",
+      "target": "DigimonAttacks_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_subtitle",
+      "target": "DigimonAttacks_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_subtitle",
+      "target": "DigimonAttacks_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_subtitle",
+      "target": "DigimonAttacks_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_subtitle",
+      "target": "DigimonAttacks_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_subtitle",
+      "target": "DigimonAttacks_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_subtitle",
+      "target": "DigimonAttacks_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_subtitle",
+      "target": "DigimonAttacks_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_subtitle",
+      "target": "DigimonAttacks_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_subtitle",
+      "target": "attacks_mode_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_subtitle",
+      "target": "attacks_mode_DigimonAttacks",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_subtitle",
+      "target": "attacks_mode_DigimonForms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_subtitle",
+      "target": "attacks_profile_sync",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_subtitle",
+      "target": "attacks_selected_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_subtitle",
+      "target": "attacks_choose",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_subtitle",
+      "target": "attacks_portrait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_subtitle",
+      "target": "attacks_list",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_footer",
+      "target": "DigimonAttacks_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_footer",
+      "target": "DigimonAttacks_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_footer",
+      "target": "DigimonAttacks_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_footer",
+      "target": "DigimonAttacks_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_footer",
+      "target": "DigimonAttacks_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_footer",
+      "target": "DigimonAttacks_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_footer",
+      "target": "DigimonAttacks_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_footer",
+      "target": "DigimonAttacks_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_footer",
+      "target": "DigimonAttacks_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_footer",
+      "target": "attacks_mode_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_footer",
+      "target": "attacks_mode_DigimonAttacks",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_footer",
+      "target": "attacks_mode_DigimonForms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_footer",
+      "target": "attacks_profile_sync",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_footer",
+      "target": "attacks_selected_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_footer",
+      "target": "attacks_choose",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_footer",
+      "target": "attacks_portrait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_footer",
+      "target": "attacks_list",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_clear",
+      "target": "DigimonAttacks_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_clear",
+      "target": "DigimonAttacks_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_clear",
+      "target": "DigimonAttacks_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_clear",
+      "target": "DigimonAttacks_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_clear",
+      "target": "DigimonAttacks_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_clear",
+      "target": "DigimonAttacks_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_clear",
+      "target": "DigimonAttacks_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_clear",
+      "target": "DigimonAttacks_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_clear",
+      "target": "DigimonAttacks_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_clear",
+      "target": "attacks_mode_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_clear",
+      "target": "attacks_mode_DigimonAttacks",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_clear",
+      "target": "attacks_mode_DigimonForms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_clear",
+      "target": "attacks_profile_sync",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_clear",
+      "target": "attacks_selected_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_clear",
+      "target": "attacks_choose",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_clear",
+      "target": "attacks_portrait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DigimonAttacks_clear",
+      "target": "attacks_list",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonDetails",
+      "target": "DigimonAttacks_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonDetails",
+      "target": "DigimonAttacks_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonDetails",
+      "target": "DigimonAttacks_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonDetails",
+      "target": "DigimonAttacks_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonDetails",
+      "target": "DigimonAttacks_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonDetails",
+      "target": "DigimonAttacks_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonDetails",
+      "target": "DigimonAttacks_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonDetails",
+      "target": "DigimonAttacks_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonDetails",
+      "target": "DigimonAttacks_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonDetails",
+      "target": "DigimonAttacks_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonDetails",
+      "target": "attacks_mode_DigimonAttacks",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonDetails",
+      "target": "attacks_mode_DigimonForms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonDetails",
+      "target": "attacks_profile_sync",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonDetails",
+      "target": "attacks_selected_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonDetails",
+      "target": "attacks_choose",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonDetails",
+      "target": "attacks_portrait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonDetails",
+      "target": "attacks_list",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonAttacks",
+      "target": "DigimonAttacks_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonAttacks",
+      "target": "DigimonAttacks_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonAttacks",
+      "target": "DigimonAttacks_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonAttacks",
+      "target": "DigimonAttacks_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonAttacks",
+      "target": "DigimonAttacks_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonAttacks",
+      "target": "DigimonAttacks_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonAttacks",
+      "target": "DigimonAttacks_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonAttacks",
+      "target": "DigimonAttacks_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonAttacks",
+      "target": "DigimonAttacks_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonAttacks",
+      "target": "DigimonAttacks_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonAttacks",
+      "target": "attacks_mode_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonAttacks",
+      "target": "attacks_mode_DigimonForms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonAttacks",
+      "target": "attacks_profile_sync",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonAttacks",
+      "target": "attacks_selected_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonAttacks",
+      "target": "attacks_choose",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonAttacks",
+      "target": "attacks_portrait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonAttacks",
+      "target": "attacks_list",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonForms",
+      "target": "DigimonAttacks_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonForms",
+      "target": "DigimonAttacks_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonForms",
+      "target": "DigimonAttacks_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonForms",
+      "target": "DigimonAttacks_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonForms",
+      "target": "DigimonAttacks_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonForms",
+      "target": "DigimonAttacks_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonForms",
+      "target": "DigimonAttacks_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonForms",
+      "target": "DigimonAttacks_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonForms",
+      "target": "DigimonAttacks_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonForms",
+      "target": "DigimonAttacks_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonForms",
+      "target": "attacks_mode_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonForms",
+      "target": "attacks_mode_DigimonAttacks",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonForms",
+      "target": "attacks_profile_sync",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonForms",
+      "target": "attacks_selected_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonForms",
+      "target": "attacks_choose",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonForms",
+      "target": "attacks_portrait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_mode_DigimonForms",
+      "target": "attacks_list",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_profile_sync",
+      "target": "DigimonAttacks_brand",
+      "type": "DataFilter"
+    },
+    {
+      "source": "attacks_profile_sync",
+      "target": "DigimonAttacks_nav_Overview",
+      "type": "DataFilter"
+    },
+    {
+      "source": "attacks_profile_sync",
+      "target": "DigimonAttacks_nav_DigimonDetails",
+      "type": "DataFilter"
+    },
+    {
+      "source": "attacks_profile_sync",
+      "target": "DigimonAttacks_nav_Groups",
+      "type": "DataFilter"
+    },
+    {
+      "source": "attacks_profile_sync",
+      "target": "DigimonAttacks_nav_Fusion",
+      "type": "DataFilter"
+    },
+    {
+      "source": "attacks_profile_sync",
+      "target": "DigimonAttacks_nav_Digivolution",
+      "type": "DataFilter"
+    },
+    {
+      "source": "attacks_profile_sync",
+      "target": "DigimonAttacks_title",
+      "type": "DataFilter"
+    },
+    {
+      "source": "attacks_profile_sync",
+      "target": "DigimonAttacks_subtitle",
+      "type": "DataFilter"
+    },
+    {
+      "source": "attacks_profile_sync",
+      "target": "DigimonAttacks_footer",
+      "type": "DataFilter"
+    },
+    {
+      "source": "attacks_profile_sync",
+      "target": "DigimonAttacks_clear",
+      "type": "DataFilter"
+    },
+    {
+      "source": "attacks_profile_sync",
+      "target": "attacks_mode_DigimonDetails",
+      "type": "DataFilter"
+    },
+    {
+      "source": "attacks_profile_sync",
+      "target": "attacks_mode_DigimonAttacks",
+      "type": "DataFilter"
+    },
+    {
+      "source": "attacks_profile_sync",
+      "target": "attacks_mode_DigimonForms",
+      "type": "DataFilter"
+    },
+    {
+      "source": "attacks_profile_sync",
+      "target": "attacks_selected_name",
+      "type": "DataFilter"
+    },
+    {
+      "source": "attacks_profile_sync",
+      "target": "attacks_choose",
+      "type": "DataFilter"
+    },
+    {
+      "source": "attacks_profile_sync",
+      "target": "attacks_portrait",
+      "type": "DataFilter"
+    },
+    {
+      "source": "attacks_profile_sync",
+      "target": "attacks_list",
+      "type": "DataFilter"
+    },
+    {
+      "source": "attacks_selected_name",
+      "target": "DigimonAttacks_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_selected_name",
+      "target": "DigimonAttacks_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_selected_name",
+      "target": "DigimonAttacks_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_selected_name",
+      "target": "DigimonAttacks_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_selected_name",
+      "target": "DigimonAttacks_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_selected_name",
+      "target": "DigimonAttacks_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_selected_name",
+      "target": "DigimonAttacks_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_selected_name",
+      "target": "DigimonAttacks_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_selected_name",
+      "target": "DigimonAttacks_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_selected_name",
+      "target": "DigimonAttacks_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_selected_name",
+      "target": "attacks_mode_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_selected_name",
+      "target": "attacks_mode_DigimonAttacks",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_selected_name",
+      "target": "attacks_mode_DigimonForms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_selected_name",
+      "target": "attacks_profile_sync",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_selected_name",
+      "target": "attacks_choose",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_selected_name",
+      "target": "attacks_portrait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_selected_name",
+      "target": "attacks_list",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_choose",
+      "target": "DigimonAttacks_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_choose",
+      "target": "DigimonAttacks_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_choose",
+      "target": "DigimonAttacks_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_choose",
+      "target": "DigimonAttacks_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_choose",
+      "target": "DigimonAttacks_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_choose",
+      "target": "DigimonAttacks_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_choose",
+      "target": "DigimonAttacks_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_choose",
+      "target": "DigimonAttacks_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_choose",
+      "target": "DigimonAttacks_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_choose",
+      "target": "DigimonAttacks_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_choose",
+      "target": "attacks_mode_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_choose",
+      "target": "attacks_mode_DigimonAttacks",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_choose",
+      "target": "attacks_mode_DigimonForms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_choose",
+      "target": "attacks_profile_sync",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_choose",
+      "target": "attacks_selected_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_choose",
+      "target": "attacks_portrait",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_choose",
+      "target": "attacks_list",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_portrait",
+      "target": "DigimonAttacks_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_portrait",
+      "target": "DigimonAttacks_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_portrait",
+      "target": "DigimonAttacks_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_portrait",
+      "target": "DigimonAttacks_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_portrait",
+      "target": "DigimonAttacks_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_portrait",
+      "target": "DigimonAttacks_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_portrait",
+      "target": "DigimonAttacks_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_portrait",
+      "target": "DigimonAttacks_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_portrait",
+      "target": "DigimonAttacks_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_portrait",
+      "target": "DigimonAttacks_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_portrait",
+      "target": "attacks_mode_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_portrait",
+      "target": "attacks_mode_DigimonAttacks",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_portrait",
+      "target": "attacks_mode_DigimonForms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_portrait",
+      "target": "attacks_profile_sync",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_portrait",
+      "target": "attacks_selected_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_portrait",
+      "target": "attacks_choose",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_portrait",
+      "target": "attacks_list",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_list",
+      "target": "DigimonAttacks_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_list",
+      "target": "DigimonAttacks_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_list",
+      "target": "DigimonAttacks_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_list",
+      "target": "DigimonAttacks_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_list",
+      "target": "DigimonAttacks_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_list",
+      "target": "DigimonAttacks_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_list",
+      "target": "DigimonAttacks_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_list",
+      "target": "DigimonAttacks_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_list",
+      "target": "DigimonAttacks_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_list",
+      "target": "DigimonAttacks_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_list",
+      "target": "attacks_mode_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_list",
+      "target": "attacks_mode_DigimonAttacks",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_list",
+      "target": "attacks_mode_DigimonForms",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_list",
+      "target": "attacks_profile_sync",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_list",
+      "target": "attacks_selected_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_list",
+      "target": "attacks_choose",
+      "type": "NoFilter"
+    },
+    {
+      "source": "attacks_list",
+      "target": "attacks_portrait",
+      "type": "NoFilter"
+    }
+  ],
+  "visibility": "HiddenInViewMode"
+}

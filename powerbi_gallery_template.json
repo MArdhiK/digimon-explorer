@@ -1,0 +1,79 @@
+{
+  "actionState": [
+    {
+      "properties": {
+        "isImageAdvanced": {
+          "expr": {
+            "Literal": {
+              "Value": "true"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "image": [
+    {
+      "properties": {
+        "image": {
+          "expr": {
+            "Aggregation": {
+              "Expression": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Profiles"
+                    }
+                  },
+                  "Property": "Portrait"
+                }
+              },
+              "Function": 3
+            }
+          }
+        }
+      },
+      "selector": {
+        "data": [
+          {
+            "dataViewWildcard": {
+              "matchingOption": 1
+            }
+          }
+        ],
+        "id": "default",
+        "hierarchyMatching": 1
+      }
+    },
+    {
+      "properties": {
+        "enhancedFit": {
+          "expr": {
+            "Literal": {
+              "Value": "'Fit'"
+            }
+          }
+        }
+      },
+      "selector": {
+        "id": "default"
+      }
+    }
+  ],
+  "value": [
+    {
+      "properties": {
+        "fontSize": {
+          "expr": {
+            "Literal": {
+              "Value": "14D"
+            }
+          }
+        }
+      },
+      "selector": {
+        "id": "default"
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "source": "Existing local raw records and cached HTML only",
+  "network_requests": 0,
+  "recipe_evidence_rows": 407,
+  "recipe_evidence_with_citations": 407,
+  "recipe_evidence_with_named_context": 398,
+  "canonical_recipes": 195,
+  "related_forms": 4617,
+  "lateral_forms": 308,
+  "verification": "Citation recovery only; recipes not independently verified"
+}

@@ -1,0 +1,543 @@
+﻿Recipe ID,Recipe,Position,Digimon ID,Ingredient,Quantity
+R63de0f8e3b7f449cbed7,Recipe 1 | 2 ingredients,1,D73368,Boltboutamon,1
+R63de0f8e3b7f449cbed7,Recipe 1 | 2 ingredients,2,D100358,Master,1
+R7186beff89b3b62f5174,Recipe 1 | 2 ingredients,1,D100358,Master,1
+R7186beff89b3b62f5174,Recipe 1 | 2 ingredients,2,D55135,Plutomon,1
+R2cd7876646b00cb1d993,Recipe 1 | 2 ingredients,1,D103059,Fenriloogamon,1
+R2cd7876646b00cb1d993,Recipe 1 | 2 ingredients,2,D91337,Kazuchimon,1
+R3b4fdbe03b2dacbd091f,Recipe 1 | 3 ingredients,1,D36627,Cho-Hakkaimon,1
+R3b4fdbe03b2dacbd091f,Recipe 1 | 3 ingredients,2,D36920,Gokuumon,1
+R3b4fdbe03b2dacbd091f,Recipe 1 | 3 ingredients,3,D36921,Sagomon,1
+Rf1ce4e232cd0a5786d68,Recipe 1 | 10 ingredients,1,D37941,Arresterdramon,1
+Rf1ce4e232cd0a5786d68,Recipe 1 | 10 ingredients,2,D20981,Ballistamon,1
+Rf1ce4e232cd0a5786d68,Recipe 1 | 10 ingredients,3,D20980,Dorulumon,1
+Rf1ce4e232cd0a5786d68,Recipe 1 | 10 ingredients,4,D31564,Mervamon,1
+Rf1ce4e232cd0a5786d68,Recipe 1 | 10 ingredients,5,D30000,OmniShoutmon,1
+Rf1ce4e232cd0a5786d68,Recipe 1 | 10 ingredients,6,D21764,Pickmon,1
+Rf1ce4e232cd0a5786d68,Recipe 1 | 10 ingredients,7,D21767,Sparrowmon,1
+Rf1ce4e232cd0a5786d68,Recipe 1 | 10 ingredients,8,D21759,Starmon (2010 anime),1
+Rf1ce4e232cd0a5786d68,Recipe 1 | 10 ingredients,9,D29175,Tuwarmon,1
+Rf1ce4e232cd0a5786d68,Recipe 1 | 10 ingredients,10,D30718,ZekeGreymon,1
+Rd91bdee99a8fa6ca7b51,Recipe 1 | 2 ingredients,1,D109498,Dalphomon,1
+Rd91bdee99a8fa6ca7b51,Recipe 1 | 2 ingredients,2,D111551,Metatromon,1
+R0e6b2a0ecc4a801ec258,Recipe 1 | 2 ingredients,1,D2925,MetalGarurumon,1
+R0e6b2a0ecc4a801ec258,Recipe 1 | 2 ingredients,2,D2889,WarGreymon,1
+Radfd96fc56b492143b34,Recipe 1 | 2 ingredients,1,D115028,Albatusmon,1
+Radfd96fc56b492143b34,Recipe 1 | 2 ingredients,2,D113497,Atratusmon,1
+R1b3ba7fa525d3e8c005e,Recipe 1 | 2 ingredients,1,D1765,Devimon,1
+R1b3ba7fa525d3e8c005e,Recipe 1 | 2 ingredients,2,D3761,Kabuterimon,1
+R4e7fea9cfaa8cd72ac78,Recipe 2 | 6 ingredients,1,D3788,Airdramon,1
+R4e7fea9cfaa8cd72ac78,Recipe 2 | 6 ingredients,2,D2900,Garurumon,1
+R4e7fea9cfaa8cd72ac78,Recipe 2 | 6 ingredients,3,D3761,Kabuterimon,1
+R4e7fea9cfaa8cd72ac78,Recipe 2 | 6 ingredients,4,D3772,Kuwagamon,1
+R4e7fea9cfaa8cd72ac78,Recipe 2 | 6 ingredients,5,D3730,Monochromon,1
+R4e7fea9cfaa8cd72ac78,Recipe 2 | 6 ingredients,6,D1864,SkullGreymon,1
+R3a79ee241d7ba7b8442f,Recipe 1 | 2 ingredients,1,D18842,JagerLoweemon,1
+R3a79ee241d7ba7b8442f,Recipe 1 | 2 ingredients,2,D18841,Loweemon,1
+R1be2a869edfd5fc8a030,Recipe 1 | 2 ingredients,1,D25709,DeadlyAxemon,1
+R1be2a869edfd5fc8a030,Recipe 1 | 2 ingredients,2,D25708,SkullKnightmon,1
+R9201570d51f614422f59,Recipe 1 | 2 ingredients,1,D21764,Pickmon,1
+R9201570d51f614422f59,Recipe 1 | 2 ingredients,2,D21759,Starmon (2010 anime),1
+Rcdc92d04392e5136fca5,Recipe 1 | 2 ingredients,1,D21246,Greymon (2010 anime),1
+Rcdc92d04392e5136fca5,Recipe 1 | 2 ingredients,2,D21760,MailBirdramon,1
+R1a4eae7b5c6e6f9b4b2c,Recipe 1 | 4 ingredients,1,D24366,Chikurimon,1
+R1a4eae7b5c6e6f9b4b2c,Recipe 1 | 4 ingredients,2,D22447,MadLeomon,1
+R1a4eae7b5c6e6f9b4b2c,Recipe 1 | 4 ingredients,3,D4052,Mammothmon,1
+R1a4eae7b5c6e6f9b4b2c,Recipe 1 | 4 ingredients,4,D24363,Troopmon,1
+R34ed4d4b734f33d524d7,Recipe 1 | 3 ingredients,1,D21764,Pickmon,1
+R34ed4d4b734f33d524d7,Recipe 1 | 3 ingredients,2,D20965,Shoutmon,1
+R34ed4d4b734f33d524d7,Recipe 1 | 3 ingredients,3,D21759,Starmon (2010 anime),1
+Rb383eb7bb4d6372a1079,Recipe 1 | 2 ingredients,1,D3625,Apemon,1
+Rb383eb7bb4d6372a1079,Recipe 1 | 2 ingredients,2,D22447,MadLeomon,1
+Ra5ff441ab4b8c8acd70a,Recipe 1 | 2 ingredients,1,D23542,Shoutmon X3,1
+Ra5ff441ab4b8c8acd70a,Recipe 1 | 2 ingredients,2,D22587,Star Sword,1
+R9147b343a1f121ed6033,Recipe 2 | 3 ingredients,1,D20981,Ballistamon,1
+R9147b343a1f121ed6033,Recipe 2 | 3 ingredients,2,D20980,Dorulumon,1
+R9147b343a1f121ed6033,Recipe 2 | 3 ingredients,3,D23462,Shoutmon + Star Sword,1
+Rabfbf5d572d5a74e64fa,Recipe 3 | 4 ingredients,1,D20981,Ballistamon,1
+Rabfbf5d572d5a74e64fa,Recipe 3 | 4 ingredients,2,D20980,Dorulumon,1
+Rabfbf5d572d5a74e64fa,Recipe 3 | 4 ingredients,3,D20965,Shoutmon,1
+Rabfbf5d572d5a74e64fa,Recipe 3 | 4 ingredients,4,D22587,Star Sword,1
+R40771b74f6a396cba6dd,Recipe 4 | 4 ingredients,1,D20980,Dorulumon,1
+R40771b74f6a396cba6dd,Recipe 4 | 4 ingredients,2,D21764,Pickmon,1
+R40771b74f6a396cba6dd,Recipe 4 | 4 ingredients,3,D23541,Shoutmon X2,1
+R40771b74f6a396cba6dd,Recipe 4 | 4 ingredients,4,D21759,Starmon (2010 anime),1
+R0db85e2cf81e4cd2a2ea,Recipe 5 | 5 ingredients,1,D20981,Ballistamon,1
+R0db85e2cf81e4cd2a2ea,Recipe 5 | 5 ingredients,2,D20980,Dorulumon,1
+R0db85e2cf81e4cd2a2ea,Recipe 5 | 5 ingredients,3,D21764,Pickmon,1
+R0db85e2cf81e4cd2a2ea,Recipe 5 | 5 ingredients,4,D20965,Shoutmon,1
+R0db85e2cf81e4cd2a2ea,Recipe 5 | 5 ingredients,5,D21759,Starmon (2010 anime),1
+Ra698565b975ab4fcd0b9,Recipe 1 | 2 ingredients,1,D20981,Ballistamon,1
+Ra698565b975ab4fcd0b9,Recipe 1 | 2 ingredients,2,D20965,Shoutmon,1
+R69edfc941b8955930a45,Recipe 2 | 2 ingredients,1,D33469,DarkVolumon,1
+R69edfc941b8955930a45,Recipe 2 | 2 ingredients,2,D20965,Shoutmon,1
+Rd535f58d4d79b36c2d30,Recipe 1 | 2 ingredients,1,D20980,Dorulumon,1
+Rd535f58d4d79b36c2d30,Recipe 1 | 2 ingredients,2,D23541,Shoutmon X2,1
+R4a5e314cc637638dd095,Recipe 2 | 3 ingredients,1,D20981,Ballistamon,1
+R4a5e314cc637638dd095,Recipe 2 | 3 ingredients,2,D20980,Dorulumon,1
+R4a5e314cc637638dd095,Recipe 2 | 3 ingredients,3,D20965,Shoutmon,1
+R1a68f52c4bc0a5f5b175,Recipe 1 | 2 ingredients,1,D21764,Pickmon,1
+R1a68f52c4bc0a5f5b175,Recipe 1 | 2 ingredients,2,D21759,Starmon (2010 anime),1
+Raa414f40be497917eeff,Recipe 1 | 2 ingredients,1,D3691,Golemon,1
+Raa414f40be497917eeff,Recipe 1 | 2 ingredients,2,D21760,MailBirdramon,1
+R292a4095feee390e994a,Recipe 1 | 2 ingredients,1,D3516,Daipenmon,1
+R292a4095feee390e994a,Recipe 1 | 2 ingredients,2,D3791,IceDevimon,1
+R53c58358a8216d33535b,Recipe 1 | 3 ingredients,1,D4047,Knightmon,1
+R53c58358a8216d33535b,Recipe 1 | 3 ingredients,2,D7919,PawnChessmon (White),1
+R53c58358a8216d33535b,Recipe 1 | 3 ingredients,3,D23539,Shoutmon X4,1
+R8833560c6bc31e6d0e76,Recipe 2 | 5 ingredients,1,D20981,Ballistamon,1
+R8833560c6bc31e6d0e76,Recipe 2 | 5 ingredients,2,D20980,Dorulumon,1
+R8833560c6bc31e6d0e76,Recipe 2 | 5 ingredients,3,D4047,Knightmon,1
+R8833560c6bc31e6d0e76,Recipe 2 | 5 ingredients,4,D7919,PawnChessmon (White),1
+R8833560c6bc31e6d0e76,Recipe 2 | 5 ingredients,5,D23462,Shoutmon + Star Sword,1
+R48582fad989ec5edb04f,Recipe 3 | 5 ingredients,1,D4047,Knightmon,1
+R48582fad989ec5edb04f,Recipe 3 | 5 ingredients,2,D7919,PawnChessmon (White),1
+R48582fad989ec5edb04f,Recipe 3 | 5 ingredients,3,D21764,Pickmon,1
+R48582fad989ec5edb04f,Recipe 3 | 5 ingredients,4,D23542,Shoutmon X3,1
+R48582fad989ec5edb04f,Recipe 3 | 5 ingredients,5,D21759,Starmon (2010 anime),1
+R7c6daae64f8e7b32a404,Recipe 4 | 6 ingredients,1,D20981,Ballistamon,1
+R7c6daae64f8e7b32a404,Recipe 4 | 6 ingredients,2,D20980,Dorulumon,1
+R7c6daae64f8e7b32a404,Recipe 4 | 6 ingredients,3,D4047,Knightmon,1
+R7c6daae64f8e7b32a404,Recipe 4 | 6 ingredients,4,D7919,PawnChessmon (White),1
+R7c6daae64f8e7b32a404,Recipe 4 | 6 ingredients,5,D20965,Shoutmon,1
+R7c6daae64f8e7b32a404,Recipe 4 | 6 ingredients,6,D22587,Star Sword,1
+Rb0edaff355a5d405a91e,Recipe 5 | 6 ingredients,1,D20980,Dorulumon,1
+Rb0edaff355a5d405a91e,Recipe 5 | 6 ingredients,2,D4047,Knightmon,1
+Rb0edaff355a5d405a91e,Recipe 5 | 6 ingredients,3,D7919,PawnChessmon (White),1
+Rb0edaff355a5d405a91e,Recipe 5 | 6 ingredients,4,D21764,Pickmon,1
+Rb0edaff355a5d405a91e,Recipe 5 | 6 ingredients,5,D23541,Shoutmon X2,1
+Rb0edaff355a5d405a91e,Recipe 5 | 6 ingredients,6,D21759,Starmon (2010 anime),1
+R5026098aef17b687f41a,Recipe 6 | 7 ingredients,1,D20981,Ballistamon,1
+R5026098aef17b687f41a,Recipe 6 | 7 ingredients,2,D20980,Dorulumon,1
+R5026098aef17b687f41a,Recipe 6 | 7 ingredients,3,D4047,Knightmon,1
+R5026098aef17b687f41a,Recipe 6 | 7 ingredients,4,D7919,PawnChessmon (White),1
+R5026098aef17b687f41a,Recipe 6 | 7 ingredients,5,D21764,Pickmon,1
+R5026098aef17b687f41a,Recipe 6 | 7 ingredients,6,D20965,Shoutmon,1
+R5026098aef17b687f41a,Recipe 6 | 7 ingredients,7,D21759,Starmon (2010 anime),1
+R8c1e9146ab488a3f13db,Recipe 1 | 2 ingredients,1,D25633,Beelzemon (2010 anime),1
+R8c1e9146ab488a3f13db,Recipe 1 | 2 ingredients,2,D23539,Shoutmon X4,1
+R4600e712a57a7f3e93f8,Recipe 2 | 4 ingredients,1,D25633,Beelzemon (2010 anime),1
+R4600e712a57a7f3e93f8,Recipe 2 | 4 ingredients,2,D21764,Pickmon,1
+R4600e712a57a7f3e93f8,Recipe 2 | 4 ingredients,3,D23542,Shoutmon X3,1
+R4600e712a57a7f3e93f8,Recipe 2 | 4 ingredients,4,D21759,Starmon (2010 anime),1
+R27107cbfcfe60b14c137,Recipe 3 | 5 ingredients,1,D25633,Beelzemon (2010 anime),1
+R27107cbfcfe60b14c137,Recipe 3 | 5 ingredients,2,D20980,Dorulumon,1
+R27107cbfcfe60b14c137,Recipe 3 | 5 ingredients,3,D21764,Pickmon,1
+R27107cbfcfe60b14c137,Recipe 3 | 5 ingredients,4,D23541,Shoutmon X2,1
+R27107cbfcfe60b14c137,Recipe 3 | 5 ingredients,5,D21759,Starmon (2010 anime),1
+R278585905d241ca72e0d,Recipe 4 | 6 ingredients,1,D20981,Ballistamon,1
+R278585905d241ca72e0d,Recipe 4 | 6 ingredients,2,D25633,Beelzemon (2010 anime),1
+R278585905d241ca72e0d,Recipe 4 | 6 ingredients,3,D20980,Dorulumon,1
+R278585905d241ca72e0d,Recipe 4 | 6 ingredients,4,D21764,Pickmon,1
+R278585905d241ca72e0d,Recipe 4 | 6 ingredients,5,D20965,Shoutmon,1
+R278585905d241ca72e0d,Recipe 4 | 6 ingredients,6,D21759,Starmon (2010 anime),1
+R9058ee6bfdd124f235c4,Recipe 1 | 2 ingredients,1,D22448,Dondokomon,1
+R9058ee6bfdd124f235c4,Recipe 1 | 2 ingredients,2,D20965,Shoutmon,1
+R7e82f0886b3de60b2c47,Recipe 1 | 2 ingredients,1,D20982,Monitamon,1
+R7e82f0886b3de60b2c47,Recipe 1 | 2 ingredients,2,D20965,Shoutmon,1
+R611a8ffd391b8c5e171c,Recipe 1 | 2 ingredients,1,D20981,Ballistamon,1
+R611a8ffd391b8c5e171c,Recipe 1 | 2 ingredients,2,D3748,Mushroomon,1
+R3439aa8c1eb52df3dc70,Recipe 1 | 2 ingredients,1,D20981,Ballistamon,1
+R3439aa8c1eb52df3dc70,Recipe 1 | 2 ingredients,2,D20980,Dorulumon,1
+R02a4557ce9372f035d22,Recipe 1 | 3 ingredients,1,D21764,Pickmon,1
+R02a4557ce9372f035d22,Recipe 1 | 3 ingredients,2,D20965,Shoutmon,1
+R02a4557ce9372f035d22,Recipe 1 | 3 ingredients,3,D21759,Starmon (2010 anime),1
+R508a91e02b35607db388,Recipe 1 | 2 ingredients,1,D114819,Machinedramon Kai,1
+R508a91e02b35607db388,Recipe 1 | 2 ingredients,2,D4203,SkullScorpionmon,1
+Rb76a6bac822427b1cf32,Recipe 1 | 2 ingredients,1,D23539,Shoutmon X4,1
+Rb76a6bac822427b1cf32,Recipe 1 | 2 ingredients,2,D21767,Sparrowmon,1
+R17fab65f0b2f81a6ed62,Recipe 2 | 4 ingredients,1,D20981,Ballistamon,1
+R17fab65f0b2f81a6ed62,Recipe 2 | 4 ingredients,2,D20980,Dorulumon,1
+R17fab65f0b2f81a6ed62,Recipe 2 | 4 ingredients,3,D23462,Shoutmon + Star Sword,1
+R17fab65f0b2f81a6ed62,Recipe 2 | 4 ingredients,4,D21767,Sparrowmon,1
+R6302da6b0ec40cc19423,Recipe 3 | 4 ingredients,1,D21764,Pickmon,1
+R6302da6b0ec40cc19423,Recipe 3 | 4 ingredients,2,D23542,Shoutmon X3,1
+R6302da6b0ec40cc19423,Recipe 3 | 4 ingredients,3,D21767,Sparrowmon,1
+R6302da6b0ec40cc19423,Recipe 3 | 4 ingredients,4,D21759,Starmon (2010 anime),1
+Rf743a94e7254a4500712,Recipe 4 | 5 ingredients,1,D20981,Ballistamon,1
+Rf743a94e7254a4500712,Recipe 4 | 5 ingredients,2,D20980,Dorulumon,1
+Rf743a94e7254a4500712,Recipe 4 | 5 ingredients,3,D20965,Shoutmon,1
+Rf743a94e7254a4500712,Recipe 4 | 5 ingredients,4,D21767,Sparrowmon,1
+Rf743a94e7254a4500712,Recipe 4 | 5 ingredients,5,D22587,Star Sword,1
+R1495b2f8d4740b89dcfc,Recipe 5 | 5 ingredients,1,D20980,Dorulumon,1
+R1495b2f8d4740b89dcfc,Recipe 5 | 5 ingredients,2,D21764,Pickmon,1
+R1495b2f8d4740b89dcfc,Recipe 5 | 5 ingredients,3,D23541,Shoutmon X2,1
+R1495b2f8d4740b89dcfc,Recipe 5 | 5 ingredients,4,D21767,Sparrowmon,1
+R1495b2f8d4740b89dcfc,Recipe 5 | 5 ingredients,5,D21759,Starmon (2010 anime),1
+R4cb4a6a4a1f703495f01,Recipe 6 | 6 ingredients,1,D20981,Ballistamon,1
+R4cb4a6a4a1f703495f01,Recipe 6 | 6 ingredients,2,D20980,Dorulumon,1
+R4cb4a6a4a1f703495f01,Recipe 6 | 6 ingredients,3,D21764,Pickmon,1
+R4cb4a6a4a1f703495f01,Recipe 6 | 6 ingredients,4,D20965,Shoutmon,1
+R4cb4a6a4a1f703495f01,Recipe 6 | 6 ingredients,5,D21767,Sparrowmon,1
+R4cb4a6a4a1f703495f01,Recipe 6 | 6 ingredients,6,D21759,Starmon (2010 anime),1
+R6c953d24a7e325bf9c00,Recipe 1 | 2 ingredients,1,D25576,Chibickmon,1
+R6c953d24a7e325bf9c00,Recipe 1 | 2 ingredients,2,D21764,Pickmon,1
+Rf2ff7f89c88188175b55,Recipe 1 | 2 ingredients,1,D26422,Deckerdramon,1
+Rf2ff7f89c88188175b55,Recipe 1 | 2 ingredients,2,D23077,MetalGreymon (2010 anime),1
+R1f6d9fba7596f525306f,Recipe 2 | 3 ingredients,1,D26422,Deckerdramon,1
+R1f6d9fba7596f525306f,Recipe 2 | 3 ingredients,2,D21246,Greymon (2010 anime),1
+R1f6d9fba7596f525306f,Recipe 2 | 3 ingredients,3,D21760,MailBirdramon,1
+Reddfb0eb811fb02347cf,Recipe 1 | 2 ingredients,1,D25709,DeadlyAxemon,1
+Reddfb0eb811fb02347cf,Recipe 1 | 2 ingredients,2,D25708,SkullKnightmon,1
+Rd428a61c4ec10bd9b3ad,Recipe 1 | 2 ingredients,1,D25709,DeadlyAxemon,1
+Rd428a61c4ec10bd9b3ad,Recipe 1 | 2 ingredients,2,D25708,SkullKnightmon,1
+R35675312430d20ea5cd6,Recipe 1 | 2 ingredients,1,D23539,Shoutmon X4,1
+R35675312430d20ea5cd6,Recipe 1 | 2 ingredients,2,D27372,Spadamon,1
+R7db8d7bcddf14128ca2d,Recipe 2 | 4 ingredients,1,D21764,Pickmon,1
+R7db8d7bcddf14128ca2d,Recipe 2 | 4 ingredients,2,D23542,Shoutmon X3,1
+R7db8d7bcddf14128ca2d,Recipe 2 | 4 ingredients,3,D27372,Spadamon,1
+R7db8d7bcddf14128ca2d,Recipe 2 | 4 ingredients,4,D21759,Starmon (2010 anime),1
+Ra41bef307d46e75a56ac,Recipe 3 | 6 ingredients,1,D20981,Ballistamon,1
+Ra41bef307d46e75a56ac,Recipe 3 | 6 ingredients,2,D20980,Dorulumon,1
+Ra41bef307d46e75a56ac,Recipe 3 | 6 ingredients,3,D21764,Pickmon,1
+Ra41bef307d46e75a56ac,Recipe 3 | 6 ingredients,4,D20965,Shoutmon,1
+Ra41bef307d46e75a56ac,Recipe 3 | 6 ingredients,5,D27372,Spadamon,1
+Ra41bef307d46e75a56ac,Recipe 3 | 6 ingredients,6,D21759,Starmon (2010 anime),1
+R49190b57049b9b872724,Recipe 1 | 3 ingredients,1,D21763,DarkKnightmon,1
+R49190b57049b9b872724,Recipe 1 | 3 ingredients,2,D1864,SkullGreymon,1
+R49190b57049b9b872724,Recipe 1 | 3 ingredients,3,D3937,SkullSatamon,1
+R94a750c439c83ed2e13c,Recipe 1 | 3 ingredients,1,D3777,Candlemon,1
+R94a750c439c83ed2e13c,Recipe 1 | 3 ingredients,2,D28846,Shortmon,1
+R94a750c439c83ed2e13c,Recipe 1 | 3 ingredients,3,D28849,Weddinmon,1
+Rd2164e45e1dcfe6de684,Recipe 1 | 2 ingredients,1,D1832,Agumon,1
+Rd2164e45e1dcfe6de684,Recipe 1 | 2 ingredients,2,D5387,Gabumon,1
+R442f33406bd9b13db1d9,Recipe 2 | 2 ingredients,1,D2900,Garurumon,1
+R442f33406bd9b13db1d9,Recipe 2 | 2 ingredients,2,D2906,Greymon,1
+R5e582b0253fc723270f1,Recipe 3 | 2 ingredients,1,D2925,MetalGarurumon,1
+R5e582b0253fc723270f1,Recipe 3 | 2 ingredients,2,D2889,WarGreymon,1
+R3907bd125517a2b9b588,Recipe 4 | 2 ingredients,1,D7034,MetalGreymon (Vaccine),1
+R3907bd125517a2b9b588,Recipe 4 | 2 ingredients,2,D2918,WereGarurumon,1
+R1920d522d95f26ad46a2,Recipe 1 | 4 ingredients,1,D2902,Andromon,1
+R1920d522d95f26ad46a2,Recipe 1 | 4 ingredients,2,D4058,Megadramon,1
+R1920d522d95f26ad46a2,Recipe 1 | 4 ingredients,3,D3962,MetalMamemon,1
+R1920d522d95f26ad46a2,Recipe 1 | 4 ingredients,4,D4027,MetalTyrannomon,1
+Rfbad76331f9f804f9ca8,Recipe 1 | 2 ingredients,1,D4019,Matadormon,1
+Rfbad76331f9f804f9ca8,Recipe 1 | 2 ingredients,2,D2916,Mummymon,1
+Rd090d1fba2185932e6fa,Recipe 1 | 2 ingredients,1,D1743,Bearmon,1
+Rd090d1fba2185932e6fa,Recipe 1 | 2 ingredients,2,D22385,Guilmon,1
+R951962538e8dc68a3dbb,Recipe 1 | 2 ingredients,1,D21763,DarkKnightmon,1
+R951962538e8dc68a3dbb,Recipe 1 | 2 ingredients,2,D23542,Shoutmon X3,1
+R39d9f90eccd50e8c5514,Recipe 2 | 3 ingredients,1,D21763,DarkKnightmon,1
+R39d9f90eccd50e8c5514,Recipe 2 | 3 ingredients,2,D20980,Dorulumon,1
+R39d9f90eccd50e8c5514,Recipe 2 | 3 ingredients,3,D23541,Shoutmon X2,1
+R1cfb54452bf97e008b66,Recipe 3 | 3 ingredients,1,D25709,DeadlyAxemon,1
+R1cfb54452bf97e008b66,Recipe 3 | 3 ingredients,2,D23542,Shoutmon X3,1
+R1cfb54452bf97e008b66,Recipe 3 | 3 ingredients,3,D25708,SkullKnightmon,1
+R472bc49df73629993961,Recipe 1 | 2 ingredients,1,D23077,MetalGreymon (2010 anime),1
+R472bc49df73629993961,Recipe 1 | 2 ingredients,2,D23542,Shoutmon X3,1
+R7e1bcb26cc9ecfb77cd6,Recipe 2 | 3 ingredients,1,D20980,Dorulumon,1
+R7e1bcb26cc9ecfb77cd6,Recipe 2 | 3 ingredients,2,D23077,MetalGreymon (2010 anime),1
+R7e1bcb26cc9ecfb77cd6,Recipe 2 | 3 ingredients,3,D23541,Shoutmon X2,1
+Ra0eeaad3231ab4e64a91,Recipe 3 | 3 ingredients,1,D21246,Greymon (2010 anime),1
+Ra0eeaad3231ab4e64a91,Recipe 3 | 3 ingredients,2,D21760,MailBirdramon,1
+Ra0eeaad3231ab4e64a91,Recipe 3 | 3 ingredients,3,D23542,Shoutmon X3,1
+R9a48ce1a75fd3f38046d,Recipe 1 | 2 ingredients,1,D21763,DarkKnightmon,1
+R9a48ce1a75fd3f38046d,Recipe 1 | 2 ingredients,2,D29175,Tuwarmon,1
+R2d9dffa4ac801c11f720,Recipe 2 | 3 ingredients,1,D25709,DeadlyAxemon,1
+R2d9dffa4ac801c11f720,Recipe 2 | 3 ingredients,2,D25708,SkullKnightmon,1
+R2d9dffa4ac801c11f720,Recipe 2 | 3 ingredients,3,D29175,Tuwarmon,1
+Rf0e3d0dbb94e3b98f4af,Recipe 1 | 2 ingredients,1,D7919,PawnChessmon (White),1
+Rf0e3d0dbb94e3b98f4af,Recipe 1 | 2 ingredients,2,D20965,Shoutmon,1
+R6cf188cc9dd172f43a78,Recipe 1 | 2 ingredients,1,D21880,Cutemon,1
+R6cf188cc9dd172f43a78,Recipe 1 | 2 ingredients,2,D20965,Shoutmon,1
+R8208ae9340e56a2b3b93,Recipe 1 | 2 ingredients,1,D3710,Jijimon,1
+R8208ae9340e56a2b3b93,Recipe 1 | 2 ingredients,2,D20965,Shoutmon,1
+R6b99e4a5bf840f26a0fd,Recipe 1 | 2 ingredients,1,D20981,Ballistamon,1
+R6b99e4a5bf840f26a0fd,Recipe 1 | 2 ingredients,2,D3810,Bastemon,1
+R5b519631c6055b5e692c,Recipe 1 | 2 ingredients,1,D21763,DarkKnightmon,1
+R5b519631c6055b5e692c,Recipe 1 | 2 ingredients,2,D23077,MetalGreymon (2010 anime),1
+Rb99e15294e72d4e420ba,Recipe 2 | 3 ingredients,1,D21763,DarkKnightmon,1
+Rb99e15294e72d4e420ba,Recipe 2 | 3 ingredients,2,D21246,Greymon (2010 anime),1
+Rb99e15294e72d4e420ba,Recipe 2 | 3 ingredients,3,D21760,MailBirdramon,1
+R5b4a00f3633664516904,Recipe 3 | 3 ingredients,1,D25709,DeadlyAxemon,1
+R5b4a00f3633664516904,Recipe 3 | 3 ingredients,2,D23077,MetalGreymon (2010 anime),1
+R5b4a00f3633664516904,Recipe 3 | 3 ingredients,3,D25708,SkullKnightmon,1
+Rccaedcf7830abfcfe74e,Recipe 4 | 4 ingredients,1,D25709,DeadlyAxemon,1
+Rccaedcf7830abfcfe74e,Recipe 4 | 4 ingredients,2,D21246,Greymon (2010 anime),1
+Rccaedcf7830abfcfe74e,Recipe 4 | 4 ingredients,3,D21760,MailBirdramon,1
+Rccaedcf7830abfcfe74e,Recipe 4 | 4 ingredients,4,D25708,SkullKnightmon,1
+Rb4c2dc7d8fedf1289c7d,Recipe 1 | 2 ingredients,1,D24364,Bombmon,1
+Rb4c2dc7d8fedf1289c7d,Recipe 1 | 2 ingredients,2,D27142,DeckerGreymon,1
+R9e82a9d3deb82a387382,Recipe 1 | 2 ingredients,1,D25709,DeadlyAxemon,1
+R9e82a9d3deb82a387382,Recipe 1 | 2 ingredients,2,D25708,SkullKnightmon,1
+R721e687516f7d668527f,Recipe 1 | 2 ingredients,1,D25633,Beelzemon (2010 anime),1
+R721e687516f7d668527f,Recipe 1 | 2 ingredients,2,D27039,Shoutmon X5,1
+R89633849ef317cff0326,Recipe 2 | 2 ingredients,1,D26195,Shoutmon X4B,1
+R89633849ef317cff0326,Recipe 2 | 2 ingredients,2,D21767,Sparrowmon,1
+Rc755abdd928ea3b24e70,Recipe 3 | 3 ingredients,1,D25633,Beelzemon (2010 anime),1
+Rc755abdd928ea3b24e70,Recipe 3 | 3 ingredients,2,D23539,Shoutmon X4,1
+Rc755abdd928ea3b24e70,Recipe 3 | 3 ingredients,3,D21767,Sparrowmon,1
+Rb8e16880bac3eee357e1,Recipe 4 | 7 ingredients,1,D20981,Ballistamon,1
+Rb8e16880bac3eee357e1,Recipe 4 | 7 ingredients,2,D25633,Beelzemon (2010 anime),1
+Rb8e16880bac3eee357e1,Recipe 4 | 7 ingredients,3,D20980,Dorulumon,1
+Rb8e16880bac3eee357e1,Recipe 4 | 7 ingredients,4,D21764,Pickmon,1
+Rb8e16880bac3eee357e1,Recipe 4 | 7 ingredients,5,D20965,Shoutmon,1
+Rb8e16880bac3eee357e1,Recipe 4 | 7 ingredients,6,D21767,Sparrowmon,1
+Rb8e16880bac3eee357e1,Recipe 4 | 7 ingredients,7,D21759,Starmon (2010 anime),1
+R9b8e88f6f90fe0ce41e9,Recipe 5 | 7 ingredients,1,D20981,Ballistamon,1
+R9b8e88f6f90fe0ce41e9,Recipe 5 | 7 ingredients,2,D2891,Beelzemon,1
+R9b8e88f6f90fe0ce41e9,Recipe 5 | 7 ingredients,3,D20980,Dorulumon,1
+R9b8e88f6f90fe0ce41e9,Recipe 5 | 7 ingredients,4,D21764,Pickmon,1
+R9b8e88f6f90fe0ce41e9,Recipe 5 | 7 ingredients,5,D20965,Shoutmon,1
+R9b8e88f6f90fe0ce41e9,Recipe 5 | 7 ingredients,6,D21767,Sparrowmon,1
+R9b8e88f6f90fe0ce41e9,Recipe 5 | 7 ingredients,7,D21759,Starmon (2010 anime),1
+R3499e2c5d201dea8ce46,Recipe 1 | 2 ingredients,1,D3827,Monzaemon,1
+R3499e2c5d201dea8ce46,Recipe 1 | 2 ingredients,2,D4048,WaruMonzaemon,1
+R6d155397b82111774e65,Recipe 1 | 2 ingredients,1,D28094,Shoutmon X4S,1
+R6d155397b82111774e65,Recipe 1 | 2 ingredients,2,D21767,Sparrowmon,1
+Rc88747e1ee0bd58f0514,Recipe 2 | 2 ingredients,1,D27039,Shoutmon X5,1
+Rc88747e1ee0bd58f0514,Recipe 2 | 2 ingredients,2,D27372,Spadamon,1
+Re578a705a57f91e8ecb8,Recipe 3 | 3 ingredients,1,D23539,Shoutmon X4,1
+Re578a705a57f91e8ecb8,Recipe 3 | 3 ingredients,2,D27372,Spadamon,1
+Re578a705a57f91e8ecb8,Recipe 3 | 3 ingredients,3,D21767,Sparrowmon,1
+R6fd6cc96b2424cb2d646,Recipe 1 | 2 ingredients,1,D30000,OmniShoutmon,1
+R6fd6cc96b2424cb2d646,Recipe 1 | 2 ingredients,2,D30718,ZekeGreymon,1
+Raf7bb2c69982b33af8d7,Recipe 1 | 3 ingredients,1,D20981,Ballistamon,1
+Raf7bb2c69982b33af8d7,Recipe 1 | 3 ingredients,2,D20980,Dorulumon,1
+Raf7bb2c69982b33af8d7,Recipe 1 | 3 ingredients,3,D23077,MetalGreymon (2010 anime),1
+R87cf1a85e766660ebbf3,Recipe 1 | 2 ingredients,1,D30658,Shoutmon DX,1
+R87cf1a85e766660ebbf3,Recipe 1 | 2 ingredients,2,D27039,Shoutmon X5,1
+R046ab1c86229d51c1189,Recipe 2 | 3 ingredients,1,D30000,OmniShoutmon,1
+R046ab1c86229d51c1189,Recipe 2 | 3 ingredients,2,D27039,Shoutmon X5,1
+R046ab1c86229d51c1189,Recipe 2 | 3 ingredients,3,D30718,ZekeGreymon,1
+R42d24b2e765d640e458c,Recipe 3 | 3 ingredients,1,D30658,Shoutmon DX,1
+R42d24b2e765d640e458c,Recipe 3 | 3 ingredients,2,D23539,Shoutmon X4,1
+R42d24b2e765d640e458c,Recipe 3 | 3 ingredients,3,D21767,Sparrowmon,1
+Rc7b4b52389150fcb2e13,Recipe 4 | 6 ingredients,1,D20981,Ballistamon,1
+Rc7b4b52389150fcb2e13,Recipe 4 | 6 ingredients,2,D20980,Dorulumon,1
+Rc7b4b52389150fcb2e13,Recipe 4 | 6 ingredients,3,D21764,Pickmon,1
+Rc7b4b52389150fcb2e13,Recipe 4 | 6 ingredients,4,D30658,Shoutmon DX,1
+Rc7b4b52389150fcb2e13,Recipe 4 | 6 ingredients,5,D21767,Sparrowmon,1
+Rc7b4b52389150fcb2e13,Recipe 4 | 6 ingredients,6,D21759,Starmon (2010 anime),1
+R7c8591753db4496826b2,Recipe 5 | 7 ingredients,1,D20981,Ballistamon,1
+R7c8591753db4496826b2,Recipe 5 | 7 ingredients,2,D20980,Dorulumon,1
+R7c8591753db4496826b2,Recipe 5 | 7 ingredients,3,D30000,OmniShoutmon,1
+R7c8591753db4496826b2,Recipe 5 | 7 ingredients,4,D21764,Pickmon,1
+R7c8591753db4496826b2,Recipe 5 | 7 ingredients,5,D21767,Sparrowmon,1
+R7c8591753db4496826b2,Recipe 5 | 7 ingredients,6,D21759,Starmon (2010 anime),1
+R7c8591753db4496826b2,Recipe 5 | 7 ingredients,7,D30718,ZekeGreymon,1
+Rdf22df96daf7bab4d444,Recipe 1 | 2 ingredients,1,D65858,Dorbickmon Darkness Mode One,1
+Rdf22df96daf7bab4d444,Recipe 1 | 2 ingredients,2,D3562,Flarerizamon,1
+Rb7caa4a174348ae8e46e,Recipe 1 | 2 ingredients,1,D58934,DarkKnightmon (Lilithmon),1
+Rb7caa4a174348ae8e46e,Recipe 1 | 2 ingredients,2,D5676,Millenniummon,1
+Rb4d978e8d89b8638a815,Recipe 1 | 2 ingredients,1,D25633,Beelzemon (2010 anime),1
+Rb4d978e8d89b8638a815,Recipe 1 | 2 ingredients,2,D3561,Deputymon,1
+Rac39924ee58b17d7b667,Recipe 1 | 2 ingredients,1,D31564,Mervamon,1
+Rac39924ee58b17d7b667,Recipe 1 | 2 ingredients,2,D21767,Sparrowmon,1
+Rfe180611292f8e9c66ee,Recipe 1 | 3 ingredients,1,D29374,Hi-VisionMonitamon,1
+Rfe180611292f8e9c66ee,Recipe 1 | 3 ingredients,2,D31564,Mervamon,1
+Rfe180611292f8e9c66ee,Recipe 1 | 3 ingredients,3,D4240,Wisemon,1
+R7b41774e932d742754ea,Recipe 1 | 2 ingredients,1,D25709,DeadlyAxemon,1
+R7b41774e932d742754ea,Recipe 1 | 2 ingredients,2,D29175,Tuwarmon,1
+Rbef8e520a61c0d6d0e4e,Recipe 1 | 2 ingredients,1,D2958,BlackMetalGarurumon,1
+Rbef8e520a61c0d6d0e4e,Recipe 1 | 2 ingredients,2,D3897,BlackWarGreymon,1
+Ra170bbd3bb193739c60d,Recipe 2 | 2 ingredients,1,D2925,MetalGarurumon,1
+Ra170bbd3bb193739c60d,Recipe 2 | 2 ingredients,2,D2889,WarGreymon,1
+R23fb0b26998a31e6d072,Recipe 1 | 2 ingredients,1,D20981,Ballistamon,1
+R23fb0b26998a31e6d072,Recipe 1 | 2 ingredients,2,D21767,Sparrowmon,1
+R44cc0cdef31ae65a443b,Recipe 1 | 2 ingredients,1,D22439,Bagramon,1
+R44cc0cdef31ae65a443b,Recipe 1 | 2 ingredients,2,D21763,DarkKnightmon,1
+R1e21c49e813828bcbc79,Recipe 2 | 3 ingredients,1,D22439,Bagramon,1
+R1e21c49e813828bcbc79,Recipe 2 | 3 ingredients,2,D25709,DeadlyAxemon,1
+R1e21c49e813828bcbc79,Recipe 2 | 3 ingredients,3,D25708,SkullKnightmon,1
+R7d070a21cb42b17f1ec2,Recipe 1 | 2 ingredients,1,D3384,Beetlemon,1
+R7d070a21cb42b17f1ec2,Recipe 1 | 2 ingredients,2,D4094,MetalKabuterimon,1
+Rec5120cc3e1d73966131,Recipe 1 | 7 ingredients,1,D3681,Centarumon,1
+Rec5120cc3e1d73966131,Recipe 1 | 7 ingredients,2,D3759,Cerberusmon,1
+Rec5120cc3e1d73966131,Recipe 1 | 7 ingredients,3,D3518,Eaglemon,1
+Rec5120cc3e1d73966131,Recipe 1 | 7 ingredients,4,D31565,Gravimon,1
+Rec5120cc3e1d73966131,Recipe 1 | 7 ingredients,5,D4032,HippoGryphonmon,1
+Rec5120cc3e1d73966131,Recipe 1 | 7 ingredients,6,D3159,Sagittarimon,1
+Rec5120cc3e1d73966131,Recipe 1 | 7 ingredients,7,D3434,Thunderbirdmon,1
+Rd9494d2b3a14ff247739,Recipe 1 | 3 ingredients,1,D3707,Dobermon,1
+Rd9494d2b3a14ff247739,Recipe 1 | 3 ingredients,2,D1516,Grizzlymon,1
+Rd9494d2b3a14ff247739,Recipe 1 | 3 ingredients,3,D3427,Sethmon,1
+R1cea51593e09ce4d1dfd,Recipe 1 | 2 ingredients,1,D6170,Korikakumon,1
+R1cea51593e09ce4d1dfd,Recipe 1 | 2 ingredients,2,D1515,Kumamon,1
+R060e7fec403915cf6224,Recipe 1 | 2 ingredients,1,D35563,Apollomon Whispered,1
+R060e7fec403915cf6224,Recipe 1 | 2 ingredients,2,D25709,DeadlyAxemon,1
+R024a6e02004b6e281a45,Recipe 1 | 2 ingredients,1,D3557,Akatorimon,1
+R024a6e02004b6e281a45,Recipe 1 | 2 ingredients,2,D3700,Kokatorimon,1
+R615580aa7f6f5c18308f,Recipe 1 | 2 ingredients,1,D3784,Silphymon,1
+R615580aa7f6f5c18308f,Recipe 1 | 2 ingredients,2,D3593,Sinduramon,1
+R469cd27f95a747ed9cf8,Recipe 1 | 7 ingredients,1,D3216,Apollomon,1
+R469cd27f95a747ed9cf8,Recipe 1 | 7 ingredients,2,D31114,Dorbickmon,1
+R469cd27f95a747ed9cf8,Recipe 1 | 7 ingredients,3,D31565,Gravimon,1
+R469cd27f95a747ed9cf8,Recipe 1 | 7 ingredients,4,D31045,NeoMyotismon,1
+R469cd27f95a747ed9cf8,Recipe 1 | 7 ingredients,5,D31567,Olegmon,1
+R469cd27f95a747ed9cf8,Recipe 1 | 7 ingredients,6,D66455,Splashmon Darkness Mode 2,1
+R469cd27f95a747ed9cf8,Recipe 1 | 7 ingredients,7,D31566,Zamielmon,1
+R39e766888b57a561cc31,Recipe 1 | 4 ingredients,1,D36627,Cho-Hakkaimon,1
+R39e766888b57a561cc31,Recipe 1 | 4 ingredients,2,D36920,Gokuumon,1
+R39e766888b57a561cc31,Recipe 1 | 4 ingredients,3,D36648,Sanzomon,1
+R39e766888b57a561cc31,Recipe 1 | 4 ingredients,4,D4108,Shawjamon,1
+Rcfa1d339e0fc4e6a363f,Recipe 1 | 2 ingredients,1,D4390,Angemon,1
+Rcfa1d339e0fc4e6a363f,Recipe 1 | 2 ingredients,2,D5388,Armadillomon,1
+Rad4f08fc56535ef6eb42,Recipe 1 | 5 ingredients,1,D31114,Dorbickmon,1
+Rad4f08fc56535ef6eb42,Recipe 1 | 5 ingredients,2,D31565,Gravimon,1
+Rad4f08fc56535ef6eb42,Recipe 1 | 5 ingredients,3,D31045,NeoMyotismon,1
+Rad4f08fc56535ef6eb42,Recipe 1 | 5 ingredients,4,D66455,Splashmon Darkness Mode 2,1
+Rad4f08fc56535ef6eb42,Recipe 1 | 5 ingredients,5,D31566,Zamielmon,1
+R2054c609e533cbc6ea39,Recipe 1 | 5 ingredients,1,D20981,Ballistamon,1
+R2054c609e533cbc6ea39,Recipe 1 | 5 ingredients,2,D20980,Dorulumon,1
+R2054c609e533cbc6ea39,Recipe 1 | 5 ingredients,3,D21764,Pickmon,1
+R2054c609e533cbc6ea39,Recipe 1 | 5 ingredients,4,D30658,Shoutmon DX,1
+R2054c609e533cbc6ea39,Recipe 1 | 5 ingredients,5,D21759,Starmon (2010 anime),1
+R7e59e724048ef16bf7c6,Recipe 1 | 2 ingredients,1,D3305,Kogamon,1
+R7e59e724048ef16bf7c6,Recipe 1 | 2 ingredients,2,D3712,Ninjamon,1
+R4672ea33ddeb6027f79f,Recipe 1 | 2 ingredients,1,D3766,ExVeemon,1
+R4672ea33ddeb6027f79f,Recipe 1 | 2 ingredients,2,D2927,Stingmon,1
+R018de8a6022e8fc6e0d4,Recipe 1 | 2 ingredients,1,D2925,MetalGarurumon,1
+R018de8a6022e8fc6e0d4,Recipe 1 | 2 ingredients,2,D2889,WarGreymon,1
+R68bfafe3ddd957fc0131,Recipe 1 | 2 ingredients,1,D25959,Cyberdramon (2010 anime),1
+R68bfafe3ddd957fc0131,Recipe 1 | 2 ingredients,2,D3030,Dracomon,1
+Rba838a5372f98e6be081,Recipe 1 | 3 ingredients,1,D3691,Golemon,1
+Rba838a5372f98e6be081,Recipe 1 | 3 ingredients,2,D3710,Jijimon,1
+Rba838a5372f98e6be081,Recipe 1 | 3 ingredients,3,D5395,Kamemon,1
+R2ce6ff58b8fc2596a199,Recipe 1 | 2 ingredients,1,D24365,Gaossmon,1
+R2ce6ff58b8fc2596a199,Recipe 1 | 2 ingredients,2,D7919,PawnChessmon (White),1
+Re10c6afa35ec6b096b1c,Recipe 1 | 2 ingredients,1,D4047,Knightmon,1
+Re10c6afa35ec6b096b1c,Recipe 1 | 2 ingredients,2,D4240,Wisemon,1
+R50dde1ce65430c0cbb81,Recipe 1 | 2 ingredients,1,D2927,Stingmon,1
+R50dde1ce65430c0cbb81,Recipe 1 | 2 ingredients,2,D5492,Veemon,1
+R5bdb3170474f887bbf7b,Recipe 1 | 6 ingredients,1,D2903,DemiDevimon,1
+R5bdb3170474f887bbf7b,Recipe 1 | 6 ingredients,2,D1863,LadyDevimon,1
+R5bdb3170474f887bbf7b,Recipe 1 | 6 ingredients,3,D5631,Myotismon,1
+R5bdb3170474f887bbf7b,Recipe 1 | 6 ingredients,4,D2907,Puppetmon,1
+R5bdb3170474f887bbf7b,Recipe 1 | 6 ingredients,5,D3937,SkullSatamon,1
+R5bdb3170474f887bbf7b,Recipe 1 | 6 ingredients,6,D3705,Vilemon,1
+Rd09bd49ec4343ff7e8fa,Recipe 1 | 2 ingredients,1,D37941,Arresterdramon,1
+Rd09bd49ec4343ff7e8fa,Recipe 1 | 2 ingredients,2,D4027,MetalTyrannomon,1
+Re6fbe1f57cf5b4947016,Recipe 1 | 2 ingredients,1,D36284,Gumdramon,1
+Re6fbe1f57cf5b4947016,Recipe 1 | 2 ingredients,2,D1511,Kotemon,1
+Ra69c7938e9a1679f35fb,Recipe 1 | 2 ingredients,1,D37941,Arresterdramon,1
+Ra69c7938e9a1679f35fb,Recipe 1 | 2 ingredients,2,D36921,Sagomon,1
+Rcbe46b383b0865dd7c9e,Recipe 2 | 2 ingredients,1,D36284,Gumdramon,1
+Rcbe46b383b0865dd7c9e,Recipe 2 | 2 ingredients,2,D36921,Sagomon,1
+R5cedaf27ddd71aa031c2,Recipe 1 | 2 ingredients,1,D1863,LadyDevimon,1
+R5cedaf27ddd71aa031c2,Recipe 1 | 2 ingredients,2,D1989,MarineDevimon,1
+R202516af1cbb40d4e107,Recipe 1 | 2 ingredients,1,D37941,Arresterdramon,1
+R202516af1cbb40d4e107,Recipe 1 | 2 ingredients,2,D3707,Dobermon,1
+Rff3930a182fa35bd3d38,Recipe 1 | 2 ingredients,1,D37941,Arresterdramon,1
+Rff3930a182fa35bd3d38,Recipe 1 | 2 ingredients,2,D21767,Sparrowmon,1
+Re6f9c43d6d7b96f20cc8,Recipe 1 | 2 ingredients,1,D3765,Cherrymon,1
+Re6f9c43d6d7b96f20cc8,Recipe 1 | 2 ingredients,2,D4058,Megadramon,1
+Rf132e2ab97d31111cabe,Recipe 1 | 2 ingredients,1,D3700,Kokatorimon,1
+Rf132e2ab97d31111cabe,Recipe 1 | 2 ingredients,2,D3772,Kuwagamon,1
+Rdcc6f4ac728fd7736bff,Recipe 1 | 2 ingredients,1,D21764,Pickmon,1
+Rdcc6f4ac728fd7736bff,Recipe 1 | 2 ingredients,2,D21759,Starmon (2010 anime),1
+R60aa13949dceba01eb24,Recipe 1 | 5 ingredients,1,D39749,AtlurBallistamon,1
+R60aa13949dceba01eb24,Recipe 1 | 5 ingredients,2,D39751,JaegerDorulumon,1
+R60aa13949dceba01eb24,Recipe 1 | 5 ingredients,3,D30000,OmniShoutmon,1
+R60aa13949dceba01eb24,Recipe 1 | 5 ingredients,4,D39750,RaptorSparrowmon,1
+R60aa13949dceba01eb24,Recipe 1 | 5 ingredients,5,D30718,ZekeGreymon,1
+R970e3fcc46f4b5d130b4,Recipe 1 | 2 ingredients,1,D3733,Frigimon,1
+R970e3fcc46f4b5d130b4,Recipe 1 | 2 ingredients,2,D1873,MudFrigimon,1
+R6b0b01d8e7522ef9656a,Recipe 1 | 2 ingredients,1,D5642,BanchoLeomon,1
+R6b0b01d8e7522ef9656a,Recipe 1 | 2 ingredients,2,D4049,Darkdramon,1
+R1315da435589f08d7d66,Recipe 1 | 2 ingredients,1,D3777,Candlemon,1
+R1315da435589f08d7d66,Recipe 1 | 2 ingredients,2,D3497,Opossummon,1
+R8a90d5cf350a630423bd,Recipe 1 | 2 ingredients,1,D20980,Dorulumon,1
+R8a90d5cf350a630423bd,Recipe 1 | 2 ingredients,2,D30000,OmniShoutmon,1
+R110b2f689c3d73eda846,Recipe 1 | 2 ingredients,1,D37941,Arresterdramon,1
+R110b2f689c3d73eda846,Recipe 1 | 2 ingredients,2,D3776,Blossomon,1
+Re7eeaba2ec87883fd6c8,Recipe 1 | 2 ingredients,1,D3743,Plesiomon,1
+Re7eeaba2ec87883fd6c8,Recipe 1 | 2 ingredients,2,D3594,Submarimon,1
+R232d61a7f1095b1694fb,Recipe 1 | 2 ingredients,1,D37941,Arresterdramon,1
+R232d61a7f1095b1694fb,Recipe 1 | 2 ingredients,2,D38740,GigaBreakdramon,1
+R915064a3e3064c23b7c6,Recipe 1 | 2 ingredients,1,D2907,Puppetmon,1
+R915064a3e3064c23b7c6,Recipe 1 | 2 ingredients,2,D82358,Shoutmon (King Version),1
+R9717a1d318b2d3d3c3c4,Recipe 1 | 2 ingredients,1,D5395,Kamemon,1
+R9717a1d318b2d3d3c3c4,Recipe 1 | 2 ingredients,2,D82358,Shoutmon (King Version),1
+Rc48d5485d67c30bb1005,Recipe 1 | 2 ingredients,1,D3383,Astamon,1
+Rc48d5485d67c30bb1005,Recipe 1 | 2 ingredients,2,D4053,Triceramon,1
+R4ac6badf0a7d52504b6d,Recipe 1 | 2 ingredients,1,D37941,Arresterdramon,1
+R4ac6badf0a7d52504b6d,Recipe 1 | 2 ingredients,2,D3763,Ogremon,1
+R2868c9ff6e20d8e8fab3,Recipe 1 | 2 ingredients,1,D37941,Arresterdramon,1
+R2868c9ff6e20d8e8fab3,Recipe 1 | 2 ingredients,2,D3383,Astamon,1
+Rf89be2b69b58fa5bd100,Recipe 1 | 2 ingredients,1,D20981,Ballistamon,1
+Rf89be2b69b58fa5bd100,Recipe 1 | 2 ingredients,2,D3561,Deputymon,1
+R2fb586ddbfba265d1167,Recipe 1 | 2 ingredients,1,D20980,Dorulumon,1
+R2fb586ddbfba265d1167,Recipe 1 | 2 ingredients,2,D7919,PawnChessmon (White),1
+R4885a19e739f430344b6,Recipe 1 | 2 ingredients,1,D25633,Beelzemon (2010 anime),1
+R4885a19e739f430344b6,Recipe 1 | 2 ingredients,2,D31564,Mervamon,1
+R4b4aa46fad8d0174ea91,Recipe 1 | 2 ingredients,1,D4025,SuperStarmon,1
+R4b4aa46fad8d0174ea91,Recipe 1 | 2 ingredients,2,D29175,Tuwarmon,1
+R03ce677691de453ccd1e,Recipe 1 | 2 ingredients,1,D3383,Astamon,1
+R03ce677691de453ccd1e,Recipe 1 | 2 ingredients,2,D3759,Cerberusmon,1
+Rb12627cae41c741a71ad,Recipe 1 | 3 ingredients,1,D20980,Dorulumon,1
+Rb12627cae41c741a71ad,Recipe 1 | 3 ingredients,2,D21764,Pickmon,1
+Rb12627cae41c741a71ad,Recipe 1 | 3 ingredients,3,D21759,Starmon (2010 anime),1
+R229761a84ef901f5d36c,Recipe 1 | 3 ingredients,1,D25633,Beelzemon (2010 anime),1
+R229761a84ef901f5d36c,Recipe 1 | 3 ingredients,2,D21764,Pickmon,1
+R229761a84ef901f5d36c,Recipe 1 | 3 ingredients,3,D21759,Starmon (2010 anime),1
+R42a2dfc6e43fc59cb7da,Recipe 1 | 2 ingredients,1,D20981,Ballistamon,1
+R42a2dfc6e43fc59cb7da,Recipe 1 | 2 ingredients,2,D20965,Shoutmon,1
+R43a3c404446990158c3d,Recipe 1 | 2 ingredients,1,D1863,LadyDevimon,1
+R43a3c404446990158c3d,Recipe 1 | 2 ingredients,2,D1989,MarineDevimon,1
+Rccc9096c3363b3a26b40,Recipe 1 | 2 ingredients,1,D1453,Kimeramon,1
+Rccc9096c3363b3a26b40,Recipe 1 | 2 ingredients,2,D2887,Machinedramon,1
+Red9f0695f16819d70129,Recipe 1 | 2 ingredients,1,D59646,DarkKnightmon (Blastmon),1
+Red9f0695f16819d70129,Recipe 1 | 2 ingredients,2,D1876,Lilithmon,1
+R7fbccb96618535c20421,Recipe 1 | 2 ingredients,1,D22447,MadLeomon,1
+R7fbccb96618535c20421,Recipe 1 | 2 ingredients,2,D4103,Orochimon,1
+Re4cd44ebad06950c63d3,Recipe 1 | 2 ingredients,1,D59645,DarkKnightmon (Duskmon),1
+Re4cd44ebad06950c63d3,Recipe 1 | 2 ingredients,2,D4097,Gulfmon,1
+Rbbef10af62e00725ef82,Recipe 1 | 2 ingredients,1,D21763,DarkKnightmon,1
+Rbbef10af62e00725ef82,Recipe 1 | 2 ingredients,2,D3270,Duskmon,1
+Re264b483692131a9829a,Recipe 1 | 2 ingredients,1,D22888,Blastmon,1
+Re264b483692131a9829a,Recipe 1 | 2 ingredients,2,D59642,DarkKnightmon (Gulfmon),1
+R3d19e0abf108e8db9f67,Recipe 1 | 2 ingredients,1,D22439,Bagramon,1
+R3d19e0abf108e8db9f67,Recipe 1 | 2 ingredients,2,D21763,DarkKnightmon,1
+R8f71ef26ca35c54612d6,Recipe 1 | 2 ingredients,1,D1479,AncientVolcanomon,1
+R8f71ef26ca35c54612d6,Recipe 1 | 2 ingredients,2,D3807,Meramon,1
+R9d9ca24320e90d9b5546,Recipe 1 | 2 ingredients,1,D20980,Dorulumon,1
+R9d9ca24320e90d9b5546,Recipe 1 | 2 ingredients,2,D20965,Shoutmon,1
+R913002b1e4606b86b2a7,Recipe 1 | 2 ingredients,1,D3791,IceDevimon,1
+R913002b1e4606b86b2a7,Recipe 1 | 2 ingredients,2,D3454,Icemon,1
+R5eb3a4525fce04a051d8,Recipe 1 | 2 ingredients,1,D20965,Shoutmon,1
+R5eb3a4525fce04a051d8,Recipe 1 | 2 ingredients,2,D21767,Sparrowmon,1
+R850740b83ade868d5963,Recipe 1 | 2 ingredients,1,D25959,Cyberdramon (2010 anime),1
+R850740b83ade868d5963,Recipe 1 | 2 ingredients,2,D23077,MetalGreymon (2010 anime),1
+Rb9d974af4bf7e40c6a52,Recipe 2 | 3 ingredients,1,D25959,Cyberdramon (2010 anime),1
+Rb9d974af4bf7e40c6a52,Recipe 2 | 3 ingredients,2,D21246,Greymon (2010 anime),1
+Rb9d974af4bf7e40c6a52,Recipe 2 | 3 ingredients,3,D21760,MailBirdramon,1
+Re8ffdce7cd006e689376,Recipe 1 | 2 ingredients,1,D5395,Kamemon,1
+Re8ffdce7cd006e689376,Recipe 1 | 2 ingredients,2,D23541,Shoutmon X2,1
+Rc131debe956ad5b58490,Recipe 2 | 3 ingredients,1,D20981,Ballistamon,1
+Rc131debe956ad5b58490,Recipe 2 | 3 ingredients,2,D5395,Kamemon,1
+Rc131debe956ad5b58490,Recipe 2 | 3 ingredients,3,D20965,Shoutmon,1
+Rb04c68f0637d3aa21fe6,Recipe 1 | 2 ingredients,1,D21764,Pickmon,1
+Rb04c68f0637d3aa21fe6,Recipe 1 | 2 ingredients,2,D21759,Starmon (2010 anime),1
+Rdbca93e94defdc608f8c,Recipe 1 | 4 ingredients,1,D4098,Brachiomon,1
+Rdbca93e94defdc608f8c,Recipe 1 | 4 ingredients,2,D65858,Dorbickmon Darkness Mode One,1
+Rdbca93e94defdc608f8c,Recipe 1 | 4 ingredients,3,D3562,Flarerizamon,1
+Rdbca93e94defdc608f8c,Recipe 1 | 4 ingredients,4,D4042,Gigadramon,1
+R588fb97b825c58d8f44e,Recipe 1 | 2 ingredients,1,D31114,Dorbickmon,1
+R588fb97b825c58d8f44e,Recipe 1 | 2 ingredients,2,D4148,Huanglongmon,1
+R854743724044c4794b68,Recipe 1 | 2 ingredients,1,D4220,GrandisKuwagamon,1
+R854743724044c4794b68,Recipe 1 | 2 ingredients,2,D3452,Honeybeemon,1
+R7a1f74b5ab442c99d5d9,Recipe 1 | 3 ingredients,1,D1765,Devimon,1
+R7a1f74b5ab442c99d5d9,Recipe 1 | 3 ingredients,2,D1863,LadyDevimon,1
+R7a1f74b5ab442c99d5d9,Recipe 1 | 3 ingredients,3,D31045,NeoMyotismon,1
+R6bfec1fb144f10dec526,Recipe 1 | 2 ingredients,1,D23077,MetalGreymon (2010 anime),1
+R6bfec1fb144f10dec526,Recipe 1 | 2 ingredients,2,D66002,NeoMyotismon Darkness Mode One,1
+Rd8b67846a75118225aea,Recipe 1 | 2 ingredients,1,D66002,NeoMyotismon Darkness Mode One,1
+Rd8b67846a75118225aea,Recipe 1 | 2 ingredients,2,D30658,Shoutmon DX,1
+Rd45fa3f9cea55402b0ec,Recipe 2 | 2 ingredients,1,D66003,NeoMyotismon Darkness Mode Two,1
+Rd45fa3f9cea55402b0ec,Recipe 2 | 2 ingredients,2,D20965,Shoutmon,1
+R8b6a1e46dec8faf4cfe9,Recipe 1 | 3 ingredients,1,D22888,Blastmon,1
+R8b6a1e46dec8faf4cfe9,Recipe 1 | 3 ingredients,2,D1876,Lilithmon,1
+R8b6a1e46dec8faf4cfe9,Recipe 1 | 3 ingredients,3,D3705,Vilemon,1
+R1124b5ceb3c4b047296c,Recipe 1 | 2 ingredients,1,D2897,Alphamon,1
+R1124b5ceb3c4b047296c,Recipe 1 | 2 ingredients,2,D3675,Ouryumon,1
+Rd483300456dde15c23fe,Recipe 1 | 2 ingredients,1,D5631,Myotismon,1
+Rd483300456dde15c23fe,Recipe 1 | 2 ingredients,2,D2893,Piedmon,1
+Rc5454d2ed97a73e660b8,Recipe 1 | 2 ingredients,1,D39918,Ophanimon Falldown Mode,1
+Rc5454d2ed97a73e660b8,Recipe 1 | 2 ingredients,2,D76181,Raguelmon,1
+Ra443832fa6f4daa7c699,Recipe 1 | 4 ingredients,1,D5642,BanchoLeomon,1
+Ra443832fa6f4daa7c699,Recipe 1 | 4 ingredients,2,D4049,Darkdramon,1
+Ra443832fa6f4daa7c699,Recipe 1 | 4 ingredients,3,D3678,Kentaurosmon,1
+Ra443832fa6f4daa7c699,Recipe 1 | 4 ingredients,4,D3612,Varodurumon,1
+R2d6e021c005eaac1f687,Recipe 1 | 2 ingredients,1,D78154,BryweLudramon,1
+R2d6e021c005eaac1f687,Recipe 1 | 2 ingredients,2,D73899,Durandamon,1

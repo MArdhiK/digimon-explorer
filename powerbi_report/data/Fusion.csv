@@ -1,0 +1,257 @@
+﻿Pair ID,First ID,First Digimon,Second ID,Second Digimon,Result ID,Fusion Result
+D100358|D73368|D100356,D100358,Master,D73368,Boltboutamon,D100356,Boltboutamon (Fusion)
+D100358|D55135|D100357,D100358,Master,D55135,Plutomon,D100357,Plutomon (Fusion)
+D103059|D91337|D103081,D103059,Fenriloogamon,D91337,Kazuchimon,D103081,Fenriloogamon Takemikazuchi
+D109498|D111551|D111960,D109498,Dalphomon,D111551,Metatromon,D111960,ExMaquinamon
+D111551|D109498|D111960,D111551,Metatromon,D109498,Dalphomon,D111960,ExMaquinamon
+D113497|D115028|D115199,D113497,Atratusmon,D115028,Albatusmon,D115199,Volvemon
+D114819|D4203|D26753,D114819,Machinedramon Kai,D4203,SkullScorpionmon,D26753,HiMachineDramon
+D115028|D113497|D115199,D115028,Albatusmon,D113497,Atratusmon,D115199,Volvemon
+D1453|D2887|D5676,D1453,Kimeramon,D2887,Machinedramon,D5676,Millenniummon
+D1479|D3807|D61851,D1479,AncientVolcanomon,D3807,Meramon,D61851,FusedAncientVolcanomon
+D1511|D36284|D39321,D1511,Kotemon,D36284,Gumdramon,D39321,XrosUpGumdramon
+D1515|D6170|D3516,D1515,Kumamon,D6170,Korikakumon,D3516,Daipenmon
+D1743|D22385|D2894,D1743,Bearmon,D22385,Guilmon,D2894,Gallantmon
+D1765|D3761|D1453,D1765,Devimon,D3761,Kabuterimon,D1453,Kimeramon
+D1832|D5387|D2886,D1832,Agumon,D5387,Gabumon,D2886,Omnimon
+D1863|D1989|D3937,D1863,LadyDevimon,D1989,MarineDevimon,D3937,SkullSatamon
+D1863|D1989|D5631,D1863,LadyDevimon,D1989,MarineDevimon,D5631,Myotismon
+D1873|D3733|D4107,D1873,MudFrigimon,D3733,Frigimon,D4107,Pandamon
+D1876|D59646|D58934,D1876,Lilithmon,D59646,DarkKnightmon (Blastmon),D58934,DarkKnightmon (Lilithmon)
+D18841|D18842|D18843,D18841,Loweemon,D18842,JagerLoweemon,D18843,Rhihimon
+D18842|D18841|D18843,D18842,JagerLoweemon,D18841,Loweemon,D18843,Rhihimon
+D1989|D1863|D3937,D1989,MarineDevimon,D1863,LadyDevimon,D3937,SkullSatamon
+D1989|D1863|D5631,D1989,MarineDevimon,D1863,LadyDevimon,D5631,Myotismon
+D20965|D20981|D23541,D20965,Shoutmon,D20981,Ballistamon,D23541,Shoutmon X2
+D20965|D33469|D23541,D20965,Shoutmon,D33469,DarkVolumon,D23541,Shoutmon X2
+D20965|D22448|D26421,D20965,Shoutmon,D22448,Dondokomon,D26421,DonShoutmon
+D20965|D20982|D26423,D20965,Shoutmon,D20982,Monitamon,D26423,Shounitamon
+D20965|D7919|D29265,D20965,Shoutmon,D7919,PawnChessmon (White),D29265,Pawnshoutmon
+D20965|D21880|D29266,D20965,Shoutmon,D21880,Cutemon,D29266,CuteShoutmon
+D20965|D3710|D29267,D20965,Shoutmon,D3710,Jijimon,D29267,JijiShoutmon
+D20965|D20981|D47318,D20965,Shoutmon,D20981,Ballistamon,D47318,Shoutmon X2 (Incomplete X4)
+D20965|D20980|D61881,D20965,Shoutmon,D20980,Dorulumon,D61881,Shoutmon + Drill Cannon
+D20965|D21767|D62447,D20965,Shoutmon,D21767,Sparrowmon,D62447,Shoutmon + Supersonic Sparrow
+D20965|D66003|D66004,D20965,Shoutmon,D66003,NeoMyotismon Darkness Mode Two,D66004,NeoMyotismon Darkness Mode (Shoutmon)
+D20980|D23541|D23542,D20980,Dorulumon,D23541,Shoutmon X2,D23542,Shoutmon X3
+D20980|D20981|D26618,D20980,Dorulumon,D20981,Ballistamon,D26618,Ballistamon Sextet Launcher
+D20980|D30000|D41780,D20980,Dorulumon,D30000,OmniShoutmon,D41780,XrosUpOmegaShoutmon
+D20980|D7919|D44670,D20980,Dorulumon,D7919,PawnChessmon (White),D44670,XrosUpDorulumon
+D20980|D20965|D61881,D20980,Dorulumon,D20965,Shoutmon,D61881,Shoutmon + Drill Cannon
+D20981|D20965|D23541,D20981,Ballistamon,D20965,Shoutmon,D23541,Shoutmon X2
+D20981|D3748|D26617,D20981,Ballistamon,D3748,Mushroomon,D26617,Ballistamon Mush Cottage
+D20981|D20980|D26618,D20981,Ballistamon,D20980,Dorulumon,D26618,Ballistamon Sextet Launcher
+D20981|D3810|D29275,D20981,Ballistamon,D3810,Bastemon,D29275,BalliBeastmon
+D20981|D21767|D32814,D20981,Ballistamon,D21767,Sparrowmon,D32814,Sparrowmon After Burner
+D20981|D3561|D44669,D20981,Ballistamon,D3561,Deputymon,D44669,XrosUpBallistamon
+D20981|D20965|D47318,D20981,Ballistamon,D20965,Shoutmon,D47318,Shoutmon X2 (Incomplete X4)
+D20982|D20965|D26423,D20982,Monitamon,D20965,Shoutmon,D26423,Shounitamon
+D21246|D21760|D23077,D21246,Greymon (2010 anime),D21760,MailBirdramon,D23077,MetalGreymon (2010 anime)
+D21759|D21764|D22587,D21759,Starmon (2010 anime),D21764,Pickmon,D22587,Star Sword
+D21759|D21764|D24631,D21759,Starmon (2010 anime),D21764,Pickmon,D24631,Star Axe
+D21759|D21764|D40772,D21759,Starmon (2010 anime),D21764,Pickmon,D40772,ShootingStarmon
+D21759|D21764|D63233,D21759,Starmon (2010 anime),D21764,Pickmon,D63233,Star Sword (Rare)
+D21760|D21246|D23077,D21760,MailBirdramon,D21246,Greymon (2010 anime),D23077,MetalGreymon (2010 anime)
+D21760|D3691|D25369,D21760,MailBirdramon,D3691,Golemon,D25369,"""MailBirdramon + Golemon"""
+D21763|D23542|D29176,D21763,DarkKnightmon,D23542,Shoutmon X3,D29176,Shoutmon X3SD
+D21763|D29175|D29202,D21763,DarkKnightmon,D29175,Tuwarmon,D29202,MusoKnightmon
+D21763|D23077|D29333,D21763,DarkKnightmon,D23077,MetalGreymon (2010 anime),D29333,GreyKnightsmon
+D21763|D22439|D33536,D21763,DarkKnightmon,D22439,Bagramon,D33536,DarknessBagramon
+D21763|D3270|D59645,D21763,DarkKnightmon,D3270,Duskmon,D59645,DarkKnightmon (Duskmon)
+D21763|D22439|D61065,D21763,DarkKnightmon,D22439,Bagramon,D61065,Darkest AxeKnightmon
+D21764|D21759|D22587,D21764,Pickmon,D21759,Starmon (2010 anime),D22587,Star Sword
+D21764|D21759|D24631,D21764,Pickmon,D21759,Starmon (2010 anime),D24631,Star Axe
+D21764|D25576|D27041,D21764,Pickmon,D25576,Chibickmon,D27041,Chibick Sword
+D21764|D21759|D40772,D21764,Pickmon,D21759,Starmon (2010 anime),D40772,ShootingStarmon
+D21764|D21759|D63233,D21764,Pickmon,D21759,Starmon (2010 anime),D63233,Star Sword (Rare)
+D21767|D23539|D27039,D21767,Sparrowmon,D23539,Shoutmon X4,D27039,Shoutmon X5
+D21767|D26195|D29913,D21767,Sparrowmon,D26195,Shoutmon X4B,D29913,Shoutmon X5B
+D21767|D28094|D30551,D21767,Sparrowmon,D28094,Shoutmon X4S,D30551,Shoutmon X5S
+D21767|D31564|D32315,D21767,Sparrowmon,D31564,Mervamon,D32315,JetMervamon
+D21767|D20981|D32814,D21767,Sparrowmon,D20981,Ballistamon,D32814,Sparrowmon After Burner
+D21767|D37941|D40292,D21767,Sparrowmon,D37941,Arresterdramon,D40292,XrosUpArresterdramon (Sparrowmon)
+D21767|D20965|D62447,D21767,Sparrowmon,D20965,Shoutmon,D62447,Shoutmon + Supersonic Sparrow
+D21880|D20965|D29266,D21880,Cutemon,D20965,Shoutmon,D29266,CuteShoutmon
+D22385|D1743|D2894,D22385,Guilmon,D1743,Bearmon,D2894,Gallantmon
+D22439|D21763|D33536,D22439,Bagramon,D21763,DarkKnightmon,D33536,DarknessBagramon
+D22439|D21763|D61065,D22439,Bagramon,D21763,DarkKnightmon,D61065,Darkest AxeKnightmon
+D22447|D3625|D23537,D22447,MadLeomon,D3625,Apemon,D23537,MadLeomon (Final Mode)
+D22447|D4103|D59148,D22447,MadLeomon,D4103,Orochimon,D59148,MadLeomon (Orochimode)
+D22448|D20965|D26421,D22448,Dondokomon,D20965,Shoutmon,D26421,DonShoutmon
+D22587|D23542|D23539,D22587,Star Sword,D23542,Shoutmon X3,D23539,Shoutmon X4
+D22888|D59642|D59646,D22888,Blastmon,D59642,DarkKnightmon (Gulfmon),D59646,DarkKnightmon (Blastmon)
+D23077|D26422|D27142,D23077,MetalGreymon (2010 anime),D26422,Deckerdramon,D27142,DeckerGreymon
+D23077|D23542|D29178,D23077,MetalGreymon (2010 anime),D23542,Shoutmon X3,D29178,Shoutmon X3GM
+D23077|D21763|D29333,D23077,MetalGreymon (2010 anime),D21763,DarkKnightmon,D29333,GreyKnightsmon
+D23077|D25959|D62700,D23077,MetalGreymon (2010 anime),D25959,Cyberdramon (2010 anime),D62700,MetalGreymon Cyberdramon
+D23077|D66002|D66003,D23077,MetalGreymon (2010 anime),D66002,NeoMyotismon Darkness Mode One,D66003,NeoMyotismon Darkness Mode Two
+D23539|D25633|D26195,D23539,Shoutmon X4,D25633,Beelzemon (2010 anime),D26195,Shoutmon X4B
+D23539|D21767|D27039,D23539,Shoutmon X4,D21767,Sparrowmon,D27039,Shoutmon X5
+D23539|D27372|D28094,D23539,Shoutmon X4,D27372,Spadamon,D28094,Shoutmon X4S
+D23541|D20980|D23542,D23541,Shoutmon X2,D20980,Dorulumon,D23542,Shoutmon X3
+D23541|D5395|D63141,D23541,Shoutmon X2,D5395,Kamemon,D63141,Shoutmon X2+
+D23542|D22587|D23539,D23542,Shoutmon X3,D22587,Star Sword,D23539,Shoutmon X4
+D23542|D21763|D29176,D23542,Shoutmon X3,D21763,DarkKnightmon,D29176,Shoutmon X3SD
+D23542|D23077|D29178,D23542,Shoutmon X3,D23077,MetalGreymon (2010 anime),D29178,Shoutmon X3GM
+D24364|D27142|D29705,D24364,Bombmon,D27142,DeckerGreymon,D29705,MegaDeckerGreymon
+D24365|D7919|D37861,D24365,Gaossmon,D7919,PawnChessmon (White),D37861,PaunGaossmon
+D25576|D21764|D27041,D25576,Chibickmon,D21764,Pickmon,D27041,Chibick Sword
+D25633|D23539|D26195,D25633,Beelzemon (2010 anime),D23539,Shoutmon X4,D26195,Shoutmon X4B
+D25633|D27039|D29913,D25633,Beelzemon (2010 anime),D27039,Shoutmon X5,D29913,Shoutmon X5B
+D25633|D3561|D32215,D25633,Beelzemon (2010 anime),D3561,Deputymon,D32215,"""Beelzemon + Deputymon"""
+D25633|D31564|D44671,D25633,Beelzemon (2010 anime),D31564,Mervamon,D44671,XrosUpMervamon
+D25708|D25709|D21763,D25708,SkullKnightmon,D25709,DeadlyAxemon,D21763,DarkKnightmon
+D25708|D25709|D27159,D25708,SkullKnightmon,D25709,DeadlyAxemon,D27159,SkullKnightmon Arrow Mode
+D25708|D25709|D27160,D25708,SkullKnightmon,D25709,DeadlyAxemon,D27160,SkullKnightmon Naginata Mode
+D25708|D25709|D29814,D25708,SkullKnightmon,D25709,DeadlyAxemon,D29814,SkullKnightmon Cavalier Mode
+D25709|D25708|D21763,D25709,DeadlyAxemon,D25708,SkullKnightmon,D21763,DarkKnightmon
+D25709|D25708|D27159,D25709,DeadlyAxemon,D25708,SkullKnightmon,D27159,SkullKnightmon Arrow Mode
+D25709|D25708|D27160,D25709,DeadlyAxemon,D25708,SkullKnightmon,D27160,SkullKnightmon Naginata Mode
+D25709|D25708|D29814,D25709,DeadlyAxemon,D25708,SkullKnightmon,D29814,SkullKnightmon Cavalier Mode
+D25709|D29175|D32678,D25709,DeadlyAxemon,D29175,Tuwarmon,D32678,Ruthless Tuwarmon
+D25709|D35563|D35756,D25709,DeadlyAxemon,D35563,Apollomon Whispered,D35756,Apollomon Darkness Mode
+D25959|D3030|D37859,D25959,Cyberdramon (2010 anime),D3030,Dracomon,D37859,CyberDracomon
+D25959|D23077|D62700,D25959,Cyberdramon (2010 anime),D23077,MetalGreymon (2010 anime),D62700,MetalGreymon Cyberdramon
+D26195|D21767|D29913,D26195,Shoutmon X4B,D21767,Sparrowmon,D29913,Shoutmon X5B
+D26422|D23077|D27142,D26422,Deckerdramon,D23077,MetalGreymon (2010 anime),D27142,DeckerGreymon
+D27039|D25633|D29913,D27039,Shoutmon X5,D25633,Beelzemon (2010 anime),D29913,Shoutmon X5B
+D27039|D27372|D30551,D27039,Shoutmon X5,D27372,Spadamon,D30551,Shoutmon X5S
+D27039|D30658|D30999,D27039,Shoutmon X5,D30658,Shoutmon DX,D30999,Shoutmon X7
+D27142|D24364|D29705,D27142,DeckerGreymon,D24364,Bombmon,D29705,MegaDeckerGreymon
+D27372|D23539|D28094,D27372,Spadamon,D23539,Shoutmon X4,D28094,Shoutmon X4S
+D27372|D27039|D30551,D27372,Spadamon,D27039,Shoutmon X5,D30551,Shoutmon X5S
+D28094|D21767|D30551,D28094,Shoutmon X4S,D21767,Sparrowmon,D30551,Shoutmon X5S
+D2887|D1453|D5676,D2887,Machinedramon,D1453,Kimeramon,D5676,Millenniummon
+D2889|D2925|D114300,D2889,WarGreymon,D2925,MetalGarurumon,D114300,Omnimon Shuangwu
+D2889|D2925|D2886,D2889,WarGreymon,D2925,MetalGarurumon,D2886,Omnimon
+D2889|D2925|D32803,D2889,WarGreymon,D2925,MetalGarurumon,D32803,Omnimon Zwart
+D2889|D2925|D3783,D2889,WarGreymon,D2925,MetalGarurumon,D3783,Omnimon X
+D2893|D5631|D73368,D2893,Piedmon,D5631,Myotismon,D73368,Boltboutamon
+D2897|D3675|D7013,D2897,Alphamon,D3675,Ouryumon,D7013,Alphamon Ouryuken
+D2900|D2906|D2886,D2900,Garurumon,D2906,Greymon,D2886,Omnimon
+D2906|D2900|D2886,D2906,Greymon,D2900,Garurumon,D2886,Omnimon
+D2907|D82358|D43370,D2907,Puppetmon,D82358,Shoutmon (King Version),D43370,XrosUpShoutmon (Puppetmon)
+D2916|D4019|D2891,D2916,Mummymon,D4019,Matadormon,D2891,Beelzemon
+D29175|D21763|D29202,D29175,Tuwarmon,D21763,DarkKnightmon,D29202,MusoKnightmon
+D29175|D25709|D32678,D29175,Tuwarmon,D25709,DeadlyAxemon,D32678,Ruthless Tuwarmon
+D29175|D4025|D44672,D29175,Tuwarmon,D4025,SuperStarmon,D44672,XrosUpTuwarmon
+D2918|D7034|D2886,D2918,WereGarurumon,D7034,MetalGreymon (Vaccine),D2886,Omnimon
+D2925|D2889|D114300,D2925,MetalGarurumon,D2889,WarGreymon,D114300,Omnimon Shuangwu
+D2925|D2889|D2886,D2925,MetalGarurumon,D2889,WarGreymon,D2886,Omnimon
+D2925|D2889|D32803,D2925,MetalGarurumon,D2889,WarGreymon,D32803,Omnimon Zwart
+D2925|D2889|D3783,D2925,MetalGarurumon,D2889,WarGreymon,D3783,Omnimon X
+D2927|D3766|D3779,D2927,Stingmon,D3766,ExVeemon,D3779,Paildramon
+D2927|D5492|D3799,D2927,Stingmon,D5492,Veemon,D3799,Imperialdramon Dragon Mode
+D2958|D3897|D32803,D2958,BlackMetalGarurumon,D3897,BlackWarGreymon,D32803,Omnimon Zwart
+D30000|D30718|D30658,D30000,OmniShoutmon,D30718,ZekeGreymon,D30658,Shoutmon DX
+D30000|D20980|D41780,D30000,OmniShoutmon,D20980,Dorulumon,D41780,XrosUpOmegaShoutmon
+D3030|D25959|D37859,D3030,Dracomon,D25959,Cyberdramon (2010 anime),D37859,CyberDracomon
+D30658|D27039|D30999,D30658,Shoutmon DX,D27039,Shoutmon X5,D30999,Shoutmon X7
+D30658|D66002|D66004,D30658,Shoutmon DX,D66002,NeoMyotismon Darkness Mode One,D66004,NeoMyotismon Darkness Mode (Shoutmon)
+D30718|D30000|D30658,D30718,ZekeGreymon,D30000,OmniShoutmon,D30658,Shoutmon DX
+D31114|D4148|D65858,D31114,Dorbickmon,D4148,Huanglongmon,D65858,Dorbickmon Darkness Mode One
+D31564|D21767|D32315,D31564,Mervamon,D21767,Sparrowmon,D32315,JetMervamon
+D31564|D25633|D44671,D31564,Mervamon,D25633,Beelzemon (2010 anime),D44671,XrosUpMervamon
+D3270|D21763|D59645,D3270,Duskmon,D21763,DarkKnightmon,D59645,DarkKnightmon (Duskmon)
+D3305|D3712|D3765,D3305,Kogamon,D3712,Ninjamon,D3765,Cherrymon
+D33469|D20965|D23541,D33469,DarkVolumon,D20965,Shoutmon,D23541,Shoutmon X2
+D3383|D4053|D44461,D3383,Astamon,D4053,Triceramon,D44461,XrosUpAstamon
+D3383|D37941|D44479,D3383,Astamon,D37941,Arresterdramon,D44479,XrosUpArresterdramon (Astamon)
+D3383|D3759|D44730,D3383,Astamon,D3759,Cerberusmon,D44730,"""XrosUpAstamon (Cerberumon)"""
+D3384|D4094|D3467,D3384,Beetlemon,D4094,MetalKabuterimon,D3467,RhinoKabuterimon
+D3452|D4220|D65956,D3452,Honeybeemon,D4220,GrandisKuwagamon,D65956,GrandisKuwagamon Honeybee Mode
+D3454|D3791|D62095,D3454,Icemon,D3791,IceDevimon,D62095,IceDevimon (Enhancement Absorbent)
+D3497|D3777|D41777,D3497,Opossummon,D3777,Candlemon,D41777,XrosUpOpossummon
+D3516|D3791|D25584,D3516,Daipenmon,D3791,IceDevimon,D25584,IceDevimon-Daipenmon Enhancement
+D35563|D25709|D35756,D35563,Apollomon Whispered,D25709,DeadlyAxemon,D35756,Apollomon Darkness Mode
+D3557|D3700|D3593,D3557,Akatorimon,D3700,Kokatorimon,D3593,Sinduramon
+D3561|D25633|D32215,D3561,Deputymon,D25633,Beelzemon (2010 anime),D32215,"""Beelzemon + Deputymon"""
+D3561|D20981|D44669,D3561,Deputymon,D20981,Ballistamon,D44669,XrosUpBallistamon
+D3562|D65858|D31333,D3562,Flarerizamon,D65858,Dorbickmon Darkness Mode One,D31333,Dorbickmon Darkness Mode (Flarerizamon)
+D3593|D3784|D3612,D3593,Sinduramon,D3784,Silphymon,D3612,Varodurumon
+D3594|D3743|D43333,D3594,Submarimon,D3743,Plesiomon,D43333,XrosUpSabmarimon
+D3625|D22447|D23537,D3625,Apemon,D22447,MadLeomon,D23537,MadLeomon (Final Mode)
+D36284|D1511|D39321,D36284,Gumdramon,D1511,Kotemon,D39321,XrosUpGumdramon
+D36284|D36921|D39337,D36284,Gumdramon,D36921,Sagomon,D39337,XrosUpArresterdramon (Sagomon)
+D3675|D2897|D7013,D3675,Ouryumon,D2897,Alphamon,D7013,Alphamon Ouryuken
+D3691|D21760|D25369,D3691,Golemon,D21760,MailBirdramon,D25369,"""MailBirdramon + Golemon"""
+D36921|D36284|D39337,D36921,Sagomon,D36284,Gumdramon,D39337,XrosUpArresterdramon (Sagomon)
+D36921|D37941|D39337,D36921,Sagomon,D37941,Arresterdramon,D39337,XrosUpArresterdramon (Sagomon)
+D3700|D3557|D3593,D3700,Kokatorimon,D3557,Akatorimon,D3593,Sinduramon
+D3700|D3772|D4058,D3700,Kokatorimon,D3772,Kuwagamon,D4058,Megadramon
+D3707|D37941|D39822,D3707,Dobermon,D37941,Arresterdramon,D39822,XrosUpArresterdramon (Dobermon)
+D3710|D20965|D29267,D3710,Jijimon,D20965,Shoutmon,D29267,JijiShoutmon
+D3712|D3305|D3765,D3712,Ninjamon,D3305,Kogamon,D3765,Cherrymon
+D3733|D1873|D4107,D3733,Frigimon,D1873,MudFrigimon,D4107,Pandamon
+D3743|D3594|D43333,D3743,Plesiomon,D3594,Submarimon,D43333,XrosUpSabmarimon
+D3748|D20981|D26617,D3748,Mushroomon,D20981,Ballistamon,D26617,Ballistamon Mush Cottage
+D3759|D3383|D44730,D3759,Cerberusmon,D3383,Astamon,D44730,"""XrosUpAstamon (Cerberumon)"""
+D3761|D1765|D1453,D3761,Kabuterimon,D1765,Devimon,D1453,Kimeramon
+D3763|D37941|D44478,D3763,Ogremon,D37941,Arresterdramon,D44478,XrosUpArresterdramon (Ogremon)
+D3765|D4058|D4031,D3765,Cherrymon,D4058,Megadramon,D4031,Ghoulmon
+D3766|D2927|D3779,D3766,ExVeemon,D2927,Stingmon,D3779,Paildramon
+D3772|D3700|D4058,D3772,Kuwagamon,D3700,Kokatorimon,D4058,Megadramon
+D3776|D37941|D42741,D3776,Blossomon,D37941,Arresterdramon,D42741,XrosUpArresterdramon (Blossomon)
+D3777|D3497|D41777,D3777,Candlemon,D3497,Opossummon,D41777,XrosUpOpossummon
+D3784|D3593|D3612,D3784,Silphymon,D3593,Sinduramon,D3612,Varodurumon
+D3791|D3516|D25584,D3791,IceDevimon,D3516,Daipenmon,D25584,IceDevimon-Daipenmon Enhancement
+D3791|D3454|D62095,D3791,IceDevimon,D3454,Icemon,D62095,IceDevimon (Enhancement Absorbent)
+D37941|D4027|D38403,D37941,Arresterdramon,D4027,MetalTyrannomon,D38403,XrosUpArresterdramon (MetalTyrannomon)
+D37941|D36921|D39337,D37941,Arresterdramon,D36921,Sagomon,D39337,XrosUpArresterdramon (Sagomon)
+D37941|D3707|D39822,D37941,Arresterdramon,D3707,Dobermon,D39822,XrosUpArresterdramon (Dobermon)
+D37941|D21767|D40292,D37941,Arresterdramon,D21767,Sparrowmon,D40292,XrosUpArresterdramon (Sparrowmon)
+D37941|D3776|D42741,D37941,Arresterdramon,D3776,Blossomon,D42741,XrosUpArresterdramon (Blossomon)
+D37941|D38740|D43368,D37941,Arresterdramon,D38740,GigaBreakdramon,D43368,XrosUpArresterdramon (GigaBreakdramon)
+D37941|D3763|D44478,D37941,Arresterdramon,D3763,Ogremon,D44478,XrosUpArresterdramon (Ogremon)
+D37941|D3383|D44479,D37941,Arresterdramon,D3383,Astamon,D44479,XrosUpArresterdramon (Astamon)
+D3807|D1479|D61851,D3807,Meramon,D1479,AncientVolcanomon,D61851,FusedAncientVolcanomon
+D3810|D20981|D29275,D3810,Bastemon,D20981,Ballistamon,D29275,BalliBeastmon
+D3827|D4048|D30309,D3827,Monzaemon,D4048,WaruMonzaemon,D30309,GigaWaruMonzaemon
+D38740|D37941|D43368,D38740,GigaBreakdramon,D37941,Arresterdramon,D43368,XrosUpArresterdramon (GigaBreakdramon)
+D3897|D2958|D32803,D3897,BlackWarGreymon,D2958,BlackMetalGarurumon,D32803,Omnimon Zwart
+D39918|D76181|D76569,D39918,Ophanimon Falldown Mode,D76181,Raguelmon,D76569,Ordinemon
+D4019|D2916|D2891,D4019,Matadormon,D2916,Mummymon,D2891,Beelzemon
+D4025|D29175|D44672,D4025,SuperStarmon,D29175,Tuwarmon,D44672,XrosUpTuwarmon
+D4027|D37941|D38403,D4027,MetalTyrannomon,D37941,Arresterdramon,D38403,XrosUpArresterdramon (MetalTyrannomon)
+D4047|D4240|D37862,D4047,Knightmon,D4240,Wisemon,D37862,Knightmon Wise-Sword Mode
+D4048|D3827|D30309,D4048,WaruMonzaemon,D3827,Monzaemon,D30309,GigaWaruMonzaemon
+D4049|D5642|D4112,D4049,Darkdramon,D5642,BanchoLeomon,D4112,Chaosmon
+D4053|D3383|D44461,D4053,Triceramon,D3383,Astamon,D44461,XrosUpAstamon
+D4058|D3765|D4031,D4058,Megadramon,D3765,Cherrymon,D4031,Ghoulmon
+D4094|D3384|D3467,D4094,MetalKabuterimon,D3384,Beetlemon,D3467,RhinoKabuterimon
+D4097|D59645|D59642,D4097,Gulfmon,D59645,DarkKnightmon (Duskmon),D59642,DarkKnightmon (Gulfmon)
+D4103|D22447|D59148,D4103,Orochimon,D22447,MadLeomon,D59148,MadLeomon (Orochimode)
+D4148|D31114|D65858,D4148,Huanglongmon,D31114,Dorbickmon,D65858,Dorbickmon Darkness Mode One
+D4203|D114819|D26753,D4203,SkullScorpionmon,D114819,Machinedramon Kai,D26753,HiMachineDramon
+D4220|D3452|D65956,D4220,GrandisKuwagamon,D3452,Honeybeemon,D65956,GrandisKuwagamon Honeybee Mode
+D4240|D4047|D37862,D4240,Wisemon,D4047,Knightmon,D37862,Knightmon Wise-Sword Mode
+D4390|D5388|D3723,D4390,Angemon,D5388,Armadillomon,D3723,Shakkoumon
+D5387|D1832|D2886,D5387,Gabumon,D1832,Agumon,D2886,Omnimon
+D5388|D4390|D3723,D5388,Armadillomon,D4390,Angemon,D3723,Shakkoumon
+D5395|D82358|D43371,D5395,Kamemon,D82358,Shoutmon (King Version),D43371,XrosUpShoutmon (Kamemon)
+D5395|D23541|D63141,D5395,Kamemon,D23541,Shoutmon X2,D63141,Shoutmon X2+
+D5492|D2927|D3799,D5492,Veemon,D2927,Stingmon,D3799,Imperialdramon Dragon Mode
+D55135|D100358|D100357,D55135,Plutomon,D100358,Master,D100357,Plutomon (Fusion)
+D5631|D2893|D73368,D5631,Myotismon,D2893,Piedmon,D73368,Boltboutamon
+D5642|D4049|D4112,D5642,BanchoLeomon,D4049,Darkdramon,D4112,Chaosmon
+D5676|D58934|D3213,D5676,Millenniummon,D58934,DarkKnightmon (Lilithmon),D3213,ZeedMillenniummon
+D58934|D5676|D3213,D58934,DarkKnightmon (Lilithmon),D5676,Millenniummon,D3213,ZeedMillenniummon
+D59642|D22888|D59646,D59642,DarkKnightmon (Gulfmon),D22888,Blastmon,D59646,DarkKnightmon (Blastmon)
+D59645|D4097|D59642,D59645,DarkKnightmon (Duskmon),D4097,Gulfmon,D59642,DarkKnightmon (Gulfmon)
+D59646|D1876|D58934,D59646,DarkKnightmon (Blastmon),D1876,Lilithmon,D58934,DarkKnightmon (Lilithmon)
+D6170|D1515|D3516,D6170,Korikakumon,D1515,Kumamon,D3516,Daipenmon
+D65858|D3562|D31333,D65858,Dorbickmon Darkness Mode One,D3562,Flarerizamon,D31333,Dorbickmon Darkness Mode (Flarerizamon)
+D66002|D23077|D66003,D66002,NeoMyotismon Darkness Mode One,D23077,MetalGreymon (2010 anime),D66003,NeoMyotismon Darkness Mode Two
+D66002|D30658|D66004,D66002,NeoMyotismon Darkness Mode One,D30658,Shoutmon DX,D66004,NeoMyotismon Darkness Mode (Shoutmon)
+D66003|D20965|D66004,D66003,NeoMyotismon Darkness Mode Two,D20965,Shoutmon,D66004,NeoMyotismon Darkness Mode (Shoutmon)
+D7034|D2918|D2886,D7034,MetalGreymon (Vaccine),D2918,WereGarurumon,D2886,Omnimon
+D73368|D100358|D100356,D73368,Boltboutamon,D100358,Master,D100356,Boltboutamon (Fusion)
+D73899|D78154|D79055,D73899,Durandamon,D78154,BryweLudramon,D79055,RagnaLoardmon
+D76181|D39918|D76569,D76181,Raguelmon,D39918,Ophanimon Falldown Mode,D76569,Ordinemon
+D78154|D73899|D79055,D78154,BryweLudramon,D73899,Durandamon,D79055,RagnaLoardmon
+D7919|D20965|D29265,D7919,PawnChessmon (White),D20965,Shoutmon,D29265,Pawnshoutmon
+D7919|D24365|D37861,D7919,PawnChessmon (White),D24365,Gaossmon,D37861,PaunGaossmon
+D7919|D20980|D44670,D7919,PawnChessmon (White),D20980,Dorulumon,D44670,XrosUpDorulumon
+D82358|D2907|D43370,D82358,Shoutmon (King Version),D2907,Puppetmon,D43370,XrosUpShoutmon (Puppetmon)
+D82358|D5395|D43371,D82358,Shoutmon (King Version),D5395,Kamemon,D43371,XrosUpShoutmon (Kamemon)
+D91337|D103059|D103081,D91337,Kazuchimon,D103059,Fenriloogamon,D103081,Fenriloogamon Takemikazuchi

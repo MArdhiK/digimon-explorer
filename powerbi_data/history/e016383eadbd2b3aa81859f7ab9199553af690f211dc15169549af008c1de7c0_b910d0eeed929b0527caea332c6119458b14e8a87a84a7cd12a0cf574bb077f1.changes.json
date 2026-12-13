@@ -1,0 +1,14 @@
+{
+  "baseline": false,
+  "changes": [
+    {
+      "after_json": "{\"action\": \"exclude_value\", \"correction_id\": \"QC001\", \"digimon_id\": \"D3827\", \"evidence_url\": \"https://digimon.fandom.com/wiki/Monzaemon?oldid=678332\", \"expected_revision_id\": \"678332\", \"field\": \"next_forms\", \"new_value\": \"\", \"old_value\": \"Lilithmon[citation needed]\", \"reason\": \"Source explicitly marks this relationship as citation needed; retain it as excluded evidence until reviewed\", \"status\": \"approved\"}",
+      "before_json": "null",
+      "change_type": "added",
+      "entity_key": "[\"QC001\"]",
+      "table_name": "AppliedCorrection"
+    }
+  ],
+  "current_version": "b910d0eeed929b0527caea332c6119458b14e8a87a84a7cd12a0cf574bb077f1",
+  "previous_version": "e016383eadbd2b3aa81859f7ab9199553af690f211dc15169549af008c1de7c0"
+}

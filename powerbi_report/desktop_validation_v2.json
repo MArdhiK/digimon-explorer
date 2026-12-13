@@ -1,0 +1,32 @@
+{
+  "status": "saved_and_observed_in_power_bi_desktop",
+  "pbix_file": "Digimon-v2.pbix",
+  "pbix_bytes": 50980407,
+  "pbix_sha256": "a6f4c73d3e308494fffba1ff2fd1f64b532c2aa5638859a5bf5986f7fdaddce6",
+  "pages": [
+    "Overview",
+    "Digimon Details",
+    "Fusion",
+    "Digivolution",
+    "Find Recipe"
+  ],
+  "data_model_present": true,
+  "observed_checks": [
+    "Four explicit English header navigation buttons",
+    "CuteShoutmon: one recipe, two ingredients, three source pages",
+    "Shoutmon X7: five recipe options",
+    "Shoutmon X7 Recipe 5: complete formula, seven visible ingredient rows, count seven",
+    "Recipe count values readable after resizing",
+    "Overview Selected Digimon displays Portrait and Name side by side; observed with Agumon"
+  ],
+  "prior_desktop_checks_retained": [
+    "Substring search war",
+    "Angelic Army narrows Level and Digimon selectors; Mega yields four names"
+  ],
+  "not_rechecked": [
+    "Ctrl-click navigation and Reset Filters actions",
+    "Power BI Service rendering"
+  ],
+  "source_scope": "Existing mixed-context fusion data retained; source research deferred",
+  "dax_measures": 0
+}

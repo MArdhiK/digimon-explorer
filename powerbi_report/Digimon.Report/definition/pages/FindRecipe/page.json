@@ -1,0 +1,1567 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "FindRecipe",
+  "displayName": "Find Recipe",
+  "displayOption": "FitToPage",
+  "width": 1280,
+  "height": 720,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#0B1424'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "FindRecipe_brand",
+      "target": "FindRecipe_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_brand",
+      "target": "FindRecipe_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_brand",
+      "target": "FindRecipe_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_brand",
+      "target": "FindRecipe_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_brand",
+      "target": "FindRecipe_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_brand",
+      "target": "FindRecipe_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_brand",
+      "target": "FindRecipe_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_brand",
+      "target": "FindRecipe_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_brand",
+      "target": "FindRecipe_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_brand",
+      "target": "recipe_combine_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_brand",
+      "target": "recipe_find_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_brand",
+      "target": "recipe_result",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_brand",
+      "target": "recipe_variant",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_brand",
+      "target": "recipe_summary",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_brand",
+      "target": "recipe_counts",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_brand",
+      "target": "recipe_sources",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_brand",
+      "target": "recipe_ingredients",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Overview",
+      "target": "FindRecipe_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Overview",
+      "target": "FindRecipe_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Overview",
+      "target": "FindRecipe_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Overview",
+      "target": "FindRecipe_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Overview",
+      "target": "FindRecipe_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Overview",
+      "target": "FindRecipe_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Overview",
+      "target": "FindRecipe_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Overview",
+      "target": "FindRecipe_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Overview",
+      "target": "FindRecipe_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Overview",
+      "target": "recipe_combine_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Overview",
+      "target": "recipe_find_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Overview",
+      "target": "recipe_result",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Overview",
+      "target": "recipe_variant",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Overview",
+      "target": "recipe_summary",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Overview",
+      "target": "recipe_counts",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Overview",
+      "target": "recipe_sources",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Overview",
+      "target": "recipe_ingredients",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_DigimonDetails",
+      "target": "FindRecipe_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_DigimonDetails",
+      "target": "FindRecipe_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_DigimonDetails",
+      "target": "FindRecipe_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_DigimonDetails",
+      "target": "FindRecipe_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_DigimonDetails",
+      "target": "FindRecipe_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_DigimonDetails",
+      "target": "FindRecipe_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_DigimonDetails",
+      "target": "FindRecipe_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_DigimonDetails",
+      "target": "FindRecipe_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_DigimonDetails",
+      "target": "FindRecipe_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_DigimonDetails",
+      "target": "recipe_combine_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_DigimonDetails",
+      "target": "recipe_find_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_DigimonDetails",
+      "target": "recipe_result",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_DigimonDetails",
+      "target": "recipe_variant",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_DigimonDetails",
+      "target": "recipe_summary",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_DigimonDetails",
+      "target": "recipe_counts",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_DigimonDetails",
+      "target": "recipe_sources",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_DigimonDetails",
+      "target": "recipe_ingredients",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Groups",
+      "target": "FindRecipe_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Groups",
+      "target": "FindRecipe_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Groups",
+      "target": "FindRecipe_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Groups",
+      "target": "FindRecipe_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Groups",
+      "target": "FindRecipe_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Groups",
+      "target": "FindRecipe_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Groups",
+      "target": "FindRecipe_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Groups",
+      "target": "FindRecipe_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Groups",
+      "target": "FindRecipe_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Groups",
+      "target": "recipe_combine_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Groups",
+      "target": "recipe_find_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Groups",
+      "target": "recipe_result",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Groups",
+      "target": "recipe_variant",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Groups",
+      "target": "recipe_summary",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Groups",
+      "target": "recipe_counts",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Groups",
+      "target": "recipe_sources",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Groups",
+      "target": "recipe_ingredients",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Fusion",
+      "target": "FindRecipe_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Fusion",
+      "target": "FindRecipe_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Fusion",
+      "target": "FindRecipe_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Fusion",
+      "target": "FindRecipe_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Fusion",
+      "target": "FindRecipe_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Fusion",
+      "target": "FindRecipe_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Fusion",
+      "target": "FindRecipe_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Fusion",
+      "target": "FindRecipe_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Fusion",
+      "target": "FindRecipe_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Fusion",
+      "target": "recipe_combine_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Fusion",
+      "target": "recipe_find_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Fusion",
+      "target": "recipe_result",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Fusion",
+      "target": "recipe_variant",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Fusion",
+      "target": "recipe_summary",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Fusion",
+      "target": "recipe_counts",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Fusion",
+      "target": "recipe_sources",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Fusion",
+      "target": "recipe_ingredients",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Digivolution",
+      "target": "FindRecipe_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Digivolution",
+      "target": "FindRecipe_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Digivolution",
+      "target": "FindRecipe_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Digivolution",
+      "target": "FindRecipe_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Digivolution",
+      "target": "FindRecipe_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Digivolution",
+      "target": "FindRecipe_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Digivolution",
+      "target": "FindRecipe_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Digivolution",
+      "target": "FindRecipe_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Digivolution",
+      "target": "FindRecipe_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Digivolution",
+      "target": "recipe_combine_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Digivolution",
+      "target": "recipe_find_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Digivolution",
+      "target": "recipe_result",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Digivolution",
+      "target": "recipe_variant",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Digivolution",
+      "target": "recipe_summary",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Digivolution",
+      "target": "recipe_counts",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Digivolution",
+      "target": "recipe_sources",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_nav_Digivolution",
+      "target": "recipe_ingredients",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_title",
+      "target": "FindRecipe_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_title",
+      "target": "FindRecipe_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_title",
+      "target": "FindRecipe_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_title",
+      "target": "FindRecipe_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_title",
+      "target": "FindRecipe_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_title",
+      "target": "FindRecipe_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_title",
+      "target": "FindRecipe_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_title",
+      "target": "FindRecipe_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_title",
+      "target": "FindRecipe_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_title",
+      "target": "recipe_combine_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_title",
+      "target": "recipe_find_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_title",
+      "target": "recipe_result",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_title",
+      "target": "recipe_variant",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_title",
+      "target": "recipe_summary",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_title",
+      "target": "recipe_counts",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_title",
+      "target": "recipe_sources",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_title",
+      "target": "recipe_ingredients",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_subtitle",
+      "target": "FindRecipe_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_subtitle",
+      "target": "FindRecipe_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_subtitle",
+      "target": "FindRecipe_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_subtitle",
+      "target": "FindRecipe_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_subtitle",
+      "target": "FindRecipe_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_subtitle",
+      "target": "FindRecipe_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_subtitle",
+      "target": "FindRecipe_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_subtitle",
+      "target": "FindRecipe_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_subtitle",
+      "target": "FindRecipe_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_subtitle",
+      "target": "recipe_combine_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_subtitle",
+      "target": "recipe_find_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_subtitle",
+      "target": "recipe_result",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_subtitle",
+      "target": "recipe_variant",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_subtitle",
+      "target": "recipe_summary",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_subtitle",
+      "target": "recipe_counts",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_subtitle",
+      "target": "recipe_sources",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_subtitle",
+      "target": "recipe_ingredients",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_footer",
+      "target": "FindRecipe_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_footer",
+      "target": "FindRecipe_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_footer",
+      "target": "FindRecipe_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_footer",
+      "target": "FindRecipe_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_footer",
+      "target": "FindRecipe_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_footer",
+      "target": "FindRecipe_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_footer",
+      "target": "FindRecipe_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_footer",
+      "target": "FindRecipe_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_footer",
+      "target": "FindRecipe_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_footer",
+      "target": "recipe_combine_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_footer",
+      "target": "recipe_find_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_footer",
+      "target": "recipe_result",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_footer",
+      "target": "recipe_variant",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_footer",
+      "target": "recipe_summary",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_footer",
+      "target": "recipe_counts",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_footer",
+      "target": "recipe_sources",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_footer",
+      "target": "recipe_ingredients",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_clear",
+      "target": "FindRecipe_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_clear",
+      "target": "FindRecipe_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_clear",
+      "target": "FindRecipe_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_clear",
+      "target": "FindRecipe_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_clear",
+      "target": "FindRecipe_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_clear",
+      "target": "FindRecipe_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_clear",
+      "target": "FindRecipe_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_clear",
+      "target": "FindRecipe_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_clear",
+      "target": "FindRecipe_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_clear",
+      "target": "recipe_combine_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_clear",
+      "target": "recipe_find_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_clear",
+      "target": "recipe_result",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_clear",
+      "target": "recipe_variant",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_clear",
+      "target": "recipe_summary",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_clear",
+      "target": "recipe_counts",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_clear",
+      "target": "recipe_sources",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FindRecipe_clear",
+      "target": "recipe_ingredients",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_combine_mode",
+      "target": "FindRecipe_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_combine_mode",
+      "target": "FindRecipe_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_combine_mode",
+      "target": "FindRecipe_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_combine_mode",
+      "target": "FindRecipe_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_combine_mode",
+      "target": "FindRecipe_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_combine_mode",
+      "target": "FindRecipe_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_combine_mode",
+      "target": "FindRecipe_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_combine_mode",
+      "target": "FindRecipe_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_combine_mode",
+      "target": "FindRecipe_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_combine_mode",
+      "target": "FindRecipe_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_combine_mode",
+      "target": "recipe_find_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_combine_mode",
+      "target": "recipe_result",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_combine_mode",
+      "target": "recipe_variant",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_combine_mode",
+      "target": "recipe_summary",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_combine_mode",
+      "target": "recipe_counts",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_combine_mode",
+      "target": "recipe_sources",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_combine_mode",
+      "target": "recipe_ingredients",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_find_mode",
+      "target": "FindRecipe_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_find_mode",
+      "target": "FindRecipe_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_find_mode",
+      "target": "FindRecipe_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_find_mode",
+      "target": "FindRecipe_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_find_mode",
+      "target": "FindRecipe_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_find_mode",
+      "target": "FindRecipe_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_find_mode",
+      "target": "FindRecipe_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_find_mode",
+      "target": "FindRecipe_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_find_mode",
+      "target": "FindRecipe_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_find_mode",
+      "target": "FindRecipe_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_find_mode",
+      "target": "recipe_combine_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_find_mode",
+      "target": "recipe_result",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_find_mode",
+      "target": "recipe_variant",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_find_mode",
+      "target": "recipe_summary",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_find_mode",
+      "target": "recipe_counts",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_find_mode",
+      "target": "recipe_sources",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_find_mode",
+      "target": "recipe_ingredients",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_result",
+      "target": "FindRecipe_brand",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_result",
+      "target": "FindRecipe_nav_Overview",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_result",
+      "target": "FindRecipe_nav_DigimonDetails",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_result",
+      "target": "FindRecipe_nav_Groups",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_result",
+      "target": "FindRecipe_nav_Fusion",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_result",
+      "target": "FindRecipe_nav_Digivolution",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_result",
+      "target": "FindRecipe_title",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_result",
+      "target": "FindRecipe_subtitle",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_result",
+      "target": "FindRecipe_footer",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_result",
+      "target": "FindRecipe_clear",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_result",
+      "target": "recipe_combine_mode",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_result",
+      "target": "recipe_find_mode",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_result",
+      "target": "recipe_variant",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_result",
+      "target": "recipe_summary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_result",
+      "target": "recipe_counts",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_result",
+      "target": "recipe_sources",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_result",
+      "target": "recipe_ingredients",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_variant",
+      "target": "FindRecipe_brand",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_variant",
+      "target": "FindRecipe_nav_Overview",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_variant",
+      "target": "FindRecipe_nav_DigimonDetails",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_variant",
+      "target": "FindRecipe_nav_Groups",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_variant",
+      "target": "FindRecipe_nav_Fusion",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_variant",
+      "target": "FindRecipe_nav_Digivolution",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_variant",
+      "target": "FindRecipe_title",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_variant",
+      "target": "FindRecipe_subtitle",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_variant",
+      "target": "FindRecipe_footer",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_variant",
+      "target": "FindRecipe_clear",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_variant",
+      "target": "recipe_combine_mode",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_variant",
+      "target": "recipe_find_mode",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_variant",
+      "target": "recipe_result",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_variant",
+      "target": "recipe_summary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_variant",
+      "target": "recipe_counts",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_variant",
+      "target": "recipe_sources",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_variant",
+      "target": "recipe_ingredients",
+      "type": "DataFilter"
+    },
+    {
+      "source": "recipe_summary",
+      "target": "FindRecipe_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_summary",
+      "target": "FindRecipe_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_summary",
+      "target": "FindRecipe_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_summary",
+      "target": "FindRecipe_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_summary",
+      "target": "FindRecipe_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_summary",
+      "target": "FindRecipe_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_summary",
+      "target": "FindRecipe_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_summary",
+      "target": "FindRecipe_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_summary",
+      "target": "FindRecipe_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_summary",
+      "target": "FindRecipe_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_summary",
+      "target": "recipe_combine_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_summary",
+      "target": "recipe_find_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_summary",
+      "target": "recipe_result",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_summary",
+      "target": "recipe_variant",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_summary",
+      "target": "recipe_counts",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_summary",
+      "target": "recipe_sources",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_summary",
+      "target": "recipe_ingredients",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_counts",
+      "target": "FindRecipe_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_counts",
+      "target": "FindRecipe_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_counts",
+      "target": "FindRecipe_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_counts",
+      "target": "FindRecipe_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_counts",
+      "target": "FindRecipe_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_counts",
+      "target": "FindRecipe_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_counts",
+      "target": "FindRecipe_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_counts",
+      "target": "FindRecipe_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_counts",
+      "target": "FindRecipe_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_counts",
+      "target": "FindRecipe_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_counts",
+      "target": "recipe_combine_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_counts",
+      "target": "recipe_find_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_counts",
+      "target": "recipe_result",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_counts",
+      "target": "recipe_variant",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_counts",
+      "target": "recipe_summary",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_counts",
+      "target": "recipe_sources",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_counts",
+      "target": "recipe_ingredients",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_sources",
+      "target": "FindRecipe_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_sources",
+      "target": "FindRecipe_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_sources",
+      "target": "FindRecipe_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_sources",
+      "target": "FindRecipe_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_sources",
+      "target": "FindRecipe_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_sources",
+      "target": "FindRecipe_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_sources",
+      "target": "FindRecipe_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_sources",
+      "target": "FindRecipe_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_sources",
+      "target": "FindRecipe_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_sources",
+      "target": "FindRecipe_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_sources",
+      "target": "recipe_combine_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_sources",
+      "target": "recipe_find_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_sources",
+      "target": "recipe_result",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_sources",
+      "target": "recipe_variant",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_sources",
+      "target": "recipe_summary",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_sources",
+      "target": "recipe_counts",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_sources",
+      "target": "recipe_ingredients",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_ingredients",
+      "target": "FindRecipe_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_ingredients",
+      "target": "FindRecipe_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_ingredients",
+      "target": "FindRecipe_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_ingredients",
+      "target": "FindRecipe_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_ingredients",
+      "target": "FindRecipe_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_ingredients",
+      "target": "FindRecipe_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_ingredients",
+      "target": "FindRecipe_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_ingredients",
+      "target": "FindRecipe_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_ingredients",
+      "target": "FindRecipe_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_ingredients",
+      "target": "FindRecipe_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_ingredients",
+      "target": "recipe_combine_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_ingredients",
+      "target": "recipe_find_mode",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_ingredients",
+      "target": "recipe_result",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_ingredients",
+      "target": "recipe_variant",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_ingredients",
+      "target": "recipe_summary",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_ingredients",
+      "target": "recipe_counts",
+      "type": "NoFilter"
+    },
+    {
+      "source": "recipe_ingredients",
+      "target": "recipe_sources",
+      "type": "NoFilter"
+    }
+  ],
+  "visibility": "HiddenInViewMode"
+}

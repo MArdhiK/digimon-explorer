@@ -1,0 +1,24 @@
+{
+  "status": "saved_and_observed_in_power_bi_desktop",
+  "pbix_file": "Digimon-v3.pbix",
+  "pbix_bytes": 51218210,
+  "pbix_sha256": "11aea47f9d5d566629c21fa85b0f978fa4f7c08783d70e6da472b5e6b7f09beb",
+  "data_model_present": true,
+  "observed_checks": [
+    "Local new tables refreshed successfully",
+    "Omnimon Zwart lateral prior Omnimon and lateral next Omegamon Zwart Defeat shown with separate contexts",
+    "Agumon selection shows Omnimon result with Revenge of Diaboromon context and not-verified status",
+    "Digimon Details Related Forms filters to Omnimon Zwart",
+    "CuteShoutmon remains one two-ingredient recipe, context Digimon Fusion",
+    "Supporting Citations shows a source row",
+    "Existing Overview portrait name retained"
+  ],
+  "data_tests": "6 tests passed",
+  "evidence_audit": "cached_evidence_audit.json",
+  "scope": "Existing raw records and cached HTML only; no new scraping or independent recipe verification",
+  "not_checked": [
+    "Power BI Service rendering",
+    "Navigation and reset button runtime behavior"
+  ],
+  "dax_measures": 0
+}

@@ -1,0 +1,54 @@
+name: Refresh Digimon dataset
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: digimon-dataset-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Check pipeline safeguards
+        run: python -m unittest test_refresh_dataset -v
+      - name: Scrape, prepare, and validate
+        run: python -u refresh_dataset.py --publish
+      - name: Commit validated dataset
+        env:
+          TARGET_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add powerbi_data powerbi_report/data powerbi_report/data_build_summary.json refresh_summary.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'data: refresh Digimon dataset from Fandom'
+            git push origin "HEAD:$TARGET_BRANCH"
+          fi
+      - name: Upload run diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: refresh-diagnostics
+          include-hidden-files: true
+          retention-days: 14
+          path: |
+            .refresh-runs/*/full_output/field_report.json
+            .refresh-runs/*/groups_output/group_report.json
+            .refresh-runs/*/digifuse_output/report.json
+            .refresh-runs/*/powerbi_data/audit_report.json
+            .refresh-runs/*/refresh_summary.json

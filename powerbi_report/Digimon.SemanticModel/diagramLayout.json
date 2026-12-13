@@ -1,0 +1,318 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 514.05805090168076,
+            "y": 294.14557750359006
+          },
+          "nodeIndex": "Attacks",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1267.0805759352836,
+            "y": 897.96026931142285
+          },
+          "nodeIndex": "Attribute",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 968.3118967329001,
+            "y": 862.06948969039775
+          },
+          "nodeIndex": "AttributeLink",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1501.0805759352836,
+            "y": 469.92543672617762
+          },
+          "nodeIndex": "Fusion",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 349.3211723834346,
+            "y": 1031.6629302053143
+          },
+          "nodeIndex": "Group",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 968.069007574941,
+            "y": 1057.8508734523552
+          },
+          "nodeIndex": "GroupLink",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 637.693278948559,
+            "y": -50
+          },
+          "nodeIndex": "Level",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 340.42892092598061,
+            "y": 109.04825129761537
+          },
+          "nodeIndex": "LevelLink",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2069.0805759352834,
+            "y": 467.92543672617762
+          },
+          "nodeIndex": "Paths",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2353.0805759352834,
+            "y": 553.92543672617762
+          },
+          "nodeIndex": "PreviousForms",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 767.51978735996784,
+            "y": 498.90031635351068
+          },
+          "nodeIndex": "Profiles",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 647.80493087220577,
+            "y": 863.20653718481765
+          },
+          "nodeIndex": "Properties",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1056.8368193683912,
+            "y": 325.25323487025969
+          },
+          "nodeIndex": "Search",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 901.13177980475393
+          },
+          "nodeIndex": "Type",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 348.75321897371828,
+            "y": 774.37975443176379
+          },
+          "nodeIndex": "TypeLink",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 809.69276701373622,
+            "y": 113.43208453558009
+          },
+          "nodeIndex": "Variations",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2921.2653271159129,
+            "y": 417.92543672617762
+          },
+          "nodeIndex": "RecipeCatalog",
+          "nodeLineageTag": "c661d23a-4b0f-45a7-8f41-56f536bac6cc",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3205.442215350643,
+            "y": 457.25042935861205
+          },
+          "nodeIndex": "RecipeIngredients",
+          "nodeLineageTag": "fe95476a-6ad9-4d27-8f3e-9d9d0fdc43f8",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2637.0805759352834,
+            "y": 424.99054590351926
+          },
+          "nodeIndex": "RecipeSources",
+          "nodeLineageTag": "8b529c1f-d260-4a6f-bf81-5126467fdca4",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 4630.7266321562092,
+            "y": 41.816008124863657
+          },
+          "nodeIndex": "FusionEvidence",
+          "nodeLineageTag": "3286ced6-fdf2-492f-a101-068aa11ba78c",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3439.442215350643,
+            "y": 35.632016249727315
+          },
+          "nodeIndex": "LateralForms",
+          "nodeLineageTag": "757ee671-38b5-4e3e-9145-ddcf9bd78af6",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3834.4529581920683,
+            "y": 0
+          },
+          "nodeIndex": "LateralSelector",
+          "nodeLineageTag": "da80fed7-3a1f-4916-9572-5c25b281d276",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 5028.86346913828,
+            "y": 89.816008124863657
+          },
+          "nodeIndex": "RecipeDetails",
+          "nodeLineageTag": "3b556a50-b25e-49ad-bb32-41a06f00aaa6",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 4232.589795174139,
+            "y": 17.816008124863657
+          },
+          "nodeIndex": "RelatedForms",
+          "nodeLineageTag": "cd727672-c4a8-4378-a65b-299d6d4f83f5",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

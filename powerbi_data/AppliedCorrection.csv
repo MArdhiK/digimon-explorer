@@ -1,0 +1,2 @@
+﻿correction_id,status,digimon_id,expected_revision_id,field,action,old_value,new_value,reason,evidence_url
+QC001,approved,D3827,678332,next_forms,exclude_value,Lilithmon[citation needed],,Source explicitly marks this relationship as citation needed; retain it as excluded evidence until reviewed,https://digimon.fandom.com/wiki/Monzaemon?oldid=678332

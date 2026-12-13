@@ -1,0 +1,26 @@
+{
+  "tables": 24,
+  "relationships": 18,
+  "pages": [
+    "Overview",
+    "DigimonDetails",
+    "Groups",
+    "Fusion",
+    "Digivolution",
+    "DigimonAttacks",
+    "DigimonForms",
+    "FindRecipe"
+  ],
+  "top_level_pages": 5,
+  "canonical_recipes": 195,
+  "recipe_evidence_rows": 407,
+  "portraits": 1585,
+  "maximum_image_text_length": 13919,
+  "dax_measures": 0,
+  "gallery_visual": "advancedSlicerVisual",
+  "detail_views": [
+    "Profile",
+    "Attacks",
+    "Related Forms"
+  ]
+}

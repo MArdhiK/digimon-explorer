@@ -1,0 +1,114 @@
+{
+  "cache_sha256": {
+    "full_output/cache": "d38515f58d563b47fbc676e315fb56b48b7983cd24784aa50c1df247b8b9b7ae",
+    "groups_output/cache": "c8799b4800884565653a0604e321ab158af5ebc3fd0222031a9a457947c69c8d"
+  },
+  "dataset_version": {
+    "baseline": false,
+    "change_count": 1,
+    "current_version": "b910d0eeed929b0527caea332c6119458b14e8a87a84a7cd12a0cf574bb077f1",
+    "previous_version": "e016383eadbd2b3aa81859f7ab9199553af690f211dc15169549af008c1de7c0"
+  },
+  "fusion_status_counts": {
+    "matched": 407,
+    "requirements_need_review": 68,
+    "unresolved_participant_or_result": 161
+  },
+  "image_assets": {
+    "missing_source": 47,
+    "png_verified_hosting_required": 1624
+  },
+  "input_rows": {
+    "digifuse_recipes": 463,
+    "groups": 72,
+    "species": 1589
+  },
+  "input_sha256": {
+    "data_corrections.csv": "ec566ac14e9b49a4c77e6900cb1e96c74be3dbe8790981eb8a5f2bf606f4d40b",
+    "digifuse_output/recipes.json": "cacf5c2b88d45d629ebf70bea146f364554adb2a8e687d0d23220c96bb67ea44",
+    "full_output/records.json": "4f4412daaeb290b344cc02c75c9ef493104c322239793098da9e389ddc52d4d5",
+    "groups_output/group_records.json": "182bf966f95779cec24617c4a2b72bf536b33752d72a9c99dd5682fb1fc1de61",
+    "groups_output/members.csv": "dc58ecaf00bbac8f8a1800aa62e307911fb5d448b56339e1c384a6841779b724",
+    "powerbi_assets/manifest.csv": "95f4731790882e6362c56abd353d5941690be6eafd01cd3e7301eeb2be45ce9d"
+  },
+  "issue_counts": {
+    "ambiguous_alias": 63,
+    "fusion_requirements_need_review": 68,
+    "fusion_unresolved_participant_or_result": 161,
+    "group_member_ambiguous_species_link": 2,
+    "group_member_character_page_species_present": 21,
+    "group_member_game_variant_no_species_row": 5,
+    "group_member_not_in_species_category": 34,
+    "group_member_partner_list_page": 2,
+    "group_member_resolution_not_reproduced": 1,
+    "group_member_unlinked_name_needs_review": 25,
+    "group_not_in_group_dataset": 10,
+    "missing_description": 1,
+    "missing_local_image": 4,
+    "relationship_compound_participants": 146,
+    "relationship_conditional_requirement": 231,
+    "relationship_non_species_reference": 164,
+    "relationship_unresolved_name": 47,
+    "source_warning": 933
+  },
+  "output_rows": {
+    "Alias": 535,
+    "AliasEvidence": 534,
+    "AppliedCorrection": 1,
+    "ConditionalEvolution": 219,
+    "DatasetChanges": 1,
+    "Digimon": 1589,
+    "DigimonAttack": 5078,
+    "DigimonGroup": 3315,
+    "DigimonProperty": 8142,
+    "DigimonSearch": 2124,
+    "DigimonVariation": 1469,
+    "Digivolution": 1142,
+    "EvolutionContextReview": 12,
+    "EvolutionCycleEdge": 1,
+    "EvolutionPath": 5207,
+    "FusionIngredient": 2173,
+    "FusionPair": 256,
+    "FusionPairEvidence": 508,
+    "FusionRecipe": 636,
+    "Group": 82,
+    "ImageAsset": 1671,
+    "RelationshipEvidence": 4845,
+    "ReverseEvolution": 1142,
+    "ReverseFusion": 1131,
+    "ReviewIssues": 1918,
+    "SampleValidation": 8
+  },
+  "paths": {
+    "cycle_edges_blocked": 1,
+    "maximum_nodes": 6,
+    "maximum_rows": 250000,
+    "paths_with_mixed_condition_evidence": 246,
+    "termination_counts": {
+      "cycle_blocked": 1,
+      "depth_limit": 46,
+      "leaf": 5160
+    }
+  },
+  "sample_validation": {
+    "supported_by_cached_source": 8
+  },
+  "source_reports": {
+    "digifuse_output/report.json": [],
+    "full_output/field_report.json": [
+      {
+        "error": "No species infobox found; refusing to create an empty row.",
+        "page": "Trailmon",
+        "stage": "article"
+      }
+    ],
+    "groups_output/group_report.json": []
+  },
+  "unique_evolution_edges": 1142,
+  "unique_fusion_pairs": 256,
+  "validation": {
+    "foreign_keys_valid": true,
+    "unique_recipe_ids": true,
+    "unique_species_ids": true
+  }
+}

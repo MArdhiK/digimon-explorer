@@ -1,0 +1,3124 @@
+{
+  "compatibilityLevel": 1606,
+  "model": {
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Profiles\",\"Search\",\"Properties\",\"Level\",\"LevelLink\",\"Type\",\"TypeLink\",\"Attribute\",\"AttributeLink\",\"Group\",\"GroupLink\",\"Attacks\",\"Variations\",\"Fusion\",\"Paths\",\"PreviousForms\",\"RecipeCatalog\",\"RecipeIngredients\",\"RecipeSources\",\"RelatedForms\",\"LateralForms\",\"LateralSelector\",\"RecipeDetails\",\"FusionEvidence\",\"DataRoot\"]"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
+    "culture": "en-US",
+    "cultures": [
+      {
+        "name": "en-US",
+        "linguisticMetadata": {
+          "content": {
+            "Entities": {
+              "attacks.attack_name": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Attacks",
+                    "ConceptualProperty": "Attack Name"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Attack Name": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "attacks.description": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Attacks",
+                    "ConceptualProperty": "Description"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Description": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "attribute.attribute": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Attribute",
+                    "ConceptualProperty": "Attribute"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Attribute": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "fusion.first_digimon": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Fusion",
+                    "ConceptualProperty": "First Digimon"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "First Digimon": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "fusion.first_portrait": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Fusion",
+                    "ConceptualProperty": "First Portrait"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "First Portrait": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "fusion.fusion_result": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Fusion",
+                    "ConceptualProperty": "Fusion Result"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Fusion Result": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "fusion.result_portrait": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Fusion",
+                    "ConceptualProperty": "Result Portrait"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Result Portrait": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "fusion.second_digimon": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Fusion",
+                    "ConceptualProperty": "Second Digimon"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Second Digimon": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "fusion.second_portrait": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Fusion",
+                    "ConceptualProperty": "Second Portrait"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Second Portrait": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "fusionevidence.citation": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "FusionEvidence",
+                    "ConceptualProperty": "Citation"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Citation": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "fusionevidence.fusion_result": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "FusionEvidence",
+                    "ConceptualProperty": "Fusion Result"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Fusion Result": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "fusionevidence.requirements": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "FusionEvidence",
+                    "ConceptualProperty": "Requirements"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Requirements": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "fusionevidence.review_status": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "FusionEvidence",
+                    "ConceptualProperty": "Review Status"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Review Status": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "fusionevidence.source": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "FusionEvidence",
+                    "ConceptualProperty": "Source"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Source": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "fusionevidence.source___context": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "FusionEvidence",
+                    "ConceptualProperty": "Source / Context"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Source / Context": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "group.group": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Group",
+                    "ConceptualProperty": "Group"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Group": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "lateralforms.citation": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "LateralForms",
+                    "ConceptualProperty": "Citation"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Citation": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "lateralforms.context": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "LateralForms",
+                    "ConceptualProperty": "Context"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Context": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "lateralforms.form": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "LateralForms",
+                    "ConceptualProperty": "Form"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Form": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "lateralforms.relationship": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "LateralForms",
+                    "ConceptualProperty": "Relationship"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Relationship": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "lateralforms.source": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "LateralForms",
+                    "ConceptualProperty": "Source"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Source": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "lateralselector.digimon": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "LateralSelector",
+                    "ConceptualProperty": "Digimon"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Digimon": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "level.level": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Level",
+                    "ConceptualProperty": "Level"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Level": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "paths.context": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Paths",
+                    "ConceptualProperty": "Context"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Context": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "paths.portrait_1": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Paths",
+                    "ConceptualProperty": "Portrait 1"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Portrait 1": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "paths.portrait_2": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Paths",
+                    "ConceptualProperty": "Portrait 2"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Portrait 2": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "paths.portrait_3": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Paths",
+                    "ConceptualProperty": "Portrait 3"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Portrait 3": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "paths.portrait_4": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Paths",
+                    "ConceptualProperty": "Portrait 4"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Portrait 4": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "paths.portrait_5": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Paths",
+                    "ConceptualProperty": "Portrait 5"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Portrait 5": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "paths.portrait_6": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Paths",
+                    "ConceptualProperty": "Portrait 6"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Portrait 6": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "paths.stage_1": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Paths",
+                    "ConceptualProperty": "Stage 1"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Stage 1": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "paths.stage_2": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Paths",
+                    "ConceptualProperty": "Stage 2"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Stage 2": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "paths.stage_3": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Paths",
+                    "ConceptualProperty": "Stage 3"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Stage 3": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "paths.stage_4": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Paths",
+                    "ConceptualProperty": "Stage 4"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Stage 4": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "paths.stage_5": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Paths",
+                    "ConceptualProperty": "Stage 5"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Stage 5": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "paths.stage_6": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Paths",
+                    "ConceptualProperty": "Stage 6"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Stage 6": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "previousforms.previous_form": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "PreviousForms",
+                    "ConceptualProperty": "Previous Form"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Previous Form": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "previousforms.selected_digimon": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "PreviousForms",
+                    "ConceptualProperty": "Selected Digimon"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Selected Digimon": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "profiles.attribute": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Profiles",
+                    "ConceptualProperty": "Attribute"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Attribute": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "profiles.description": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Profiles",
+                    "ConceptualProperty": "Description"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Description": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "profiles.level": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Profiles",
+                    "ConceptualProperty": "Level"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Level": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "profiles.name": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Profiles",
+                    "ConceptualProperty": "Name"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Name": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "profiles.portrait": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Profiles",
+                    "ConceptualProperty": "Portrait"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Portrait": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "profiles.type": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Profiles",
+                    "ConceptualProperty": "Type"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Type": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "properties.property": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Properties",
+                    "ConceptualProperty": "Property"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Property": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "properties.value": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Properties",
+                    "ConceptualProperty": "Value"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Value": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "recipecatalog.formula": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "RecipeCatalog",
+                    "ConceptualProperty": "Formula"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Formula": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "recipecatalog.recipe": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "RecipeCatalog",
+                    "ConceptualProperty": "Recipe"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Recipe": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "recipecatalog.result": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "RecipeCatalog",
+                    "ConceptualProperty": "Result"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Result": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "recipedetails.property": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "RecipeDetails",
+                    "ConceptualProperty": "Property"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Property": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "recipedetails.value": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "RecipeDetails",
+                    "ConceptualProperty": "Value"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Value": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "recipeingredients.ingredient": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "RecipeIngredients",
+                    "ConceptualProperty": "Ingredient"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Ingredient": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "recipeingredients.portrait": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "RecipeIngredients",
+                    "ConceptualProperty": "Portrait"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Portrait": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "recipeingredients.quantity": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "RecipeIngredients",
+                    "ConceptualProperty": "Quantity"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Quantity": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "recipeingredients.recipe": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "RecipeIngredients",
+                    "ConceptualProperty": "Recipe"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Recipe": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "recipesources.citation": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "RecipeSources",
+                    "ConceptualProperty": "Citation"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Citation": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "recipesources.context": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "RecipeSources",
+                    "ConceptualProperty": "Context"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Context": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "recipesources.source": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "RecipeSources",
+                    "ConceptualProperty": "Source"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Source": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "recipesources.source_type": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "RecipeSources",
+                    "ConceptualProperty": "Source Type"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Source Type": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "relatedforms.citation": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "RelatedForms",
+                    "ConceptualProperty": "Citation"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Citation": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "relatedforms.context": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "RelatedForms",
+                    "ConceptualProperty": "Context"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Context": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "relatedforms.form": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "RelatedForms",
+                    "ConceptualProperty": "Form"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Form": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "relatedforms.relationship": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "RelatedForms",
+                    "ConceptualProperty": "Relationship"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Relationship": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "relatedforms.requirements": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "RelatedForms",
+                    "ConceptualProperty": "Requirements"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Requirements": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "relatedforms.source": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "RelatedForms",
+                    "ConceptualProperty": "Source"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Source": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "search.search_name": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Search",
+                    "ConceptualProperty": "Search Name"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Search Name": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "type.type": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Type",
+                    "ConceptualProperty": "Type"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Type": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "variations.portrait": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Variations",
+                    "ConceptualProperty": "Portrait"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Portrait": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "variations.variation": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Variations",
+                    "ConceptualProperty": "Variation"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "Variation": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              }
+            },
+            "Language": "en-US",
+            "Version": "2.0.0"
+          },
+          "contentType": "json"
+        }
+      }
+    ],
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "expressions": [
+      {
+        "name": "DataRoot",
+        "expression": "\"D:/JOB/Portfolio/Digimon\"",
+        "kind": "m",
+        "lineageTag": "d9a5851d-39e6-4290-808f-23386b19cf69"
+      }
+    ],
+    "relationships": [
+      {
+        "name": "73d9dcbb85ef5a8f2a996fc33da65aca",
+        "crossFilteringBehavior": "bothDirections",
+        "fromColumn": "Digimon ID",
+        "fromTable": "Search",
+        "toColumn": "Digimon ID",
+        "toTable": "Profiles"
+      },
+      {
+        "name": "b1655e28e1e7f858d6d4bb72ed1d3ad5",
+        "fromColumn": "Digimon ID",
+        "fromTable": "Properties",
+        "toColumn": "Digimon ID",
+        "toTable": "Profiles"
+      },
+      {
+        "name": "68a7569dfdc7ad0b759815ba56da6750",
+        "crossFilteringBehavior": "bothDirections",
+        "fromColumn": "Digimon ID",
+        "fromTable": "LevelLink",
+        "toColumn": "Digimon ID",
+        "toTable": "Profiles"
+      },
+      {
+        "name": "c5517ccb7d7686c51cf326efc781cb48",
+        "crossFilteringBehavior": "bothDirections",
+        "fromColumn": "Level",
+        "fromTable": "LevelLink",
+        "toColumn": "Level",
+        "toTable": "Level"
+      },
+      {
+        "name": "7a70c7f71dfe80c7d4d4a40151097faf",
+        "crossFilteringBehavior": "bothDirections",
+        "fromColumn": "Digimon ID",
+        "fromTable": "TypeLink",
+        "toColumn": "Digimon ID",
+        "toTable": "Profiles"
+      },
+      {
+        "name": "8efc993108a6bb5fe82853ced1da5363",
+        "crossFilteringBehavior": "bothDirections",
+        "fromColumn": "Type",
+        "fromTable": "TypeLink",
+        "toColumn": "Type",
+        "toTable": "Type"
+      },
+      {
+        "name": "26a7b8482f91c4c05c227c37c53f6c4b",
+        "crossFilteringBehavior": "bothDirections",
+        "fromColumn": "Digimon ID",
+        "fromTable": "AttributeLink",
+        "toColumn": "Digimon ID",
+        "toTable": "Profiles"
+      },
+      {
+        "name": "b5cd751066abfc92f0f528c807d05720",
+        "crossFilteringBehavior": "bothDirections",
+        "fromColumn": "Attribute",
+        "fromTable": "AttributeLink",
+        "toColumn": "Attribute",
+        "toTable": "Attribute"
+      },
+      {
+        "name": "f52f40251907bc1bb705a1fb55970b50",
+        "crossFilteringBehavior": "bothDirections",
+        "fromColumn": "Digimon ID",
+        "fromTable": "GroupLink",
+        "toColumn": "Digimon ID",
+        "toTable": "Profiles"
+      },
+      {
+        "name": "b0c4a772d093de8562c8c2656de05b70",
+        "crossFilteringBehavior": "bothDirections",
+        "fromColumn": "Group",
+        "fromTable": "GroupLink",
+        "toColumn": "Group",
+        "toTable": "Group"
+      },
+      {
+        "name": "b77f7ccfdc8cd5b6760991c379353b0f",
+        "fromColumn": "Digimon ID",
+        "fromTable": "Attacks",
+        "toColumn": "Digimon ID",
+        "toTable": "Profiles"
+      },
+      {
+        "name": "dbf3d77190558931ebc634566d746032",
+        "fromColumn": "Digimon ID",
+        "fromTable": "Variations",
+        "toColumn": "Digimon ID",
+        "toTable": "Profiles"
+      },
+      {
+        "name": "3d9220773409b0728246ca29ec82652a",
+        "fromColumn": "Recipe ID",
+        "fromTable": "RecipeIngredients",
+        "toColumn": "Recipe ID",
+        "toTable": "RecipeCatalog"
+      },
+      {
+        "name": "580c9c2eb5f9a6033683134ba3b59c4d",
+        "fromColumn": "Recipe ID",
+        "fromTable": "RecipeSources",
+        "toColumn": "Recipe ID",
+        "toTable": "RecipeCatalog"
+      },
+      {
+        "name": "76331320eabe251fa8764dc1501de0cb",
+        "fromColumn": "Digimon ID",
+        "fromTable": "RelatedForms",
+        "toColumn": "Digimon ID",
+        "toTable": "Profiles"
+      },
+      {
+        "name": "b1e8773cc42619ee14a5e5842d39a8f1",
+        "fromColumn": "Digimon ID",
+        "fromTable": "LateralForms",
+        "toColumn": "Digimon ID",
+        "toTable": "LateralSelector"
+      },
+      {
+        "name": "b3dbbc26e568ae602aec4f63c0411029",
+        "fromColumn": "Recipe ID",
+        "fromTable": "RecipeDetails",
+        "toColumn": "Recipe ID",
+        "toTable": "RecipeCatalog"
+      },
+      {
+        "name": "afd4be7624d7de0de2045b50350832eb",
+        "fromColumn": "Pair ID",
+        "fromTable": "FusionEvidence",
+        "toColumn": "Pair ID",
+        "toTable": "Fusion"
+      }
+    ],
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Profiles",
+        "columns": [
+          {
+            "name": "Digimon ID",
+            "dataType": "string",
+            "lineageTag": "b3b140af-5eb6-4945-89ba-d2c2de4ab32b",
+            "sourceColumn": "Digimon ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Name",
+            "dataType": "string",
+            "lineageTag": "461d0ed6-b70f-44f0-a2a3-ab3a685416af",
+            "sourceColumn": "Name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Description",
+            "dataType": "string",
+            "lineageTag": "4056bd4f-3bd2-4f92-b3a1-f32ece478a5a",
+            "sourceColumn": "Description",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Portrait",
+            "dataCategory": "ImageUrl",
+            "dataType": "string",
+            "lineageTag": "ada3c798-1d08-4d61-9964-ef9d892b3519",
+            "sourceColumn": "Portrait",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Source",
+            "dataCategory": "WebUrl",
+            "dataType": "string",
+            "lineageTag": "50c9cca4-4465-4c95-8de2-403882a18cc4",
+            "sourceColumn": "Source",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Level",
+            "dataType": "string",
+            "lineageTag": "be3f1cc8-e9d6-4b24-be0f-f58a64a047e9",
+            "sourceColumn": "Level",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Type",
+            "dataType": "string",
+            "lineageTag": "7b659efe-e100-4d1e-a495-905881e3eb76",
+            "sourceColumn": "Type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Attribute",
+            "dataType": "string",
+            "lineageTag": "d4b7ffc7-abd1-4992-ac37-88b3d00d0d03",
+            "sourceColumn": "Attribute",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Family",
+            "dataType": "string",
+            "lineageTag": "1c28e6d6-d316-423a-9432-07b88f981bec",
+            "sourceColumn": "Family",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Group",
+            "dataType": "string",
+            "lineageTag": "ad775a15-c577-4a87-a819-bb0e42a4d7f6",
+            "sourceColumn": "Group",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Size",
+            "dataType": "string",
+            "lineageTag": "c09a15cd-3dda-4f97-b1a2-c5e020601f5d",
+            "sourceColumn": "Size",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "63e66b7f-eb5c-4549-bb46-5a2a08968993",
+        "partitions": [
+          {
+            "name": "Profiles",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataRoot & \"/powerbi_report/data/Profiles.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Text = Table.TransformColumnTypes(Headers, List.Transform(Table.ColumnNames(Headers), each {_, type text}))",
+                "in",
+                "    Text"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Search",
+        "columns": [
+          {
+            "name": "Digimon ID",
+            "dataType": "string",
+            "lineageTag": "435ed650-ccbf-43e1-b4ea-8d5e99031db0",
+            "sourceColumn": "Digimon ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Search Name",
+            "dataType": "string",
+            "lineageTag": "99c2cd13-9f4d-400f-b1f0-37d91e41fa30",
+            "sourceColumn": "Search Name",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "6dee77cd-05b6-43ac-b965-6d2900776da6",
+        "partitions": [
+          {
+            "name": "Search",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataRoot & \"/powerbi_report/data/Search.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Text = Table.TransformColumnTypes(Headers, List.Transform(Table.ColumnNames(Headers), each {_, type text}))",
+                "in",
+                "    Text"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Properties",
+        "columns": [
+          {
+            "name": "Digimon ID",
+            "dataType": "string",
+            "lineageTag": "6430fc4a-37f0-44fa-beda-6214651214ef",
+            "sourceColumn": "Digimon ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Property",
+            "dataType": "string",
+            "lineageTag": "1df8ff00-cd65-4d9f-b5fc-14b20149ee75",
+            "sourceColumn": "Property",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Value",
+            "dataType": "string",
+            "lineageTag": "dd81a62b-cf85-4959-87e9-81132c93782f",
+            "sourceColumn": "Value",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "24b67242-0166-4631-b2b3-233817fc083d",
+        "partitions": [
+          {
+            "name": "Properties",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataRoot & \"/powerbi_report/data/Properties.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Text = Table.TransformColumnTypes(Headers, List.Transform(Table.ColumnNames(Headers), each {_, type text}))",
+                "in",
+                "    Text"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Level",
+        "columns": [
+          {
+            "name": "Level",
+            "dataType": "string",
+            "lineageTag": "88e2e4a2-b1cb-4f82-8f3a-9e3d6bebd9c7",
+            "sourceColumn": "Level",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "af42399f-7109-450a-af7e-1e1ca6139ebf",
+        "partitions": [
+          {
+            "name": "Level",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataRoot & \"/powerbi_report/data/Level.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Text = Table.TransformColumnTypes(Headers, List.Transform(Table.ColumnNames(Headers), each {_, type text}))",
+                "in",
+                "    Text"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LevelLink",
+        "columns": [
+          {
+            "name": "Digimon ID",
+            "dataType": "string",
+            "lineageTag": "189b491f-75b6-49e8-82d2-0bcf87dd682a",
+            "sourceColumn": "Digimon ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Level",
+            "dataType": "string",
+            "lineageTag": "bcd918b4-17d2-41a3-b57d-ac5f3bd2e05d",
+            "sourceColumn": "Level",
+            "summarizeBy": "none"
+          }
+        ],
+        "isHidden": true,
+        "lineageTag": "b98f6011-eded-4fd3-af1a-8f5e19f251ef",
+        "partitions": [
+          {
+            "name": "LevelLink",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataRoot & \"/powerbi_report/data/LevelLink.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Text = Table.TransformColumnTypes(Headers, List.Transform(Table.ColumnNames(Headers), each {_, type text}))",
+                "in",
+                "    Text"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Type",
+        "columns": [
+          {
+            "name": "Type",
+            "dataType": "string",
+            "lineageTag": "2c829c47-bffb-47f9-bd62-f239022f4ff6",
+            "sourceColumn": "Type",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "3eebe6d8-cb56-4711-a1f9-16cef488ca79",
+        "partitions": [
+          {
+            "name": "Type",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataRoot & \"/powerbi_report/data/Type.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Text = Table.TransformColumnTypes(Headers, List.Transform(Table.ColumnNames(Headers), each {_, type text}))",
+                "in",
+                "    Text"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TypeLink",
+        "columns": [
+          {
+            "name": "Digimon ID",
+            "dataType": "string",
+            "lineageTag": "4278d23e-bbc6-46e7-8557-81e247279e85",
+            "sourceColumn": "Digimon ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Type",
+            "dataType": "string",
+            "lineageTag": "2f67e879-7d59-43a1-b53d-a02924e25d2e",
+            "sourceColumn": "Type",
+            "summarizeBy": "none"
+          }
+        ],
+        "isHidden": true,
+        "lineageTag": "526af877-da26-4dd4-973e-945094e13295",
+        "partitions": [
+          {
+            "name": "TypeLink",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataRoot & \"/powerbi_report/data/TypeLink.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Text = Table.TransformColumnTypes(Headers, List.Transform(Table.ColumnNames(Headers), each {_, type text}))",
+                "in",
+                "    Text"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Attribute",
+        "columns": [
+          {
+            "name": "Attribute",
+            "dataType": "string",
+            "lineageTag": "7091b7f5-2859-4dd0-affa-9785273bfc22",
+            "sourceColumn": "Attribute",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "6486b25b-4f54-45c2-8d64-d4687f4ee726",
+        "partitions": [
+          {
+            "name": "Attribute",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataRoot & \"/powerbi_report/data/Attribute.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Text = Table.TransformColumnTypes(Headers, List.Transform(Table.ColumnNames(Headers), each {_, type text}))",
+                "in",
+                "    Text"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AttributeLink",
+        "columns": [
+          {
+            "name": "Digimon ID",
+            "dataType": "string",
+            "lineageTag": "6c417826-9b18-4a03-ae9d-4838423a8c68",
+            "sourceColumn": "Digimon ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Attribute",
+            "dataType": "string",
+            "lineageTag": "b41f68a5-85dc-4f06-99c7-e7ed00011c2d",
+            "sourceColumn": "Attribute",
+            "summarizeBy": "none"
+          }
+        ],
+        "isHidden": true,
+        "lineageTag": "33dfb643-f2ec-4722-b0e1-beecf0798617",
+        "partitions": [
+          {
+            "name": "AttributeLink",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataRoot & \"/powerbi_report/data/AttributeLink.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Text = Table.TransformColumnTypes(Headers, List.Transform(Table.ColumnNames(Headers), each {_, type text}))",
+                "in",
+                "    Text"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Group",
+        "columns": [
+          {
+            "name": "Group",
+            "dataType": "string",
+            "lineageTag": "32e1674a-f6f0-44e1-9101-45f61f6af431",
+            "sourceColumn": "Group",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Description",
+            "dataType": "string",
+            "lineageTag": "e985cd6d-0b39-4bd0-8b05-bba4c972007b",
+            "sourceColumn": "Description",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Source",
+            "dataCategory": "WebUrl",
+            "dataType": "string",
+            "lineageTag": "caca777d-036c-4ce5-a953-5cec206f81df",
+            "sourceColumn": "Source",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "503d130f-8c05-477e-8f3a-10e268d6f3b5",
+        "partitions": [
+          {
+            "name": "Group",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataRoot & \"/powerbi_report/data/Group.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Text = Table.TransformColumnTypes(Headers, List.Transform(Table.ColumnNames(Headers), each {_, type text}))",
+                "in",
+                "    Text"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "GroupLink",
+        "columns": [
+          {
+            "name": "Digimon ID",
+            "dataType": "string",
+            "lineageTag": "688a4454-0eae-4dfb-91a5-7610ca1cc281",
+            "sourceColumn": "Digimon ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Group",
+            "dataType": "string",
+            "lineageTag": "71f79ba5-68a0-44ef-94bf-a5c41d7e38e8",
+            "sourceColumn": "Group",
+            "summarizeBy": "none"
+          }
+        ],
+        "isHidden": true,
+        "lineageTag": "7b46a54e-d2dc-40d0-a89c-1c9db9e369de",
+        "partitions": [
+          {
+            "name": "GroupLink",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataRoot & \"/powerbi_report/data/GroupLink.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Text = Table.TransformColumnTypes(Headers, List.Transform(Table.ColumnNames(Headers), each {_, type text}))",
+                "in",
+                "    Text"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Attacks",
+        "columns": [
+          {
+            "name": "Digimon ID",
+            "dataType": "string",
+            "lineageTag": "df2d4bf8-a709-4a28-811d-136f8e6c0732",
+            "sourceColumn": "Digimon ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Attack Name",
+            "dataType": "string",
+            "lineageTag": "5a4d6a83-e004-435d-85c9-151a7cfc55e5",
+            "sourceColumn": "Attack Name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Description",
+            "dataType": "string",
+            "lineageTag": "9dabd3a8-a66a-407b-807c-b132905d994e",
+            "sourceColumn": "Description",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "98b72535-4ea1-4a49-ada1-f3eddbb28158",
+        "partitions": [
+          {
+            "name": "Attacks",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataRoot & \"/powerbi_report/data/Attacks.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Text = Table.TransformColumnTypes(Headers, List.Transform(Table.ColumnNames(Headers), each {_, type text}))",
+                "in",
+                "    Text"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Variations",
+        "columns": [
+          {
+            "name": "Digimon ID",
+            "dataType": "string",
+            "lineageTag": "4455f6c8-2118-4b91-bd1a-6879057cf7b3",
+            "sourceColumn": "Digimon ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Variation",
+            "dataType": "string",
+            "lineageTag": "d7c8fa14-70b0-4dd0-96e9-66a330ffbf3b",
+            "sourceColumn": "Variation",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Portrait",
+            "dataCategory": "ImageUrl",
+            "dataType": "string",
+            "lineageTag": "88a85aa3-281c-4199-9a05-3eae10187858",
+            "sourceColumn": "Portrait",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "f90ec57f-63d7-4724-a840-515021327fd8",
+        "partitions": [
+          {
+            "name": "Variations",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataRoot & \"/powerbi_report/data/Variations.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Text = Table.TransformColumnTypes(Headers, List.Transform(Table.ColumnNames(Headers), each {_, type text}))",
+                "in",
+                "    Text"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Fusion",
+        "columns": [
+          {
+            "name": "First ID",
+            "dataType": "string",
+            "lineageTag": "0e94cbe3-1c3f-4c35-969b-169bd5ecddbd",
+            "sourceColumn": "First ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "First Digimon",
+            "dataType": "string",
+            "lineageTag": "f98ac041-d314-4a58-b550-eb9f8f68392d",
+            "sourceColumn": "First Digimon",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Second ID",
+            "dataType": "string",
+            "lineageTag": "41802bcd-3419-4dd9-b1be-7445210aabef",
+            "sourceColumn": "Second ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Second Digimon",
+            "dataType": "string",
+            "lineageTag": "b81613b9-9a18-4260-a0bd-55b262edcd8c",
+            "sourceColumn": "Second Digimon",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Result ID",
+            "dataType": "string",
+            "lineageTag": "7248d979-b6cd-40a1-8d66-8bba675df26f",
+            "sourceColumn": "Result ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Fusion Result",
+            "dataType": "string",
+            "lineageTag": "013d3530-8cbd-4266-b9f5-31d3d1a4cc94",
+            "sourceColumn": "Fusion Result",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "First Portrait",
+            "dataCategory": "ImageUrl",
+            "dataType": "string",
+            "lineageTag": "17471bf1-a5c7-41f5-8bf5-6f6cf4ca0ae6",
+            "sourceColumn": "First Portrait",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Second Portrait",
+            "dataCategory": "ImageUrl",
+            "dataType": "string",
+            "lineageTag": "b3d2b010-a9a3-4231-937e-0489c81850f4",
+            "sourceColumn": "Second Portrait",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Result Portrait",
+            "dataCategory": "ImageUrl",
+            "dataType": "string",
+            "lineageTag": "06ff0a71-0f98-46f3-b0ae-4bfa935b1766",
+            "sourceColumn": "Result Portrait",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Pair ID",
+            "dataType": "string",
+            "lineageTag": "503999e1-c69e-4c9e-9404-c0f0947bdeb8",
+            "sourceColumn": "Pair ID",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "944ea6b4-64da-45b3-9593-0c541205a1ac",
+        "partitions": [
+          {
+            "name": "Fusion",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Base = let S = let",
+                "    Source = Csv.Document(File.Contents(DataRoot & \"/powerbi_report/data/Fusion.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Text = Table.TransformColumnTypes(Headers, List.Transform(Table.ColumnNames(Headers), each {_, type text}))",
+                "in",
+                "    Text in S,",
+                "    Join0 = Table.NestedJoin(Base, {\"First ID\"}, Profiles, {\"Digimon ID\"}, \"Picture\", JoinKind.LeftOuter),",
+                "    Expand0 = Table.ExpandTableColumn(Join0, \"Picture\", {\"Portrait\"}, {\"First Portrait\"}),",
+                "    Join1 = Table.NestedJoin(Expand0, {\"Second ID\"}, Profiles, {\"Digimon ID\"}, \"Picture\", JoinKind.LeftOuter),",
+                "    Expand1 = Table.ExpandTableColumn(Join1, \"Picture\", {\"Portrait\"}, {\"Second Portrait\"}),",
+                "    Join2 = Table.NestedJoin(Expand1, {\"Result ID\"}, Profiles, {\"Digimon ID\"}, \"Picture\", JoinKind.LeftOuter),",
+                "    Expand2 = Table.ExpandTableColumn(Join2, \"Picture\", {\"Portrait\"}, {\"Result Portrait\"})",
+                "in",
+                "    Expand2"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Paths",
+        "columns": [
+          {
+            "name": "Path ID",
+            "dataType": "string",
+            "lineageTag": "d36be741-4be2-435b-aa4e-c05b670284f6",
+            "sourceColumn": "Path ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Context",
+            "dataType": "string",
+            "lineageTag": "2075c7da-d6bd-4e66-a10c-c144314c425b",
+            "sourceColumn": "Context",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Endpoint",
+            "dataType": "string",
+            "lineageTag": "c5cbbc91-af76-47d1-97c9-733b6ad16477",
+            "sourceColumn": "Endpoint",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Stage 1 ID",
+            "dataType": "string",
+            "lineageTag": "f8aec40d-144f-47a2-8af4-a90940c80dd4",
+            "sourceColumn": "Stage 1 ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Stage 1",
+            "dataType": "string",
+            "lineageTag": "fe5cf2a1-d5c9-48ad-93ba-7dacf0dd4ad6",
+            "sourceColumn": "Stage 1",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Stage 2 ID",
+            "dataType": "string",
+            "lineageTag": "f26b0d36-15fd-4ede-b270-c6de9c6eff6a",
+            "sourceColumn": "Stage 2 ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Stage 2",
+            "dataType": "string",
+            "lineageTag": "8cda8d33-c01f-43dd-935d-55169d63c486",
+            "sourceColumn": "Stage 2",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Stage 3 ID",
+            "dataType": "string",
+            "lineageTag": "7d7d3a3a-bcac-41d5-8656-27d69c46db0f",
+            "sourceColumn": "Stage 3 ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Stage 3",
+            "dataType": "string",
+            "lineageTag": "0b84a5a0-3556-4864-abcd-01886b4f07e0",
+            "sourceColumn": "Stage 3",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Stage 4 ID",
+            "dataType": "string",
+            "lineageTag": "6e84d3a3-fca9-48e3-9af9-621bc02634f7",
+            "sourceColumn": "Stage 4 ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Stage 4",
+            "dataType": "string",
+            "lineageTag": "549d91da-e785-4059-a198-e2ab77db5fd1",
+            "sourceColumn": "Stage 4",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Stage 5 ID",
+            "dataType": "string",
+            "lineageTag": "0f38dda3-f7d8-4f72-9ef8-18eb786eb3d7",
+            "sourceColumn": "Stage 5 ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Stage 5",
+            "dataType": "string",
+            "lineageTag": "b34d8534-b4e0-43ca-90e4-f5a3505f4a41",
+            "sourceColumn": "Stage 5",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Stage 6 ID",
+            "dataType": "string",
+            "lineageTag": "1f5dc167-1094-4f0b-a8fe-60ce2d17da15",
+            "sourceColumn": "Stage 6 ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Stage 6",
+            "dataType": "string",
+            "lineageTag": "9493c1eb-63da-4edf-9d3d-3b48de50e3ff",
+            "sourceColumn": "Stage 6",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Portrait 1",
+            "dataCategory": "ImageUrl",
+            "dataType": "string",
+            "lineageTag": "b303acfe-16d9-485f-915e-ce602f72dd1e",
+            "sourceColumn": "Portrait 1",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Portrait 2",
+            "dataCategory": "ImageUrl",
+            "dataType": "string",
+            "lineageTag": "b2ff1ac9-9df8-4672-a0d6-87ebc01e24a9",
+            "sourceColumn": "Portrait 2",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Portrait 3",
+            "dataCategory": "ImageUrl",
+            "dataType": "string",
+            "lineageTag": "4b415f18-fd97-42a3-add2-bc4753e5edca",
+            "sourceColumn": "Portrait 3",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Portrait 4",
+            "dataCategory": "ImageUrl",
+            "dataType": "string",
+            "lineageTag": "4584fa60-ed0a-44fe-b607-0663570147a9",
+            "sourceColumn": "Portrait 4",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Portrait 5",
+            "dataCategory": "ImageUrl",
+            "dataType": "string",
+            "lineageTag": "d04a6eaa-3f0a-4d1d-9bd2-d29a9ca2c8f3",
+            "sourceColumn": "Portrait 5",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Portrait 6",
+            "dataCategory": "ImageUrl",
+            "dataType": "string",
+            "lineageTag": "67447d23-ebab-42f2-91a8-4d57aec9708e",
+            "sourceColumn": "Portrait 6",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "e77a7c90-2d10-4b45-a92d-27305202cbab",
+        "partitions": [
+          {
+            "name": "Paths",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Base = let S = let",
+                "    Source = Csv.Document(File.Contents(DataRoot & \"/powerbi_report/data/Paths.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Text = Table.TransformColumnTypes(Headers, List.Transform(Table.ColumnNames(Headers), each {_, type text}))",
+                "in",
+                "    Text in S,",
+                "    Join0 = Table.NestedJoin(Base, {\"Stage 1 ID\"}, Profiles, {\"Digimon ID\"}, \"Picture\", JoinKind.LeftOuter),",
+                "    Expand0 = Table.ExpandTableColumn(Join0, \"Picture\", {\"Portrait\"}, {\"Portrait 1\"}),",
+                "    Join1 = Table.NestedJoin(Expand0, {\"Stage 2 ID\"}, Profiles, {\"Digimon ID\"}, \"Picture\", JoinKind.LeftOuter),",
+                "    Expand1 = Table.ExpandTableColumn(Join1, \"Picture\", {\"Portrait\"}, {\"Portrait 2\"}),",
+                "    Join2 = Table.NestedJoin(Expand1, {\"Stage 3 ID\"}, Profiles, {\"Digimon ID\"}, \"Picture\", JoinKind.LeftOuter),",
+                "    Expand2 = Table.ExpandTableColumn(Join2, \"Picture\", {\"Portrait\"}, {\"Portrait 3\"}),",
+                "    Join3 = Table.NestedJoin(Expand2, {\"Stage 4 ID\"}, Profiles, {\"Digimon ID\"}, \"Picture\", JoinKind.LeftOuter),",
+                "    Expand3 = Table.ExpandTableColumn(Join3, \"Picture\", {\"Portrait\"}, {\"Portrait 4\"}),",
+                "    Join4 = Table.NestedJoin(Expand3, {\"Stage 5 ID\"}, Profiles, {\"Digimon ID\"}, \"Picture\", JoinKind.LeftOuter),",
+                "    Expand4 = Table.ExpandTableColumn(Join4, \"Picture\", {\"Portrait\"}, {\"Portrait 5\"}),",
+                "    Join5 = Table.NestedJoin(Expand4, {\"Stage 6 ID\"}, Profiles, {\"Digimon ID\"}, \"Picture\", JoinKind.LeftOuter),",
+                "    Expand5 = Table.ExpandTableColumn(Join5, \"Picture\", {\"Portrait\"}, {\"Portrait 6\"})",
+                "in",
+                "    Expand5"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PreviousForms",
+        "columns": [
+          {
+            "name": "Selected Digimon",
+            "dataType": "string",
+            "lineageTag": "58ab6332-c91d-45f4-8109-db96537c5d61",
+            "sourceColumn": "Selected Digimon",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Previous Form",
+            "dataType": "string",
+            "lineageTag": "4bee76ed-6977-436a-808c-39e8e237a8e8",
+            "sourceColumn": "Previous Form",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "7e7c1bc4-bcec-433b-81d9-ffc16a9675e0",
+        "partitions": [
+          {
+            "name": "PreviousForms",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataRoot & \"/powerbi_report/data/PreviousForms.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Text = Table.TransformColumnTypes(Headers, List.Transform(Table.ColumnNames(Headers), each {_, type text}))",
+                "in",
+                "    Text"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RecipeCatalog",
+        "columns": [
+          {
+            "name": "Recipe ID",
+            "dataType": "string",
+            "lineageTag": "4c2afa66-05a4-4370-b07a-e0e265cddecd",
+            "sourceColumn": "Recipe ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Result ID",
+            "dataType": "string",
+            "lineageTag": "ab6e4e5a-7126-441b-be97-85ebd82ee59d",
+            "sourceColumn": "Result ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Result",
+            "dataType": "string",
+            "lineageTag": "d8a4fa28-940a-4501-b019-0d686e252390",
+            "sourceColumn": "Result",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Recipe",
+            "dataType": "string",
+            "lineageTag": "08a187b1-9715-433a-896a-812315e4d05c",
+            "sourceColumn": "Recipe",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Ingredient Count",
+            "dataType": "string",
+            "lineageTag": "1dfa4e54-ceca-449e-9dcd-885d5ba40213",
+            "sourceColumn": "Ingredient Count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Source Count",
+            "dataType": "string",
+            "lineageTag": "4f33a751-03fd-4d66-aca8-f6fb3fb7bd6c",
+            "sourceColumn": "Source Count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Evidence Count",
+            "dataType": "string",
+            "lineageTag": "acc8b3cc-afed-4c7a-b15c-bae0d76eca49",
+            "sourceColumn": "Evidence Count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Formula",
+            "dataType": "string",
+            "lineageTag": "c48c48bd-641f-432c-9efc-883c0b557961",
+            "sourceColumn": "Formula",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Requirements",
+            "dataType": "string",
+            "lineageTag": "88cdb130-7c19-4e38-af6b-fb0e5ffa3278",
+            "sourceColumn": "Requirements",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Context",
+            "dataType": "string",
+            "lineageTag": "367a8052-056d-418c-ba47-3d4a72738114",
+            "sourceColumn": "Context",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Review Status",
+            "dataType": "string",
+            "lineageTag": "9e844ffc-501f-4fa3-8952-99c4ece78e68",
+            "sourceColumn": "Review Status",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "b3bf1d10-54b5-443e-8673-2b04744c4930",
+        "partitions": [
+          {
+            "name": "RecipeCatalog",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataRoot & \"/powerbi_report/data/RecipeCatalog.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Text = Table.TransformColumnTypes(Headers, List.Transform(Table.ColumnNames(Headers), each {_, type text}))",
+                "in",
+                "    Text"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RecipeIngredients",
+        "columns": [
+          {
+            "name": "Recipe ID",
+            "dataType": "string",
+            "lineageTag": "71d73ff7-e59e-44ca-b246-9079e02c28a8",
+            "sourceColumn": "Recipe ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Recipe",
+            "dataType": "string",
+            "lineageTag": "d3671888-8381-41fc-a03e-25c3d18943a4",
+            "sourceColumn": "Recipe",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Position",
+            "dataType": "string",
+            "lineageTag": "0a96d7f7-7169-4901-a95f-b8837b143d85",
+            "sourceColumn": "Position",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Digimon ID",
+            "dataType": "string",
+            "lineageTag": "75c70900-3b71-496d-a38b-098bb5774208",
+            "sourceColumn": "Digimon ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Ingredient",
+            "dataType": "string",
+            "lineageTag": "cd7087b6-2b3c-414f-a332-8bbdee0ea3b6",
+            "sourceColumn": "Ingredient",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Quantity",
+            "dataType": "string",
+            "lineageTag": "9ac7a610-3927-440b-bb7d-e7d75b25a24e",
+            "sourceColumn": "Quantity",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Portrait",
+            "dataCategory": "ImageUrl",
+            "dataType": "string",
+            "lineageTag": "535f2c3c-d690-4279-b795-9811757eb6ad",
+            "sourceColumn": "Portrait",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "3a0bb168-94e8-46e2-9d57-de383ec1a2cc",
+        "partitions": [
+          {
+            "name": "RecipeIngredients",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Base = let S = let",
+                "    Source = Csv.Document(File.Contents(DataRoot & \"/powerbi_report/data/RecipeIngredients.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Text = Table.TransformColumnTypes(Headers, List.Transform(Table.ColumnNames(Headers), each {_, type text}))",
+                "in",
+                "    Text in S,",
+                "    Join0 = Table.NestedJoin(Base, {\"Digimon ID\"}, Profiles, {\"Digimon ID\"}, \"Picture\", JoinKind.LeftOuter),",
+                "    Expand0 = Table.ExpandTableColumn(Join0, \"Picture\", {\"Portrait\"}, {\"Portrait\"})",
+                "in",
+                "    Expand0"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RecipeSources",
+        "columns": [
+          {
+            "name": "Recipe ID",
+            "dataType": "string",
+            "lineageTag": "61aed04d-49e1-4700-a1e8-aeed1632e974",
+            "sourceColumn": "Recipe ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Source Record",
+            "dataType": "string",
+            "lineageTag": "da907bd7-9c1f-4dde-a74f-4126bce3b7f2",
+            "sourceColumn": "Source Record",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Source Type",
+            "dataType": "string",
+            "lineageTag": "a6885598-708c-400d-b1c5-d301ab027c89",
+            "sourceColumn": "Source Type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Source",
+            "dataCategory": "WebUrl",
+            "dataType": "string",
+            "lineageTag": "3b744b95-0cb0-49f7-a51b-e96881c12fe4",
+            "sourceColumn": "Source",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Source Row",
+            "dataType": "string",
+            "lineageTag": "3111a070-8702-48e3-8747-2e65799c339f",
+            "sourceColumn": "Source Row",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Original Text",
+            "dataType": "string",
+            "lineageTag": "81886dcf-138b-439a-bac7-78b248bf7266",
+            "sourceColumn": "Original Text",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Notes",
+            "dataType": "string",
+            "lineageTag": "bc6dde6a-98f9-4d24-b674-d8b9f321e7f4",
+            "sourceColumn": "Notes",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Citation",
+            "dataType": "string",
+            "lineageTag": "a7dfcbdc-84fc-4929-bee0-06b0c200f1f9",
+            "sourceColumn": "Citation",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Context",
+            "dataType": "string",
+            "lineageTag": "7f47ee2c-7580-49db-b42c-f3dd885f0c4d",
+            "sourceColumn": "Context",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Review Status",
+            "dataType": "string",
+            "lineageTag": "2a6fe79e-59c8-46f4-b2d1-31360d7fbf90",
+            "sourceColumn": "Review Status",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "5d630e09-5d86-4308-bf78-7797eb790503",
+        "partitions": [
+          {
+            "name": "RecipeSources",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataRoot & \"/powerbi_report/data/RecipeSources.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Text = Table.TransformColumnTypes(Headers, List.Transform(Table.ColumnNames(Headers), each {_, type text}))",
+                "in",
+                "    Text"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RelatedForms",
+        "columns": [
+          {
+            "name": "Digimon ID",
+            "dataType": "string",
+            "lineageTag": "a5e2c08b-243a-43b8-b4fc-38217772b078",
+            "sourceColumn": "Digimon ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Selected Digimon",
+            "dataType": "string",
+            "lineageTag": "ab100cb6-c778-4c6c-a88d-53976da975a5",
+            "sourceColumn": "Selected Digimon",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Relationship",
+            "dataType": "string",
+            "lineageTag": "270434e6-e4da-42ab-bf32-463dd687509f",
+            "sourceColumn": "Relationship",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Form",
+            "dataType": "string",
+            "lineageTag": "200f518d-083f-423c-b3fb-25a7c8202cdc",
+            "sourceColumn": "Form",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Requirements",
+            "dataType": "string",
+            "lineageTag": "fac57ac9-5897-492e-976f-6ee12863b9f9",
+            "sourceColumn": "Requirements",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Citation",
+            "dataType": "string",
+            "lineageTag": "73ae7f9d-ec82-45a0-80bc-1921fcb1ed81",
+            "sourceColumn": "Citation",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Context",
+            "dataType": "string",
+            "lineageTag": "8d9f6302-b36b-4104-8fb3-ce6763aea5c7",
+            "sourceColumn": "Context",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Review Status",
+            "dataType": "string",
+            "lineageTag": "1a47626d-b43e-47f6-bb2b-11a280aec001",
+            "sourceColumn": "Review Status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Source",
+            "dataCategory": "WebUrl",
+            "dataType": "string",
+            "lineageTag": "d01e7fe7-14ba-4e83-a5a0-eedfeeba80df",
+            "sourceColumn": "Source",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "cd727672-c4a8-4378-a65b-299d6d4f83f5",
+        "partitions": [
+          {
+            "name": "RelatedForms",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataRoot & \"/powerbi_report/data/RelatedForms.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Text = Table.TransformColumnTypes(Headers, List.Transform(Table.ColumnNames(Headers), each {_, type text}))",
+                "in",
+                "    Text"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LateralForms",
+        "columns": [
+          {
+            "name": "Digimon ID",
+            "dataType": "string",
+            "lineageTag": "3205e442-0789-4b94-9fb6-ac947fa8327a",
+            "sourceColumn": "Digimon ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Selected Digimon",
+            "dataType": "string",
+            "lineageTag": "7f213db4-c396-47f1-a7ae-39f4ecb39e19",
+            "sourceColumn": "Selected Digimon",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Relationship",
+            "dataType": "string",
+            "lineageTag": "4c853870-0b4f-47b4-b37f-38183bdb78ec",
+            "sourceColumn": "Relationship",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Form",
+            "dataType": "string",
+            "lineageTag": "d403002d-36ae-461e-8b98-1c71921abdef",
+            "sourceColumn": "Form",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Requirements",
+            "dataType": "string",
+            "lineageTag": "968d8840-1973-4afd-a29d-840667582e0c",
+            "sourceColumn": "Requirements",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Citation",
+            "dataType": "string",
+            "lineageTag": "538aff3e-b874-45b6-9b50-9a2be830d350",
+            "sourceColumn": "Citation",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Context",
+            "dataType": "string",
+            "lineageTag": "7c61b801-c397-4e36-aa3f-8e0299f3ccf0",
+            "sourceColumn": "Context",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Review Status",
+            "dataType": "string",
+            "lineageTag": "1ed07ad0-67d0-4226-b4d0-6ec9601b22c5",
+            "sourceColumn": "Review Status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Source",
+            "dataCategory": "WebUrl",
+            "dataType": "string",
+            "lineageTag": "8c67fc2c-7afd-4b0f-83ae-5d1179963042",
+            "sourceColumn": "Source",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "757ee671-38b5-4e3e-9145-ddcf9bd78af6",
+        "partitions": [
+          {
+            "name": "LateralForms",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataRoot & \"/powerbi_report/data/LateralForms.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Text = Table.TransformColumnTypes(Headers, List.Transform(Table.ColumnNames(Headers), each {_, type text}))",
+                "in",
+                "    Text"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LateralSelector",
+        "columns": [
+          {
+            "name": "Digimon ID",
+            "dataType": "string",
+            "lineageTag": "dea463c3-2704-4c87-9b4f-ce7305368706",
+            "sourceColumn": "Digimon ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Digimon",
+            "dataType": "string",
+            "lineageTag": "b5501dfa-ece8-4d67-a830-ba6242426b44",
+            "sourceColumn": "Digimon",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "da80fed7-3a1f-4916-9572-5c25b281d276",
+        "partitions": [
+          {
+            "name": "LateralSelector",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataRoot & \"/powerbi_report/data/LateralSelector.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Text = Table.TransformColumnTypes(Headers, List.Transform(Table.ColumnNames(Headers), each {_, type text}))",
+                "in",
+                "    Text"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RecipeDetails",
+        "columns": [
+          {
+            "name": "Recipe ID",
+            "dataType": "string",
+            "lineageTag": "8460bf84-4a2b-4676-9425-979646200367",
+            "sourceColumn": "Recipe ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Property",
+            "dataType": "string",
+            "lineageTag": "a1e9583a-4f6a-4aeb-b56e-3e32db48e72d",
+            "sourceColumn": "Property",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Value",
+            "dataType": "string",
+            "lineageTag": "d21d39ea-d8b3-4423-844d-e86c38e83272",
+            "sourceColumn": "Value",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "3b556a50-b25e-49ad-bb32-41a06f00aaa6",
+        "partitions": [
+          {
+            "name": "RecipeDetails",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataRoot & \"/powerbi_report/data/RecipeDetails.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Text = Table.TransformColumnTypes(Headers, List.Transform(Table.ColumnNames(Headers), each {_, type text}))",
+                "in",
+                "    Text"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FusionEvidence",
+        "columns": [
+          {
+            "name": "Pair ID",
+            "dataType": "string",
+            "lineageTag": "146eeadb-939a-4830-9e62-b3f00f9b4a5b",
+            "sourceColumn": "Pair ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Fusion Result",
+            "dataType": "string",
+            "lineageTag": "8b1799d9-24f8-43b2-9a01-a6c1a205850c",
+            "sourceColumn": "Fusion Result",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Source / Context",
+            "dataType": "string",
+            "lineageTag": "f2e78aa9-3c99-4942-b60b-d2e458499b18",
+            "sourceColumn": "Source / Context",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Citation",
+            "dataType": "string",
+            "lineageTag": "6a186431-c72d-4f40-8f9b-8ed8b645541a",
+            "sourceColumn": "Citation",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Review Status",
+            "dataType": "string",
+            "lineageTag": "35b0fe1d-d44f-4d94-895f-3d83f9c6d495",
+            "sourceColumn": "Review Status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Requirements",
+            "dataType": "string",
+            "lineageTag": "e103e8e7-538f-47e4-8154-679bacd1f992",
+            "sourceColumn": "Requirements",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Source",
+            "dataCategory": "WebUrl",
+            "dataType": "string",
+            "lineageTag": "b8d41982-12db-4151-8b0c-abac1d803500",
+            "sourceColumn": "Source",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "3286ced6-fdf2-492f-a101-068aa11ba78c",
+        "partitions": [
+          {
+            "name": "FusionEvidence",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataRoot & \"/powerbi_report/data/FusionEvidence.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Text = Table.TransformColumnTypes(Headers, List.Transform(Table.ColumnNames(Headers), each {_, type text}))",
+                "in",
+                "    Text"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

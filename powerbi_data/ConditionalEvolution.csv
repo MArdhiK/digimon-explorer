@@ -1,0 +1,220 @@
+﻿from_id,to_id,requirements,raw_value,source_url,status
+D100358,D100356,(w/ Boltboutamon),Boltboutamon (Fusion) (w/ Boltboutamon),https://digimon.fandom.com/wiki/Master,requirements_not_resolved
+D100358,D100357,(w/ Plutomon),Plutomon (Fusion) (w/ Plutomon),https://digimon.fandom.com/wiki/Master,requirements_not_resolved
+D103059,D103081,(w/ Kazuchimon),Fenriloogamon Takemikazuchi (w/ Kazuchimon),https://digimon.fandom.com/wiki/Fenriloogamon,requirements_not_resolved
+D109498,D111960,(w/ Metatromon),ExMaquinamon (w/ Metatromon),https://digimon.fandom.com/wiki/Dalphomon,requirements_not_resolved
+D111273,D111284,(w/ Craniamon),Craniamon + Enbarrmon (w/ Craniamon),https://digimon.fandom.com/wiki/Enbarrmon,requirements_not_resolved
+D111551,D111960,(w/ Dalphomon),ExMaquinamon (w/ Dalphomon),https://digimon.fandom.com/wiki/Metatromon,requirements_not_resolved
+D113497,D115199,(w/ Albatusmon),Volvemon (w/ Albatusmon),https://digimon.fandom.com/wiki/Atratusmon,requirements_not_resolved
+D114819,D26753,(w/ SkullScorpiomon),HiMachineDramon (w/ SkullScorpiomon),https://digimon.fandom.com/wiki/Machinedramon_Kai,requirements_not_resolved
+D115028,D115199,(w/ Atratusmon),Volvemon (w/ Atratusmon),https://digimon.fandom.com/wiki/Albatusmon,requirements_not_resolved
+D1453,D5676,(w/ Machinedramon) (w/ Moon=Millenniummon),Kimeramon (w/ Machinedramon) (w/ Moon=Millenniummon),https://digimon.fandom.com/wiki/Millenniummon,requirements_not_resolved
+D1453,D5676,(w/ Machinedramon) (w/ Moon=Millenniummon),Millenniummon (w/ Machinedramon) (w/ Moon=Millenniummon),https://digimon.fandom.com/wiki/Kimeramon,requirements_not_resolved
+D1462,D78133,"(w/ Omnimon, Vikemon, HerculesKabuterimon, Phoenixmon, Seraphimon, and Magnadramon)","Omnimon Merciful Mode (w/ Omnimon, Vikemon, HerculesKabuterimon, Phoenixmon, Seraphimon, and Magnadramon)",https://digimon.fandom.com/wiki/Rosemon,requirements_not_resolved
+D1479,D61851,(w/ Meramon),FusedAncientVolcanomon (w/ Meramon),https://digimon.fandom.com/wiki/AncientVolcanomon,requirements_not_resolved
+D1515,D3516,(w/ Korikakumon),Daipenmon (w/ Korikakumon),https://digimon.fandom.com/wiki/Kumamon,requirements_not_resolved
+D1525,D5642,(w/ Pandamon),BanchoLeomon (w/ Pandamon),https://digimon.fandom.com/wiki/GrapLeomon,requirements_not_resolved
+D1525,D5642,(w/ Pandamon),GrapLeomon (w/ Pandamon),https://digimon.fandom.com/wiki/BanchoLeomon,requirements_not_resolved
+D1743,D2894,(w/ Guilmon),Gallantmon (w/ Guilmon),https://digimon.fandom.com/wiki/Bearmon,requirements_not_resolved
+D1765,D3937,(w/ Ogremon),Devimon (w/ Ogremon),https://digimon.fandom.com/wiki/SkullSatamon,requirements_not_resolved
+D1765,D1453,(w/ Kabuterimon),Kimeramon (w/ Kabuterimon),https://digimon.fandom.com/wiki/Devimon,requirements_not_resolved
+D1765,D3937,(w/ Ogremon),SkullSatamon (w/ Ogremon),https://digimon.fandom.com/wiki/Devimon,requirements_not_resolved
+D1863,D3830,"(w/ Vilemon, DemiDevimon, SkullSatamon, Myotismon, Puppetmon)","Apocalymon (w/ Vilemon, DemiDevimon, SkullSatamon, Myotismon, Puppetmon)",https://digimon.fandom.com/wiki/LadyDevimon,requirements_not_resolved
+D1863,D65469,(w/ Angewomon),Mastemon (w/ Angewomon),https://digimon.fandom.com/wiki/LadyDevimon,requirements_not_resolved
+D1863,D5631,(w/ MarineDevimon),Myotismon (w/ MarineDevimon),https://digimon.fandom.com/wiki/LadyDevimon,requirements_not_resolved
+D1863,D3937,(w/ MarineDevimon),SkullSatamon (w/ MarineDevimon),https://digimon.fandom.com/wiki/LadyDevimon,requirements_not_resolved
+D1873,D4107,(w/ Frigimon),Pandamon (w/ Frigimon),https://digimon.fandom.com/wiki/MudFrigimon,requirements_not_resolved
+D18841,D18843,(w/ JagerLoweemon),Rhihimon (w/ JagerLoweemon),https://digimon.fandom.com/wiki/Loweemon,requirements_not_resolved
+D18842,D18843,(w/ Loweemon),Rhihimon (w/ Loweemon),https://digimon.fandom.com/wiki/JagerLoweemon,requirements_not_resolved
+D1900,D78133,"(w/ Omnimon, Vikemon, Rosemon, HerculesKabuterimon, Phoenixmon, and Seraphimon)","Omnimon Merciful Mode (w/ Omnimon, Vikemon, Rosemon, HerculesKabuterimon, Phoenixmon, and Seraphimon)",https://digimon.fandom.com/wiki/Magnadramon,requirements_not_resolved
+D1989,D5631,(w/ LadyDevimon),Myotismon (w/ LadyDevimon),https://digimon.fandom.com/wiki/MarineDevimon,requirements_not_resolved
+D1989,D3937,(w/ LadyDevimon),SkullSatamon (w/ LadyDevimon),https://digimon.fandom.com/wiki/MarineDevimon,requirements_not_resolved
+D21759,D40772,(w/ Pickmon),ShootingStarmon (w/ Pickmon),https://digimon.fandom.com/wiki/Starmon_(2010_anime),requirements_not_resolved
+D21764,D40772,(w/ Starmon (2010 anime)),ShootingStarmon (w/ Starmon (2010 anime)),https://digimon.fandom.com/wiki/Pickmon,requirements_not_resolved
+D22385,D2894,(w/ Bearmon),Gallantmon (w/ Bearmon),https://digimon.fandom.com/wiki/Guilmon,requirements_not_resolved
+D22439,D33536,(w/ AxeKnightmon),DarknessBagramon (w/ AxeKnightmon),https://digimon.fandom.com/wiki/Bagramon,requirements_not_resolved
+D22447,D23537,(w/ Apemon),MadLeomon (Final Mode) (w/ Apemon),https://digimon.fandom.com/wiki/MadLeomon,requirements_not_resolved
+D22447,D59148,(w/ Orochimon),MadLeomon (Orochimode) (w/ Orochimon),https://digimon.fandom.com/wiki/MadLeomon,requirements_not_resolved
+D22447,D23305,"(w/ Chikurimon, Troopmon, Mammothmon)","MadLeomon Armed Mode (w/ Chikurimon, Troopmon, Mammothmon)",https://digimon.fandom.com/wiki/MadLeomon,requirements_not_resolved
+D22587,D23539,(w/ Shoutmon X3),Shoutmon X4 (w/ Shoutmon X3),https://digimon.fandom.com/wiki/Star_Sword,requirements_not_resolved
+D22898,D24557,"(w/ Drimogemon, Forest Zone's Code Crown, Abyss Truffle)","Mush-Upped MachLeomon (w/ Drimogemon, Forest Zone's Code Crown, Abyss Truffle)",https://digimon.fandom.com/wiki/MachLeomon,requirements_not_resolved
+D24363,D23305,"(w/ MadLeomon, Chikurimon, Mammothmon)","MadLeomon Armed Mode (w/ MadLeomon, Chikurimon, Mammothmon)",https://digimon.fandom.com/wiki/Troopmon,requirements_not_resolved
+D24364,D29705,(w/ DeckerGreymon),MegaDeckerGreymon (w/ DeckerGreymon),https://digimon.fandom.com/wiki/Bombmon,requirements_not_resolved
+D24366,D23305,"(w/ MadLeomon, Troopmon, Mammothmon)","MadLeomon Armed Mode (w/ MadLeomon, Troopmon, Mammothmon)",https://digimon.fandom.com/wiki/Chikurimon,requirements_not_resolved
+D25708,D21763,(w/ DeadlyAxemon),SkullKnightmon (w/ DeadlyAxemon),https://digimon.fandom.com/wiki/DarkKnightmon,requirements_not_resolved
+D27142,D29705,(w/ Bombmon),MegaDeckerGreymon (w/ Bombmon),https://digimon.fandom.com/wiki/DeckerGreymon,requirements_not_resolved
+D28846,D28850,(w/ Weddinmon and Candlemon),Reverse Weddinmon (w/ Weddinmon and Candlemon),https://digimon.fandom.com/wiki/Shortmon,requirements_not_resolved
+D28849,D28850,"(w/ Shortmon, Candlemon)","Reverse Weddinmon (w/ Shortmon, Candlemon)",https://digimon.fandom.com/wiki/Weddinmon,requirements_not_resolved
+D2886,D78133,"(w/ Phoenixmon, Rosemon, HerculesKabuterimon, Vikemon, Seraphimon, Magnadramon)","Omnimon (w/ Phoenixmon, Rosemon, HerculesKabuterimon, Vikemon, Seraphimon, Magnadramon)",https://digimon.fandom.com/wiki/Omnimon_Merciful_Mode,requirements_not_resolved
+D2886,D78133,"(w/ Vikemon, Rosemon, HerculesKabuterimon, Phoenixmon, Seraphimon, and Magnadramon)","Omnimon Merciful Mode (w/ Vikemon, Rosemon, HerculesKabuterimon, Phoenixmon, Seraphimon, and Magnadramon)",https://digimon.fandom.com/wiki/Omnimon,requirements_not_resolved
+D2887,D5676,(w/ Kimeramon),Millenniummon (w/ Kimeramon),https://digimon.fandom.com/wiki/Machinedramon,requirements_not_resolved
+D2889,D2886,(w/ MetalGarurumon),Omnimon (w/ MetalGarurumon),https://digimon.fandom.com/wiki/WarGreymon,requirements_not_resolved
+D2889,D114300,(w/ MetalGarurumon),Omnimon Shuangwu (w/ MetalGarurumon),https://digimon.fandom.com/wiki/WarGreymon,requirements_not_resolved
+D2889,D3783,(w/ MetalGarurumon),Omnimon X (w/ MetalGarurumon),https://digimon.fandom.com/wiki/WarGreymon,requirements_not_resolved
+D2889,D32803,(w/ MetalGarurumon),Omnimon Zwart (w/ MetalGarurumon),https://digimon.fandom.com/wiki/WarGreymon,requirements_not_resolved
+D2893,D73368,(w/ Myotismon),Boltboutamon (w/ Myotismon),https://digimon.fandom.com/wiki/Piedmon,requirements_not_resolved
+D2894,D3790,(w/ Grani),Gallantmon (w/ Grani),https://digimon.fandom.com/wiki/Gallantmon_Crimson_Mode,requirements_not_resolved
+D2894,D3790,(w/ Grani),Gallantmon Crimson Mode (w/ Grani),https://digimon.fandom.com/wiki/Gallantmon,requirements_not_resolved
+D2897,D7013,(w/ Ouryumon),Alphamon Ouryuken (w/ Ouryumon),https://digimon.fandom.com/wiki/Alphamon,requirements_not_resolved
+D2901,D78133,"(w/ Omnimon, Vikemon, Rosemon, HerculesKabuterimon, Phoenixmon, and Magnadramon)","Omnimon Merciful Mode (w/ Omnimon, Vikemon, Rosemon, HerculesKabuterimon, Phoenixmon, and Magnadramon)",https://digimon.fandom.com/wiki/Seraphimon,requirements_not_resolved
+D2903,D3830,"(w/ Vilemon, LadyDevimon, SkullSatamon, Myotismon, Puppetmon)","Apocalymon (w/ Vilemon, LadyDevimon, SkullSatamon, Myotismon, Puppetmon)",https://digimon.fandom.com/wiki/DemiDevimon,requirements_not_resolved
+D2905,D52980,(w/ Dark Network),Etemon (Chaos) (w/ Dark Network),https://digimon.fandom.com/wiki/Etemon,requirements_not_resolved
+D2907,D3830,"(w/ DemiDevimon, Vilemon, LadyDevimon, SkullSatamon, Myotismon)","Apocalymon (w/ DemiDevimon, Vilemon, LadyDevimon, SkullSatamon, Myotismon)",https://digimon.fandom.com/wiki/Puppetmon,requirements_not_resolved
+D2916,D2891,(w/ Matadormon),Beelzemon (w/ Matadormon),https://digimon.fandom.com/wiki/Mummymon,requirements_not_resolved
+D2918,D2886,(w/ MetalGreymon (Vaccine)),Omnimon (w/ MetalGreymon (Vaccine)),https://digimon.fandom.com/wiki/WereGarurumon,requirements_not_resolved
+D2920,D4459,(w/ ChronoCore),Ophanimon C (w/ ChronoCore),https://digimon.fandom.com/wiki/Ophanimon,requirements_not_resolved
+D2925,D2886,(w/ WarGreymon),Omnimon (w/ WarGreymon),https://digimon.fandom.com/wiki/MetalGarurumon,requirements_not_resolved
+D2925,D114300,(w/ WarGreymon),Omnimon Shuangwu (w/ WarGreymon),https://digimon.fandom.com/wiki/MetalGarurumon,requirements_not_resolved
+D2925,D3783,(w/ WarGreymon),Omnimon X (w/ WarGreymon),https://digimon.fandom.com/wiki/MetalGarurumon,requirements_not_resolved
+D2925,D32803,(w/ WarGreymon),Omnimon Zwart (w/ WarGreymon),https://digimon.fandom.com/wiki/MetalGarurumon,requirements_not_resolved
+D2927,D4212,(w/ ExVeemon),Dinobeemon (w/ ExVeemon),https://digimon.fandom.com/wiki/Stingmon,requirements_not_resolved
+D2927,D3799,(w/ Veemon),Imperialdramon Dragon Mode (w/ Veemon),https://digimon.fandom.com/wiki/Stingmon,requirements_not_resolved
+D2927,D3779,(w/ ExVeemon),Paildramon (w/ ExVeemon),https://digimon.fandom.com/wiki/Stingmon,requirements_not_resolved
+D2927,D4212,(w/ ExVeemon),Stingmon (w/ ExVeemon),https://digimon.fandom.com/wiki/Dinobeemon,requirements_not_resolved
+D2958,D32803,(w/ BlackWarGreymon),Omnimon Zwart (w/ BlackWarGreymon),https://digimon.fandom.com/wiki/BlackMetalGarurumon,requirements_not_resolved
+D30594,D30593,(w/ Barbamon and System Omega),Armamon Burst Mode (w/ Barbamon and System Omega),https://digimon.fandom.com/wiki/Armamon,requirements_not_resolved
+D3118,D5676,(w/ Kimeramon),Millenniummon (w/ Kimeramon),https://digimon.fandom.com/wiki/Moon%3DMillenniummon,requirements_not_resolved
+D3216,D75465,(w/ Dianamon),GraceNovamon (w/ Dianamon),https://digimon.fandom.com/wiki/Apollomon,requirements_not_resolved
+D3254,D75465,(w/ Apollomon),Dianamon (w/ Apollomon),https://digimon.fandom.com/wiki/GraceNovamon,requirements_not_resolved
+D3254,D75465,(w/ Apollomon),GraceNovamon (w/ Apollomon),https://digimon.fandom.com/wiki/Dianamon,requirements_not_resolved
+D32820,D111766,(w/ Haruko Yamada),Shademon (Haruko Version) (w/ Haruko Yamada),https://digimon.fandom.com/wiki/Shademon,requirements_not_resolved
+D3287,D4480,(w/ ChronoCore),ChaosGrimmon (w/ ChronoCore),https://digimon.fandom.com/wiki/Grimmon,requirements_not_resolved
+D3305,D3765,(w/ Ninjamon),Cherrymon (w/ Ninjamon),https://digimon.fandom.com/wiki/Kogamon,requirements_not_resolved
+D3380,D3522,(w/ Kazemon),JetSilphymon (w/ Kazemon),https://digimon.fandom.com/wiki/Zephyrmon,requirements_not_resolved
+D3380,D3522,(w/ Kazemon),Zephyrmon (w/ Kazemon),https://digimon.fandom.com/wiki/JetSilphymon,requirements_not_resolved
+D3384,D3467,(w/ MetalKabuterimon),RhinoKabuterimon (w/ MetalKabuterimon),https://digimon.fandom.com/wiki/Beetlemon,requirements_not_resolved
+D3438,D3446,(w/ Juggernaut),Destromon (w/ Juggernaut),https://digimon.fandom.com/wiki/Vemmon,requirements_not_resolved
+D3454,D62095,(w/ IceDevimon),IceDevimon (Enhancement Absorbent) (w/ IceDevimon),https://digimon.fandom.com/wiki/Icemon,requirements_not_resolved
+D3490,D3522,(w/ Zephyrmon),JetSilphymon (w/ Zephyrmon),https://digimon.fandom.com/wiki/Kazemon,requirements_not_resolved
+D3516,D25584,(w/ IceDevimon),IceDevimon-Daipenmon Enhancement (w/ IceDevimon),https://digimon.fandom.com/wiki/Daipenmon,requirements_not_resolved
+D3537,D30593,(w/ Armamon and System Omega),Armamon Burst Mode (w/ Armamon and System Omega),https://digimon.fandom.com/wiki/Barbamon,requirements_not_resolved
+D3557,D3593,(w/ Kokatorimon),Sinduramon (w/ Kokatorimon),https://digimon.fandom.com/wiki/Akatorimon,requirements_not_resolved
+D3586,D3801,(w/ EmperorGreymon),Susanoomon (w/ EmperorGreymon),https://digimon.fandom.com/wiki/MagnaGarurumon,requirements_not_resolved
+D3593,D3612,(w/ Silphymon),Varodurumon (w/ Silphymon),https://digimon.fandom.com/wiki/Sinduramon,requirements_not_resolved
+D3598,D41008,(w/ Lobomon),BeoWolfmon (w/ Lobomon),https://digimon.fandom.com/wiki/KendoGarurumon,requirements_not_resolved
+D3601,D4444,"(w/ Lucemon Chaos Mode, Daemon, Belphemon Rage Mode, Barbamon, Beelzemon, Lilithmon)","Ogudomon (w/ Lucemon Chaos Mode, Daemon, Belphemon Rage Mode, Barbamon, Beelzemon, Lilithmon)",https://digimon.fandom.com/wiki/Leviamon,requirements_not_resolved
+D3612,D38995,(w/ BanchoLeomon),Chaosmon: Valdur Arm (w/ BanchoLeomon),https://digimon.fandom.com/wiki/Varodurumon,requirements_not_resolved
+D3612,D77817,"(w/ BanchoLeomon, Darkdramon, Kentaurosmon)","UltimateChaosmon (w/ BanchoLeomon, Darkdramon, Kentaurosmon)",https://digimon.fandom.com/wiki/Varodurumon,requirements_not_resolved
+D3625,D23537,(w/ MadLeomon),MadLeomon (Final Mode) (w/ MadLeomon),https://digimon.fandom.com/wiki/Apemon,requirements_not_resolved
+D3648,D41008,(w/ KendoGarurumon),BeoWolfmon (w/ KendoGarurumon),https://digimon.fandom.com/wiki/Lobomon,requirements_not_resolved
+D3648,D41008,(w/KendoGarurumon),Lobomon (w/KendoGarurumon),https://digimon.fandom.com/wiki/BeoWolfmon,requirements_not_resolved
+D3659,D3679,(w/ Agunimon),Aldamon (w/ Agunimon),https://digimon.fandom.com/wiki/BurningGreymon,requirements_not_resolved
+D36627,D109955,"(w/ Gokuumon, Sagomon)","SeitenGokuumon (w/ Gokuumon, Sagomon)",https://digimon.fandom.com/wiki/Cho-Hakkaimon,requirements_not_resolved
+D36627,D36781,"(w/ Gokuumon, Sanzomon, Shawjamon)","Shakamon (w/ Gokuumon, Sanzomon, Shawjamon)",https://digimon.fandom.com/wiki/Cho-Hakkaimon,requirements_not_resolved
+D36648,D36781,"(w/ Cho-Hakkaimon, Gokuwmon, Shawjamon)","Shakamon (w/ Cho-Hakkaimon, Gokuwmon, Shawjamon)",https://digimon.fandom.com/wiki/Sanzomon,requirements_not_resolved
+D3675,D7013,(w/ Alphamon),Alphamon Ouryuken (w/ Alphamon),https://digimon.fandom.com/wiki/Ouryumon,requirements_not_resolved
+D3678,D77817,"(w/ BanchoLeomon, Darkdramon, Varodurumon)","UltimateChaosmon (w/ BanchoLeomon, Darkdramon, Varodurumon)",https://digimon.fandom.com/wiki/Kentaurosmon,requirements_not_resolved
+D3679,D3741,"(w/ Spirits of Wind, Ice, Wood, and Earth)","Aldamon (w/ Spirits of Wind, Ice, Wood, and Earth)",https://digimon.fandom.com/wiki/EmperorGreymon,requirements_not_resolved
+D3679,D3741,"(w/ Spirits of Wind, Ice, Wood, and Earth)","EmperorGreymon (w/ Spirits of Wind, Ice, Wood, and Earth)",https://digimon.fandom.com/wiki/Aldamon,requirements_not_resolved
+D36920,D109955,(w/ Sagomon and Cho-Hakkaimon),SeitenGokuumon (w/ Sagomon and Cho-Hakkaimon),https://digimon.fandom.com/wiki/Gokuumon,requirements_not_resolved
+D36920,D36781,"(w/ Cho-Hakkaimon, Sanzomon, Shawjamon)","Shakamon (w/ Cho-Hakkaimon, Sanzomon, Shawjamon)",https://digimon.fandom.com/wiki/Gokuumon,requirements_not_resolved
+D36921,D109955,"(w/ Gokuumon, Cho-Hakkaimon)","SeitenGokuumon (w/ Gokuumon, Cho-Hakkaimon)",https://digimon.fandom.com/wiki/Sagomon,requirements_not_resolved
+D3693,D55135,(w/ Aoi Shibuya),Plutomon (w/ Aoi Shibuya),https://digimon.fandom.com/wiki/Labramon,requirements_not_resolved
+D3698,D4027,(w/ Kuwagamon),DarkTyrannomon (w/ Kuwagamon),https://digimon.fandom.com/wiki/MetalTyrannomon,requirements_not_resolved
+D3698,D4027,(w/ Kuwagamon),MetalTyrannomon (w/ Kuwagamon),https://digimon.fandom.com/wiki/DarkTyrannomon,requirements_not_resolved
+D3700,D4058,(w/ Kuwagamon),Megadramon (w/ Kuwagamon),https://digimon.fandom.com/wiki/Kokatorimon,requirements_not_resolved
+D3700,D3593,(w/ Akatorimon),Sinduramon (w/ Akatorimon),https://digimon.fandom.com/wiki/Kokatorimon,requirements_not_resolved
+D3705,D3830,"(w/ DemiDevimon, LadyDevimon, SkullSatamon, Myotismon, Puppetmon)","Apocalymon (w/ DemiDevimon, LadyDevimon, SkullSatamon, Myotismon, Puppetmon)",https://digimon.fandom.com/wiki/Vilemon,requirements_not_resolved
+D3712,D3765,(w/ Kogamon),Cherrymon (w/ Kogamon),https://digimon.fandom.com/wiki/Ninjamon,requirements_not_resolved
+D3713,D78133,"(w/ Omnimon, Vikemon, Rosemon, HerculesKabuterimon, Seraphimon, and Magnadramon)","Omnimon Merciful Mode (w/ Omnimon, Vikemon, Rosemon, HerculesKabuterimon, Seraphimon, and Magnadramon)",https://digimon.fandom.com/wiki/Phoenixmon,requirements_not_resolved
+D3718,D3679,(w/ BurningGreymon),Agunimon (w/ BurningGreymon),https://digimon.fandom.com/wiki/Aldamon,requirements_not_resolved
+D3718,D3679,(w/ BurningGreymon),Aldamon (w/ BurningGreymon),https://digimon.fandom.com/wiki/Agunimon,requirements_not_resolved
+D3719,D3723,(w/ Angemon),Ankylomon (w/ Angemon),https://digimon.fandom.com/wiki/Shakkoumon,requirements_not_resolved
+D3719,D2904,(w/ Angemon),MagnaAngemon (w/ Angemon),https://digimon.fandom.com/wiki/Ankylomon,requirements_not_resolved
+D3719,D3723,(w/ Angemon),Shakkoumon (w/ Angemon),https://digimon.fandom.com/wiki/Ankylomon,requirements_not_resolved
+D3732,D3565,(w/ Karatenmon),Kuzuhamon (w/ Karatenmon),https://digimon.fandom.com/wiki/Taomon,requirements_not_resolved
+D3732,D3565,(w/ Karatenmon),Taomon (w/ Karatenmon),https://digimon.fandom.com/wiki/Kuzuhamon,requirements_not_resolved
+D3733,D4107,(w/ MudFrigimon),Pandamon (w/ MudFrigimon),https://digimon.fandom.com/wiki/Frigimon,requirements_not_resolved
+D3738,D78133,"(w/ Omnimon, Rosemon, HerculesKabuterimon, Phoenixmon, Seraphimon, Magnadramon)","Omnimon Merciful Mode (w/ Omnimon, Rosemon, HerculesKabuterimon, Phoenixmon, Seraphimon, Magnadramon)",https://digimon.fandom.com/wiki/Vikemon,requirements_not_resolved
+D3741,D3801,(w/ MagnaGarurumon),EmperorGreymon (w/ MagnaGarurumon),https://digimon.fandom.com/wiki/Susanoomon,requirements_not_resolved
+D3741,D3801,(w/ MagnaGarurumon),Susanoomon (w/ MagnaGarurumon),https://digimon.fandom.com/wiki/EmperorGreymon,requirements_not_resolved
+D3752,D24557,"(w/ MachLeomon, Forest Zone's Code Crown, Abyss Truffle)","Mush-Upped MachLeomon (w/ MachLeomon, Forest Zone's Code Crown, Abyss Truffle)",https://digimon.fandom.com/wiki/Drimogemon,requirements_not_resolved
+D3761,D1453,(w/ Devimon),Kimeramon (w/ Devimon),https://digimon.fandom.com/wiki/Kabuterimon,requirements_not_resolved
+D3763,D3937,(w/ Devimon),SkullSatamon (w/ Devimon),https://digimon.fandom.com/wiki/Ogremon,requirements_not_resolved
+D3765,D4031,(w/ Megadramon),Ghoulmon (w/ Megadramon),https://digimon.fandom.com/wiki/Cherrymon,requirements_not_resolved
+D3766,D4212,(w/ Stingmon),Dinobeemon (w/ Stingmon),https://digimon.fandom.com/wiki/ExVeemon,requirements_not_resolved
+D3766,D3779,(w/ Stingmon),ExVeemon (w/ Stingmon),https://digimon.fandom.com/wiki/Paildramon,requirements_not_resolved
+D3766,D3779,(w/ Stingmon),Paildramon (w/ Stingmon),https://digimon.fandom.com/wiki/ExVeemon,requirements_not_resolved
+D3772,D4058,(w/ Kokatorimon),Megadramon (w/ Kokatorimon),https://digimon.fandom.com/wiki/Kuwagamon,requirements_not_resolved
+D3772,D4027,(w/ DarkTyrannomon),MetalTyrannomon (w/ DarkTyrannomon),https://digimon.fandom.com/wiki/Kuwagamon,requirements_not_resolved
+D3777,D28850,(w/ Weddinmon and Shortmon),Reverse Weddinmon (w/ Weddinmon and Shortmon),https://digimon.fandom.com/wiki/Candlemon,requirements_not_resolved
+D3784,D3612,(w/ Sinduramon),Varodurumon (w/ Sinduramon),https://digimon.fandom.com/wiki/Silphymon,requirements_not_resolved
+D3791,D62095,(w/ Icemon),IceDevimon (Enhancement Absorbent) (w/ Icemon),https://digimon.fandom.com/wiki/IceDevimon,requirements_not_resolved
+D3791,D25584,(w/ Daipenmon),IceDevimon-Daipenmon Enhancement (w/ Daipenmon),https://digimon.fandom.com/wiki/IceDevimon,requirements_not_resolved
+D3807,D61851,(w/ AncientVolcanomon),FusedAncientVolcanomon (w/ AncientVolcanomon),https://digimon.fandom.com/wiki/Meramon,requirements_not_resolved
+D3808,D63692,(w/ Gatomon),Angewomon (w/ Gatomon),https://digimon.fandom.com/wiki/Aquilamon,requirements_not_resolved
+D3808,D3784,(w/ Gatomon),Aquilamon (w/ Gatomon),https://digimon.fandom.com/wiki/Silphymon,requirements_not_resolved
+D3808,D3784,(w/ Gatomon),Silphymon (w/ Gatomon),https://digimon.fandom.com/wiki/Aquilamon,requirements_not_resolved
+D3827,D30309,(w/ WaruMonzaemon),GigaWaruMonzaemon (w/ WaruMonzaemon),https://digimon.fandom.com/wiki/Monzaemon,requirements_not_resolved
+D3897,D32803,(w/ BlackMetalGarurumon),Omnimon Zwart (w/ BlackMetalGarurumon),https://digimon.fandom.com/wiki/BlackWarGreymon,requirements_not_resolved
+D3937,D3830,"(w/ DemiDevimon, Vilemon, LadyDevimon, Myotismon, Puppetmon)","Apocalymon (w/ DemiDevimon, Vilemon, LadyDevimon, Myotismon, Puppetmon)",https://digimon.fandom.com/wiki/SkullSatamon,requirements_not_resolved
+D39918,D76569,(w/ Raguelmon),Ordinemon (w/ Raguelmon),https://digimon.fandom.com/wiki/Ophanimon_Falldown_Mode,requirements_not_resolved
+D4019,D2891,(w/ Mummymon),Beelzemon (w/ Mummymon),https://digimon.fandom.com/wiki/Matadormon,requirements_not_resolved
+D4040,D4543,(w/ ChronoCore),ChaosGallantmon C (w/ ChronoCore),https://digimon.fandom.com/wiki/ChaosGallantmon,requirements_not_resolved
+D4048,D30309,(w/ Monzaemon),GigaWaruMonzaemon (w/ Monzaemon),https://digimon.fandom.com/wiki/WaruMonzaemon,requirements_not_resolved
+D4049,D4112,(w/ BanchoLeomon),Chaosmon (w/ BanchoLeomon),https://digimon.fandom.com/wiki/Darkdramon,requirements_not_resolved
+D4049,D77817,"(w/ BanchoLeomon, Varodurumon, Kentaurosmon)","UltimateChaosmon (w/ BanchoLeomon, Varodurumon, Kentaurosmon)",https://digimon.fandom.com/wiki/Darkdramon,requirements_not_resolved
+D4052,D23305,"(w/ MadLeomon, Chikurimon, Troopmon)","MadLeomon: Armed Mode (w/ MadLeomon, Chikurimon, Troopmon)",https://digimon.fandom.com/wiki/Mammothmon,requirements_not_resolved
+D4058,D4031,(w/ Cherrymon),Ghoulmon (w/ Cherrymon),https://digimon.fandom.com/wiki/Megadramon,requirements_not_resolved
+D4061,D78133,"(w/ Omnimon, Vikemon, Rosemon, Phoenixmon, Seraphimon, and Magnadramon)","Omnimon Merciful Mode (w/ Omnimon, Vikemon, Rosemon, Phoenixmon, Seraphimon, and Magnadramon)",https://digimon.fandom.com/wiki/HerculesKabuterimon,requirements_not_resolved
+D4094,D3467,(w/ Beetlemon),RhinoKabuterimon (w/ Beetlemon),https://digimon.fandom.com/wiki/MetalKabuterimon,requirements_not_resolved
+D4099,D3565,(w/ Taomon),Kuzuhamon (w/ Taomon),https://digimon.fandom.com/wiki/Karatenmon,requirements_not_resolved
+D41008,D3586,"(w/ Spirits of Steel, Water, Thunder, and Darkness)","BeoWolfmon (w/ Spirits of Steel, Water, Thunder, and Darkness)",https://digimon.fandom.com/wiki/MagnaGarurumon,requirements_not_resolved
+D41008,D3586,"(w/ Spirits of Steel, Water, Thunder, and Darkness)","MagnaGarurumon (w/ Spirits of Steel, Water, Thunder, and Darkness)",https://digimon.fandom.com/wiki/BeoWolfmon,requirements_not_resolved
+D4103,D59148,(w/ MadLeomon),MadLeomon (Orochimode) (w/ MadLeomon),https://digimon.fandom.com/wiki/Orochimon,requirements_not_resolved
+D4107,D5642,(w/ GrapLeomon),BanchoLeomon (w/ GrapLeomon),https://digimon.fandom.com/wiki/Pandamon,requirements_not_resolved
+D4108,D36781,"(w/ Cho-Hakkaimon, Gokuwmon, Sanzomon)","Shakamon (w/ Cho-Hakkaimon, Gokuwmon, Sanzomon)",https://digimon.fandom.com/wiki/Shawjamon,requirements_not_resolved
+D4203,D26753,(w/ Machinedramon Kai),HiMachineDramon (w/ Machinedramon Kai),https://digimon.fandom.com/wiki/SkullScorpionmon,requirements_not_resolved
+D4390,D2904,(w/ Ankylomon),Angemon (w/ Ankylomon),https://digimon.fandom.com/wiki/MagnaAngemon,requirements_not_resolved
+D4390,D2904,(w/ Ankylomon),MagnaAngemon (w/ Ankylomon),https://digimon.fandom.com/wiki/Angemon,requirements_not_resolved
+D4390,D3723,(w/ Ankylomon) (w/ Armadillomon),Shakkoumon (w/ Ankylomon) (w/ Armadillomon),https://digimon.fandom.com/wiki/Angemon,requirements_not_resolved
+D4430,D3935,(w/ Breakdramon),Examon (w/ Breakdramon),https://digimon.fandom.com/wiki/Slayerdramon,requirements_not_resolved
+D4434,D3935,(w/ Slayerdramon),Breakdramon (w/ Slayerdramon),https://digimon.fandom.com/wiki/Examon,requirements_not_resolved
+D4434,D3935,(w/ Slayerdramon),Examon (w/ Slayerdramon),https://digimon.fandom.com/wiki/Breakdramon,requirements_not_resolved
+D5388,D3615,(w/ Digi-Egg of Kindness),Armadillomon (w/ Digi-Egg of Kindness),https://digimon.fandom.com/wiki/Chamelemon,requirements_not_resolved
+D5388,D3770,(w/ Digi-Egg of Knowledge),Armadillomon (w/ Digi-Egg of Knowledge),https://digimon.fandom.com/wiki/Digmon,requirements_not_resolved
+D5388,D3594,(w/ Digi-Egg of Reliability),Armadillomon (w/ Digi-Egg of Reliability),https://digimon.fandom.com/wiki/Submarimon,requirements_not_resolved
+D5388,D3723,(w/ Angemon),Shakkoumon (w/ Angemon),https://digimon.fandom.com/wiki/Armadillomon,requirements_not_resolved
+D5393,D3664,(w/ Digi-Egg of Love),Hawkmon (w/ Digi-Egg of Love),https://digimon.fandom.com/wiki/Halsemon,requirements_not_resolved
+D5393,D3337,(w/ Digi-Egg of Reliability),Hawkmon (w/ Digi-Egg of Reliability),https://digimon.fandom.com/wiki/Orcamon,requirements_not_resolved
+D5393,D3695,(w/ Digi-Egg of Sincerity),Hawkmon (w/ Digi-Egg of Sincerity),https://digimon.fandom.com/wiki/Shurimon,requirements_not_resolved
+D5478,D4055,(w/ Digi-Egg of Hope),Patamon (w/ Digi-Egg of Hope),https://digimon.fandom.com/wiki/Pegasusmon,requirements_not_resolved
+D5491,D3591,(w/ Digi-Egg of Destiny),Rapidmon (Armor) (w/ Digi-Egg of Destiny),https://digimon.fandom.com/wiki/Terriermon,requirements_not_resolved
+D5492,D3799,(w/ Stingmon),Imperialdramon Dragon Mode (w/ Stingmon),https://digimon.fandom.com/wiki/Veemon,requirements_not_resolved
+D5492,D2924,(w/Digi-Egg of Courage),Veemon (w/Digi-Egg of Courage),https://digimon.fandom.com/wiki/Flamedramon,requirements_not_resolved
+D5492,D3677,(w/Digi-Egg of Friendship),Veemon (w/Digi-Egg of Friendship),https://digimon.fandom.com/wiki/Raidramon,requirements_not_resolved
+D5492,D1886,(w/Digi-Egg of Miracles),Veemon (w/Digi-Egg of Miracles),https://digimon.fandom.com/wiki/Magnamon,requirements_not_resolved
+D5493,D77044,(w/ Erika Mishima),Hudiemon (w/ Erika Mishima),https://digimon.fandom.com/wiki/Wormmon,requirements_not_resolved
+D5508,D63692,(w/ Aquilamon),Angewomon (w/ Aquilamon),https://digimon.fandom.com/wiki/Gatomon,requirements_not_resolved
+D5508,D63692,(w/ Aquilamon),Gatomon (w/ Aquilamon),https://digimon.fandom.com/wiki/Angewomon,requirements_not_resolved
+D5508,D3784,(w/ Aquilamon),Gatomon (w/ Aquilamon),https://digimon.fandom.com/wiki/Silphymon,requirements_not_resolved
+D5508,D3784,(w/ Aquilamon),Silphymon (w/ Aquilamon),https://digimon.fandom.com/wiki/Gatomon,requirements_not_resolved
+D55135,D100357,(w/ Master),Plutomon (Fusion) (w/ Master),https://digimon.fandom.com/wiki/Plutomon,requirements_not_resolved
+D5610,D111286,(w/ Titamon),Titamon + SkullBaluchimon (w/ Titamon),https://digimon.fandom.com/wiki/SkullBaluchimon,requirements_not_resolved
+D56278,D111286,(w/ SkullBaluchimon),Titamon + SkullBaluchimon (w/ SkullBaluchimon),https://digimon.fandom.com/wiki/Titamon,requirements_not_resolved
+D56308,D55502,(w/ Yuki and Aegiochusmon Dark) (w/ Yuki),Jupitermon (w/ Yuki and Aegiochusmon Dark) (w/ Yuki),https://digimon.fandom.com/wiki/Aegiomon,requirements_not_resolved
+D5631,D3830,"(w/ DemiDevimon, Vilemon, LadyDevimon, SkullSatamon, Puppetmon)","Apocalymon (w/ DemiDevimon, Vilemon, LadyDevimon, SkullSatamon, Puppetmon)",https://digimon.fandom.com/wiki/Myotismon,requirements_not_resolved
+D5631,D73368,(w/ Piedmon),Boltboutamon (w/ Piedmon),https://digimon.fandom.com/wiki/Myotismon,requirements_not_resolved
+D5642,D4112,(w/ Darkdramon),BanchoLeomon (w/ Darkdramon),https://digimon.fandom.com/wiki/Chaosmon,requirements_not_resolved
+D5642,D38995,(w/ Varodurumon),BanchoLeomon (w/ Varodurumon),https://digimon.fandom.com/wiki/Chaosmon_Valdur_Arm,requirements_not_resolved
+D5642,D4112,(w/ Darkdramon),Chaosmon (w/ Darkdramon),https://digimon.fandom.com/wiki/BanchoLeomon,requirements_not_resolved
+D5642,D38995,(w/ Varodurumon),Chaosmon: Valdur Arm (w/ Varodurumon),https://digimon.fandom.com/wiki/BanchoLeomon,requirements_not_resolved
+D5642,D77817,"(w/ Darkdramon, Varodurumon, Kentaurosmon)","UltimateChaosmon (w/ Darkdramon, Varodurumon, Kentaurosmon)",https://digimon.fandom.com/wiki/BanchoLeomon,requirements_not_resolved
+D5808,D3722,(w/ Seraphimon's Data),ShadowSeraphimon (w/ Seraphimon's Data),https://digimon.fandom.com/wiki/Mercurymon,requirements_not_resolved
+D61272,D55502,(w/ Yuki and Aegiomon),Jupitermon (w/ Yuki and Aegiomon),https://digimon.fandom.com/wiki/Aegiochusmon_Dark,requirements_not_resolved
+D6141,D1449,(w/ Gunslinger),Galacticmon (w/ Gunslinger),https://digimon.fandom.com/wiki/Snatchmon,requirements_not_resolved
+D6170,D3516,(w/ Kumamon),Daipenmon (w/ Kumamon),https://digimon.fandom.com/wiki/Korikakumon,requirements_not_resolved
+D63692,D65469,(w/ LadyDevimon),Angewomon (w/ LadyDevimon),https://digimon.fandom.com/wiki/Mastemon,requirements_not_resolved
+D63692,D65469,(w/ LadyDevimon),Mastemon (w/ LadyDevimon),https://digimon.fandom.com/wiki/Angewomon,requirements_not_resolved
+D6643,D111284,(w/ Enbarrmon),Craniamon (w/ Enbarrmon),https://digimon.fandom.com/wiki/Craniamon_%2B_Enbarrmon,requirements_not_resolved
+D6643,D111284,(w/ Enbarrmon),Craniamon + Enbarrmon (w/ Enbarrmon),https://digimon.fandom.com/wiki/Craniamon,requirements_not_resolved
+D7034,D2886,(w/ WereGarurumon),Omnimon (w/ WereGarurumon),https://digimon.fandom.com/wiki/MetalGreymon_(Vaccine),requirements_not_resolved
+D73368,D100356,(w/ Master),Boltboutamon (Fusion) (w/ Master),https://digimon.fandom.com/wiki/Boltboutamon,requirements_not_resolved
+D73845,D73309,(w/ BlitzGreymon),Omegamon Alter-S (w/ BlitzGreymon),https://digimon.fandom.com/wiki/CresGarurumon,requirements_not_resolved
+D73847,D73309,(w/ CresGarurumon),BlitzGreymon (w/ CresGarurumon),https://digimon.fandom.com/wiki/Omegamon_Alter-S,requirements_not_resolved
+D73847,D73309,(w/ CresGarurumon),Omegamon Alter-S (w/ CresGarurumon),https://digimon.fandom.com/wiki/BlitzGreymon,requirements_not_resolved
+D73899,D79055,(w/ BryweLudramon),RagnaLoardmon (w/ BryweLudramon),https://digimon.fandom.com/wiki/Durandamon,requirements_not_resolved
+D76181,D76569,(w/ Ophanimon Falldown Mode),Ordinemon (w/ Ophanimon Falldown Mode),https://digimon.fandom.com/wiki/Raguelmon,requirements_not_resolved
+D78154,D79055,(w/ Durandamon),RagnaLoardmon (w/ Durandamon),https://digimon.fandom.com/wiki/BryweLudramon,requirements_not_resolved
+D78986,D84913,(w/ Gankoomon X's power),Jesmon GX (w/ Gankoomon X's power),https://digimon.fandom.com/wiki/Jesmon_X,requirements_not_resolved
+D91337,D103081,(w/ Fenriloogamon),Fenriloogamon Takemikazuchi (w/ Fenriloogamon),https://digimon.fandom.com/wiki/Kazuchimon,requirements_not_resolved

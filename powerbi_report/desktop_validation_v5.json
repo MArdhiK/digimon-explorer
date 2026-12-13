@@ -1,0 +1,34 @@
+{
+  "status": "saved_and_observed_in_power_bi_desktop",
+  "pbix_file": "Digimon-v5.pbix",
+  "pbix_bytes": 51306079,
+  "pbix_sha256": "b59543510057ed53c4b55baf3eedf70245462597cc7639481044cfa041033c9d",
+  "observed_checks": [
+    "Overview portrait/name gallery renders and Angelic Army filters its members",
+    "Groups shows saved Angelic Army description and member portraits",
+    "Angemon selection synchronizes across Overview, Groups, Profile, Attacks and Related Forms",
+    "Profile shows Angemon portrait, description, classification and variations",
+    "Attacks and Related Forms show Angemon records",
+    "Final selected-name spacing shows Angemon without overlapping Related Forms",
+    "Desktop saved the source project and standalone Digimon-v5 PBIX"
+  ],
+  "archive_checks": [
+    "ZIP integrity passed",
+    "Imported DataModel present",
+    "Five main pages and three supporting views present",
+    "Native galleries and hidden synchronized profile selectors present",
+    "Obsolete crowded Overview panels removed"
+  ],
+  "field_validation": "153 available schemas and 78 field bindings passed; native report 3.4.0 and visualContainer 2.15.0 schemas unavailable in local cache",
+  "not_runtime_tested": [
+    "Ctrl-click navigation and reset actions",
+    "Power BI Service / online publication"
+  ],
+  "saved_example_selection": {
+    "group": "Angelic Army",
+    "digimon": "Angemon"
+  },
+  "model_tables": 24,
+  "dax_measures": 0,
+  "scope": "Layout redesign using existing prepared/raw data only; no new scraping or publication"
+}

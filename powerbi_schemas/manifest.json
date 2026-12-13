@@ -1,0 +1,50 @@
+{
+  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/filterConfiguration/1.3.0/schema-embedded.json": {
+    "path": "fabric/item/report/definition/filterConfiguration/1.3.0/schema-embedded.json",
+    "sha256": "7d65798f4fa51e02347b4a5fe30cb6e326119d481b14772d849045c9f5deaeb3"
+  },
+  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/formattingObjectDefinitions/1.5.0/schema.json": {
+    "path": "fabric/item/report/definition/formattingObjectDefinitions/1.5.0/schema.json",
+    "sha256": "8a47dcd4fa55e88938af7f534e6edc3f3529d5a3a29926b639d4469a25f69f5a"
+  },
+  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json": {
+    "path": "fabric/item/report/definition/page/2.1.0/schema.json",
+    "sha256": "35c2f150882647855607cce7acd6b7166f7539f8614a1bf534dced5fba7699cc"
+  },
+  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.1.0/schema.json": {
+    "path": "fabric/item/report/definition/pagesMetadata/1.1.0/schema.json",
+    "sha256": "aee864ccff93f1b2e072b5b3dcbd3dbb904380d1d51ea22941b3e2a87da459f1"
+  },
+  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.3.0/schema.json": {
+    "path": "fabric/item/report/definition/report/3.3.0/schema.json",
+    "sha256": "9f0b94a084d6c2e2cac2f1ee0900fc7f8159ae4e2c308f108000636a6d6bb481"
+  },
+  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/semanticQuery/1.4.0/schema.json": {
+    "path": "fabric/item/report/definition/semanticQuery/1.4.0/schema.json",
+    "sha256": "886a0b90a0d3c064891ee460853d2d7c5525339205fb76f63225337689ee782a"
+  },
+  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/versionMetadata/1.0.0/schema.json": {
+    "path": "fabric/item/report/definition/versionMetadata/1.0.0/schema.json",
+    "sha256": "2c77c510cb12e11f10172174422d0efb1d4e97da06b8d453b2abdf81537e68b2"
+  },
+  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualConfiguration/2.3.0/schema-embedded.json": {
+    "path": "fabric/item/report/definition/visualConfiguration/2.3.0/schema-embedded.json",
+    "sha256": "90161f2bed68e9d78dccfd9037d2cbbdde28c93cbaddb4c11bf5a9545245c39e"
+  },
+  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json": {
+    "path": "fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+    "sha256": "560a7ffab7baafdb724e9913801e5fa0a26e4e864429387f3a2ec5be11e17c27"
+  },
+  "https://developer.microsoft.com/json-schemas/fabric/item/report/definitionProperties/2.0.0/schema.json": {
+    "path": "fabric/item/report/definitionProperties/2.0.0/schema.json",
+    "sha256": "e46b78fce6f2107a005f27acce1d12f7bd03714c1f0ea4b41e11b0720e478cc1"
+  },
+  "https://developer.microsoft.com/json-schemas/fabric/item/semanticModel/definitionProperties/1.0.0/schema.json": {
+    "path": "fabric/item/semanticModel/definitionProperties/1.0.0/schema.json",
+    "sha256": "4ba062788ea423978642bfeead3f9fb6385a3598fe50331c99ed03ec3a80e0fc"
+  },
+  "https://developer.microsoft.com/json-schemas/fabric/pbip/pbipProperties/1.0.0/schema.json": {
+    "path": "fabric/pbip/pbipProperties/1.0.0/schema.json",
+    "sha256": "af66cd9850f8f99373c4ebc991e3c1612e74aebdcdc67a9f564d6122c313250d"
+  }
+}

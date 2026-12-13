@@ -1,0 +1,11 @@
+{
+  "schema_files_checked": 153,
+  "field_bindings_checked": 78,
+  "model_tables": 24,
+  "status": "available_schemas_and_all_bindings_passed",
+  "unavailable_native_schemas": [
+    "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.4.0/schema.json",
+    "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json"
+  ],
+  "desktop_runtime": "see_desktop_validation.json"
+}

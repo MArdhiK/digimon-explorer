@@ -1,0 +1,14 @@
+{
+  "name": "digimon-dataset-scheduler",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "triggers": {
+    "crons": ["17 2 1 6,12 *"]
+  },
+  "vars": {
+    "GITHUB_OWNER": "MArdhiK",
+    "GITHUB_REPO": "digimon-explorer",
+    "GITHUB_BRANCH": "main"
+  }
+}

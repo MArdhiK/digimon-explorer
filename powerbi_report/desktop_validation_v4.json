@@ -1,0 +1,22 @@
+{
+  "status": "saved_and_observed_in_power_bi_desktop",
+  "pbix_file": "Digimon-v4.pbix",
+  "pbix_bytes": 51252981,
+  "pbix_sha256": "e0ec62cd51be6986f6cc1e8822aa968ed47c4e72ca07464887d4d7ff7580b4d7",
+  "observed_checks": [
+    "Group local table refreshed with Description and Source columns",
+    "Angelic Army selection updates Group Description and other Overview visuals",
+    "Unavailable description message displayed for unmatched/missing descriptions",
+    "Variations retained beside Group Description"
+  ],
+  "archive_checks": [
+    "PBIX integrity passed",
+    "Imported DataModel present",
+    "Group Description columns present",
+    "All five Overview slicers filter the new panel"
+  ],
+  "report_group_names": 78,
+  "available_descriptions": 52,
+  "scope": "Existing data only; exact group-name matches, no inferred aliases",
+  "dax_measures": 0
+}

@@ -1,0 +1,1086 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "Groups",
+  "displayName": "Groups",
+  "displayOption": "FitToPage",
+  "width": 1280,
+  "height": 720,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#0B1424'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "Groups_brand",
+      "target": "Groups_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_brand",
+      "target": "Groups_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_brand",
+      "target": "Groups_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_brand",
+      "target": "Groups_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_brand",
+      "target": "Groups_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_brand",
+      "target": "Groups_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_brand",
+      "target": "Groups_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_brand",
+      "target": "Groups_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_brand",
+      "target": "Groups_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_brand",
+      "target": "groups_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_brand",
+      "target": "groups_description",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_brand",
+      "target": "groups_gallery",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_brand",
+      "target": "groups_view_details",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_brand",
+      "target": "groups_hint",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Overview",
+      "target": "Groups_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Overview",
+      "target": "Groups_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Overview",
+      "target": "Groups_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Overview",
+      "target": "Groups_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Overview",
+      "target": "Groups_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Overview",
+      "target": "Groups_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Overview",
+      "target": "Groups_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Overview",
+      "target": "Groups_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Overview",
+      "target": "Groups_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Overview",
+      "target": "groups_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Overview",
+      "target": "groups_description",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Overview",
+      "target": "groups_gallery",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Overview",
+      "target": "groups_view_details",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Overview",
+      "target": "groups_hint",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_DigimonDetails",
+      "target": "Groups_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_DigimonDetails",
+      "target": "Groups_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_DigimonDetails",
+      "target": "Groups_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_DigimonDetails",
+      "target": "Groups_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_DigimonDetails",
+      "target": "Groups_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_DigimonDetails",
+      "target": "Groups_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_DigimonDetails",
+      "target": "Groups_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_DigimonDetails",
+      "target": "Groups_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_DigimonDetails",
+      "target": "Groups_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_DigimonDetails",
+      "target": "groups_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_DigimonDetails",
+      "target": "groups_description",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_DigimonDetails",
+      "target": "groups_gallery",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_DigimonDetails",
+      "target": "groups_view_details",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_DigimonDetails",
+      "target": "groups_hint",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Groups",
+      "target": "Groups_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Groups",
+      "target": "Groups_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Groups",
+      "target": "Groups_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Groups",
+      "target": "Groups_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Groups",
+      "target": "Groups_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Groups",
+      "target": "Groups_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Groups",
+      "target": "Groups_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Groups",
+      "target": "Groups_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Groups",
+      "target": "Groups_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Groups",
+      "target": "groups_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Groups",
+      "target": "groups_description",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Groups",
+      "target": "groups_gallery",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Groups",
+      "target": "groups_view_details",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Groups",
+      "target": "groups_hint",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Fusion",
+      "target": "Groups_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Fusion",
+      "target": "Groups_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Fusion",
+      "target": "Groups_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Fusion",
+      "target": "Groups_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Fusion",
+      "target": "Groups_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Fusion",
+      "target": "Groups_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Fusion",
+      "target": "Groups_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Fusion",
+      "target": "Groups_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Fusion",
+      "target": "Groups_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Fusion",
+      "target": "groups_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Fusion",
+      "target": "groups_description",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Fusion",
+      "target": "groups_gallery",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Fusion",
+      "target": "groups_view_details",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Fusion",
+      "target": "groups_hint",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Digivolution",
+      "target": "Groups_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Digivolution",
+      "target": "Groups_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Digivolution",
+      "target": "Groups_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Digivolution",
+      "target": "Groups_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Digivolution",
+      "target": "Groups_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Digivolution",
+      "target": "Groups_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Digivolution",
+      "target": "Groups_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Digivolution",
+      "target": "Groups_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Digivolution",
+      "target": "Groups_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Digivolution",
+      "target": "groups_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Digivolution",
+      "target": "groups_description",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Digivolution",
+      "target": "groups_gallery",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Digivolution",
+      "target": "groups_view_details",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_nav_Digivolution",
+      "target": "groups_hint",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_title",
+      "target": "Groups_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_title",
+      "target": "Groups_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_title",
+      "target": "Groups_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_title",
+      "target": "Groups_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_title",
+      "target": "Groups_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_title",
+      "target": "Groups_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_title",
+      "target": "Groups_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_title",
+      "target": "Groups_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_title",
+      "target": "Groups_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_title",
+      "target": "groups_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_title",
+      "target": "groups_description",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_title",
+      "target": "groups_gallery",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_title",
+      "target": "groups_view_details",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_title",
+      "target": "groups_hint",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_subtitle",
+      "target": "Groups_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_subtitle",
+      "target": "Groups_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_subtitle",
+      "target": "Groups_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_subtitle",
+      "target": "Groups_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_subtitle",
+      "target": "Groups_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_subtitle",
+      "target": "Groups_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_subtitle",
+      "target": "Groups_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_subtitle",
+      "target": "Groups_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_subtitle",
+      "target": "Groups_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_subtitle",
+      "target": "groups_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_subtitle",
+      "target": "groups_description",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_subtitle",
+      "target": "groups_gallery",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_subtitle",
+      "target": "groups_view_details",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_subtitle",
+      "target": "groups_hint",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_footer",
+      "target": "Groups_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_footer",
+      "target": "Groups_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_footer",
+      "target": "Groups_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_footer",
+      "target": "Groups_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_footer",
+      "target": "Groups_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_footer",
+      "target": "Groups_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_footer",
+      "target": "Groups_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_footer",
+      "target": "Groups_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_footer",
+      "target": "Groups_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_footer",
+      "target": "groups_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_footer",
+      "target": "groups_description",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_footer",
+      "target": "groups_gallery",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_footer",
+      "target": "groups_view_details",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_footer",
+      "target": "groups_hint",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_clear",
+      "target": "Groups_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_clear",
+      "target": "Groups_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_clear",
+      "target": "Groups_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_clear",
+      "target": "Groups_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_clear",
+      "target": "Groups_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_clear",
+      "target": "Groups_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_clear",
+      "target": "Groups_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_clear",
+      "target": "Groups_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_clear",
+      "target": "Groups_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_clear",
+      "target": "groups_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_clear",
+      "target": "groups_description",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_clear",
+      "target": "groups_gallery",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_clear",
+      "target": "groups_view_details",
+      "type": "NoFilter"
+    },
+    {
+      "source": "Groups_clear",
+      "target": "groups_hint",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_name",
+      "target": "Groups_brand",
+      "type": "DataFilter"
+    },
+    {
+      "source": "groups_name",
+      "target": "Groups_nav_Overview",
+      "type": "DataFilter"
+    },
+    {
+      "source": "groups_name",
+      "target": "Groups_nav_DigimonDetails",
+      "type": "DataFilter"
+    },
+    {
+      "source": "groups_name",
+      "target": "Groups_nav_Groups",
+      "type": "DataFilter"
+    },
+    {
+      "source": "groups_name",
+      "target": "Groups_nav_Fusion",
+      "type": "DataFilter"
+    },
+    {
+      "source": "groups_name",
+      "target": "Groups_nav_Digivolution",
+      "type": "DataFilter"
+    },
+    {
+      "source": "groups_name",
+      "target": "Groups_title",
+      "type": "DataFilter"
+    },
+    {
+      "source": "groups_name",
+      "target": "Groups_subtitle",
+      "type": "DataFilter"
+    },
+    {
+      "source": "groups_name",
+      "target": "Groups_footer",
+      "type": "DataFilter"
+    },
+    {
+      "source": "groups_name",
+      "target": "Groups_clear",
+      "type": "DataFilter"
+    },
+    {
+      "source": "groups_name",
+      "target": "groups_description",
+      "type": "DataFilter"
+    },
+    {
+      "source": "groups_name",
+      "target": "groups_gallery",
+      "type": "DataFilter"
+    },
+    {
+      "source": "groups_name",
+      "target": "groups_view_details",
+      "type": "DataFilter"
+    },
+    {
+      "source": "groups_name",
+      "target": "groups_hint",
+      "type": "DataFilter"
+    },
+    {
+      "source": "groups_description",
+      "target": "Groups_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_description",
+      "target": "Groups_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_description",
+      "target": "Groups_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_description",
+      "target": "Groups_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_description",
+      "target": "Groups_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_description",
+      "target": "Groups_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_description",
+      "target": "Groups_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_description",
+      "target": "Groups_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_description",
+      "target": "Groups_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_description",
+      "target": "Groups_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_description",
+      "target": "groups_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_description",
+      "target": "groups_gallery",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_description",
+      "target": "groups_view_details",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_description",
+      "target": "groups_hint",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_gallery",
+      "target": "Groups_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_gallery",
+      "target": "Groups_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_gallery",
+      "target": "Groups_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_gallery",
+      "target": "Groups_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_gallery",
+      "target": "Groups_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_gallery",
+      "target": "Groups_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_gallery",
+      "target": "Groups_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_gallery",
+      "target": "Groups_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_gallery",
+      "target": "Groups_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_gallery",
+      "target": "Groups_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_gallery",
+      "target": "groups_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_gallery",
+      "target": "groups_description",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_gallery",
+      "target": "groups_view_details",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_gallery",
+      "target": "groups_hint",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_view_details",
+      "target": "Groups_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_view_details",
+      "target": "Groups_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_view_details",
+      "target": "Groups_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_view_details",
+      "target": "Groups_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_view_details",
+      "target": "Groups_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_view_details",
+      "target": "Groups_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_view_details",
+      "target": "Groups_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_view_details",
+      "target": "Groups_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_view_details",
+      "target": "Groups_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_view_details",
+      "target": "Groups_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_view_details",
+      "target": "groups_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_view_details",
+      "target": "groups_description",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_view_details",
+      "target": "groups_gallery",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_view_details",
+      "target": "groups_hint",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_hint",
+      "target": "Groups_brand",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_hint",
+      "target": "Groups_nav_Overview",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_hint",
+      "target": "Groups_nav_DigimonDetails",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_hint",
+      "target": "Groups_nav_Groups",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_hint",
+      "target": "Groups_nav_Fusion",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_hint",
+      "target": "Groups_nav_Digivolution",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_hint",
+      "target": "Groups_title",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_hint",
+      "target": "Groups_subtitle",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_hint",
+      "target": "Groups_footer",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_hint",
+      "target": "Groups_clear",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_hint",
+      "target": "groups_name",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_hint",
+      "target": "groups_description",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_hint",
+      "target": "groups_gallery",
+      "type": "NoFilter"
+    },
+    {
+      "source": "groups_hint",
+      "target": "groups_view_details",
+      "type": "NoFilter"
+    }
+  ]
+}
