@@ -137,6 +137,11 @@ dinonaktifkan setelah 60 hari tanpa aktivitas:
 https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows
 
 1. Buat akun Cloudflare jika belum ada; siapkan Node.js/npm untuk deploy Wrangler.
+   Pada akun baru, buka **Workers & Pages** di dashboard setidaknya sekali untuk
+   menginisialisasi subdomain `workers.dev`. Jika Cloudflare meminta nama subdomain,
+   pilih nama yang tersedia. Tidak perlu membeli domain atau mengaktifkan URL
+   publik Worker. Tanpa inisialisasi ini, pemasangan cron dapat gagal dengan kode
+   10063 meskipun kode Worker sudah berhasil diunggah.
 2. Ubah `GITHUB_OWNER`, `GITHUB_REPO`, dan `GITHUB_BRANCH` di `wrangler.jsonc`.
 3. Di GitHub, buat fine-grained personal access token untuk **repositori ini saja**,
    dengan repository permission **Actions: Read and write**. Pilih masa berlaku
@@ -145,14 +150,23 @@ https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enab
 
 ```powershell
 Set-Location automation/scheduler
-npx wrangler login
-npx wrangler deploy
-npx wrangler secret put GITHUB_TOKEN
+# Windows: simpan OAuth di keychain; modul ini diperlukan oleh Wrangler.
+npm.cmd install -g @napi-rs/keyring@1.3.0
+npx.cmd --yes wrangler@4 login --use-keyring --scopes account:read user:read workers:write workers_scripts:write
+npx.cmd --yes wrangler@4 deploy
+npx.cmd --yes wrangler@4 secret put GITHUB_TOKEN
 ```
 
 Masukkan token hanya ketika diminta oleh perintah secret; jangan simpan di kode
 atau kirim ke chat. Penjadwal tidak memerlukan token untuk menulis isi repositori;
 workflow memakai GITHUB_TOKEN bawaan Actions untuk commit dataset.
+
+Alternatif tanpa memasukkan token di terminal: pilih Worker
+`digimon-dataset-scheduler` di Cloudflare > **Settings > Variables and Secrets >
+Add**, pilih tipe **Secret**, isi nama `GITHUB_TOKEN`, tempel token GitHub sebagai
+nilainya, lalu simpan/deploy. Nilai token tidak boleh dimasukkan sebagai variabel
+Plaintext atau dikirim lewat chat. Token hanya memerlukan akses Actions read/write
+untuk repositori `digimon-explorer`; izin Contents write tidak diperlukan.
 
 Jadwal contoh `17 2 1 6,12 *`: setiap **1 Juni dan 1 Desember, pukul 09.17 WIB**
 (02.17 UTC), selang enam bulan kalender. Jika diaktifkan Desember 2026 setelah
