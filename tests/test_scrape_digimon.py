@@ -6,7 +6,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from scrape_digimon import apply_trailmon_description, export_results, parse_species
+from scripts.scrape_digimon import apply_trailmon_description, export_results, parse_species
 
 
 # Deliberately mix bare lead text, citations, collapsed fields, nested attacks,

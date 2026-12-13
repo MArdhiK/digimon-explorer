@@ -9,7 +9,7 @@ import tempfile
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
-from scraper_state import ARCHIVE, FOLDERS, pack, restore
+from scripts.scraper_state import ARCHIVE, FOLDERS, pack, restore
 
 ROOT = Path(__file__).resolve().parent
 
@@ -52,21 +52,21 @@ def run(root, *, snapshot=False, publish=False, full=False):
     # Work only in a disposable copy; replace the baseline after successful validation.
     stage = Path(tempfile.mkdtemp(prefix="run-", dir=runs))
     print("Workspace:", stage, flush=True)
-    for source in root.glob("*.py"):
-        shutil.copy2(source, stage / source.name)
+    shutil.copy2(root / "refresh_dataset.py", stage / "refresh_dataset.py")
+    shutil.copytree(root / "scripts", stage / "scripts", ignore=shutil.ignore_patterns("__pycache__"))
     shutil.copy2(root / "data_corrections.csv", stage / "data_corrections.csv")
     if (root / "powerbi_data").exists():
         shutil.copytree(root / "powerbi_data", stage / "powerbi_data")
 
     def command(*args):
-        subprocess.run([sys.executable, "-X", "utf8", *args], cwd=stage, check=True)
+        subprocess.run([sys.executable, "-X", "utf8", "-m", "scripts." + args[0], *args[1:]], cwd=stage, check=True)
 
     if snapshot:
         if (root / ARCHIVE).is_file():
             restore(stage, root / ARCHIVE)
-            command("scrape_digimon.py", "--all", "--offline", "--output", "full_output")
-            command("scrape_groups.py", "--offline")
-            command("scrape_digifuse.py", "--offline")
+            command("scrape_digimon", "--all", "--offline", "--output", "full_output")
+            command("scrape_groups", "--offline")
+            command("scrape_digifuse", "--offline")
         else:
             for folder in FOLDERS:
                 shutil.copytree(root / folder, stage / folder)
@@ -74,9 +74,9 @@ def run(root, *, snapshot=False, publish=False, full=False):
         if not full:
             restore(stage, root / ARCHIVE)
         options = [] if full else ["--incremental"]
-        command("scrape_digimon.py", "--all", "--output", "full_output", *options)
-        command("scrape_groups.py", *options)
-        command("scrape_digifuse.py", *options)
+        command("scrape_digimon", "--all", "--output", "full_output", *options)
+        command("scrape_groups", *options)
+        command("scrape_digifuse", *options)
 
     for filename, error_key in (
         ("full_output/field_report.json", "errors"),
@@ -90,8 +90,8 @@ def run(root, *, snapshot=False, publish=False, full=False):
             else:
                 raise ValueError("Source failures require review: " + filename)
     # DigiFuse's CLI also rejects parser warnings in a live run.
-    command("prepare_powerbi.py")
-    command("build_powerbi_report.py", "--data-only")
+    command("prepare_powerbi")
+    command("build_powerbi_report", "--data-only")
     return finish(root, stage, snapshot=snapshot, publish=publish, full=full)
 
 

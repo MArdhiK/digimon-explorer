@@ -25,7 +25,7 @@ jobs:
       - name: Install dependencies
         run: python -m pip install -r requirements.txt
       - name: Check pipeline safeguards
-        run: python -m unittest test_refresh_dataset test_incremental_wiki -v
+        run: python -m unittest tests.test_refresh_dataset tests.test_incremental_wiki -v
       - name: Scrape, prepare, and validate
         run: python -u refresh_dataset.py --publish
       - name: Commit validated dataset

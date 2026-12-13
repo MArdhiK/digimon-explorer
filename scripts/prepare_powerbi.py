@@ -15,7 +15,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlparse
 
 from bs4 import BeautifulSoup, SoupStrainer
-from data_quality import corrections, version_changes, commit_history, sample_validation
+from scripts.data_quality import corrections, version_changes, commit_history, sample_validation
 
 
 def clean(value):
@@ -441,7 +441,7 @@ def build(root, output, path_stages=6, path_limit=250000):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parent)
+    parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
     parser.add_argument("--output", type=Path, default=Path("powerbi_data"))
     parser.add_argument("--path-stages", type=int, default=6)
     parser.add_argument("--path-limit", type=int, default=250000)

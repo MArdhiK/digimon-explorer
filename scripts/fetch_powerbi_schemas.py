@@ -33,7 +33,7 @@ def references(value):
 
 def fetch(output):
     queue, done = [ROOT + path for path in SCHEMAS], set()
-    project = Path(__file__).resolve().parent / "powerbi_report"
+    project = Path(__file__).resolve().parents[1] / "powerbi_report"
     for path in project.rglob("*"):
         if path.is_file() and path.suffix in {".json", ".pbip", ".pbir", ".pbism"} and ".pbi" not in path.parts:
             data = json.loads(path.read_text(encoding="utf-8-sig"))
@@ -69,4 +69,4 @@ def fetch(output):
 
 
 if __name__ == "__main__":
-    fetch(Path(__file__).resolve().parent / "powerbi_schemas")
+    fetch(Path(__file__).resolve().parents[1] / "powerbi_schemas")

@@ -3,7 +3,7 @@ import unittest
 from collections import defaultdict
 from pathlib import Path
 
-from cached_relationship_evidence import CachedEvidence, related_forms, enrich_recipes
+from scripts.cached_relationship_evidence import CachedEvidence, related_forms, enrich_recipes
 
 
 class CachedEvidenceTests(unittest.TestCase):

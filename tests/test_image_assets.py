@@ -5,7 +5,7 @@ from pathlib import Path
 
 try:
     from PIL import Image
-    from prepare_image_assets import prepare
+    from scripts.prepare_image_assets import prepare
 except ModuleNotFoundError:
     Image = None
 

@@ -5,13 +5,13 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from prepare_powerbi import build, Resolver, evolution_paths
+from scripts.prepare_powerbi import build, Resolver, evolution_paths
 
 
 class PreparePowerBITests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.root = Path(__file__).resolve().parent
+        cls.root = Path(__file__).resolve().parents[1]
         cls.temp = tempfile.TemporaryDirectory()
         cls.out = Path(cls.temp.name)
         cls.report = build(cls.root, cls.out)

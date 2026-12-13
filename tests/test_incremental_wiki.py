@@ -8,10 +8,10 @@ from pathlib import Path
 from unittest.mock import Mock, patch
 
 from PIL import Image
-from incremental_wiki import article_path, check_pages
-from scrape_digimon import WikiClient, main
-from scraper_state import pack, restore
-from prepare_powerbi import Resolver
+from scripts.incremental_wiki import article_path, check_pages
+from scripts.scrape_digimon import WikiClient, main
+from scripts.scraper_state import pack, restore
+from scripts.prepare_powerbi import Resolver
 
 
 class IncrementalTests(unittest.TestCase):
@@ -128,7 +128,7 @@ class IncrementalTests(unittest.TestCase):
                     "attacks": [], "main_image_url": "", "main_image_path": "",
                     "image_status": "missing", "source_url": "https://example.com/Agumon", "warnings": []}
         (self.root / "records.json").write_text(json.dumps([previous]))
-        with patch("sys.argv", ["scrape_digimon.py", "--pages", "Agumon", "--offline", "--output", str(self.root)]), patch("scrape_digimon.parse_species", side_effect=AssertionError("Unexpected parse")):
+        with patch("sys.argv", ["scrape_digimon.py", "--pages", "Agumon", "--offline", "--output", str(self.root)]), patch("scripts.scrape_digimon.parse_species", side_effect=AssertionError("Unexpected parse")):
             self.assertEqual(main(), 0)
         saved = json.loads((self.root / "records.json").read_text(encoding="utf-8"))
         self.assertEqual(saved[0]["description"], "retained description")

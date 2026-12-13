@@ -15,10 +15,10 @@ from collections import defaultdict
 from pathlib import Path
 
 from PIL import Image
-from fusion_report_data import canonical_recipes
-from cached_relationship_evidence import CachedEvidence, related_forms, enrich_recipes
+from scripts.fusion_report_data import canonical_recipes
+from scripts.cached_relationship_evidence import CachedEvidence, related_forms, enrich_recipes
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "powerbi_report"
 SCHEMA = "https://developer.microsoft.com/json-schemas/"
 NAVY, PANEL, CYAN, WHITE, MUTED = "#0B1424", "#142238", "#31D6E5", "#EDF4FC", "#B6C6D8"
@@ -122,7 +122,7 @@ def slicer(name, table, column, x, y, w, title, default=None, sync=False):
 
 def gallery(name, x, y, w, h, title):
     v = visual(name, "advancedSlicerVisual", x, y, w, h, title, "Profiles", ["Name"])
-    v["visual"]["objects"] = deepcopy(json.loads((ROOT / "powerbi_gallery_template.json").read_text(encoding="utf-8")))
+    v["visual"]["objects"] = deepcopy(json.loads((ROOT / "scripts/templates/powerbi_gallery_template.json").read_text(encoding="utf-8")))
     v["visual"]["objects"]["selection"] = obj(singleSelect=literal(True))
     v["visual"]["syncGroup"] = {"groupName": "SelectedProfile", "fieldChanges": False, "filterChanges": True}
     v["visual"]["visualContainerObjects"]["padding"] = obj(top=literal(8), bottom=literal(8), left=literal(8), right=literal(8))

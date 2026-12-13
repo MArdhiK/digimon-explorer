@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from scrape_groups import export_groups, extract_members, parse_group
+from scripts.scrape_groups import export_groups, extract_members, parse_group
 from bs4 import BeautifulSoup
 
 

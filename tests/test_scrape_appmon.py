@@ -2,9 +2,9 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from scrape_appmon import CATEGORY, EXCLUDED, discover
-from scrape_digimon import parse_species
-from test_scrape_digimon import HTML
+from scripts.scrape_appmon import CATEGORY, EXCLUDED, discover
+from scripts.scrape_digimon import parse_species
+from tests.test_scrape_digimon import HTML
 
 
 class AppmonTests(unittest.TestCase):

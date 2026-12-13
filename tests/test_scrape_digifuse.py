@@ -1,6 +1,6 @@
 import unittest
 
-from scrape_digifuse import parse_chart
+from scripts.scrape_digifuse import parse_chart
 
 
 class RecipeParsingTests(unittest.TestCase):

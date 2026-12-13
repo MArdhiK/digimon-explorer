@@ -15,7 +15,8 @@ Preview files retain scraper lookup filenames; their image format may differ
 from the filename extension. Pillow reads their actual format from the header.
 For existing species, previews are copied from the already prepared report.
 
-Do not edit ZIP entries by hand. Use `python scraper_state.py --seed` to create
+Do not edit ZIP entries by hand. Use `python -m scripts.scraper_state --seed` to create
 a baseline from saved local source folders, or let a successful refresh replace
-it. Failed runs must not replace the published baseline. See AUTOMATION_GUIDE.md
-in the repository root for source coverage and operational limitations.
+it. Failed runs must not replace the published baseline. See the
+[automation guide](../docs/AUTOMATION_GUIDE.md) for source coverage and operational
+limitations.

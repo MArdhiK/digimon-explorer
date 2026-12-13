@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 import argparse
-from incremental_wiki import check_pages, save_stats
+from scripts.incremental_wiki import check_pages, save_stats
 import csv
 import json
 import re
@@ -12,8 +12,8 @@ from urllib.parse import unquote, urlparse
 
 from bs4 import BeautifulSoup
 
-from scrape_digimon import WikiClient, clean_fragment, text
-from scrape_groups import normalize, page_url
+from scripts.scrape_digimon import WikiClient, clean_fragment, text
+from scripts.scrape_groups import normalize, page_url
 
 
 def cell_entries(cell):

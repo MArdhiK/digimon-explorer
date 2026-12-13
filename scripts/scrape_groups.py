@@ -1,12 +1,12 @@
 """Scrape group descriptions, explicit membership lists, and main images.
 
-Run: python -X utf8 scrape_groups.py
+Run: python -X utf8 -m scripts.scrape_groups
 The species CSV is read for comparison only; it is never changed.
 """
 
 from __future__ import annotations
 
-from incremental_wiki import check_pages, save_stats
+from scripts.incremental_wiki import check_pages, save_stats
 
 import argparse
 import csv
@@ -23,7 +23,7 @@ from urllib.parse import quote, unquote, urlparse
 import requests
 from bs4 import BeautifulSoup, Tag
 
-from scrape_digimon import BASE_URL, WikiClient, clean_fragment, field_key, opening_description, text
+from scripts.scrape_digimon import BASE_URL, WikiClient, clean_fragment, field_key, opening_description, text
 
 
 def normalize(value: str) -> str:

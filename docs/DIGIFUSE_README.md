@@ -46,15 +46,15 @@ as complete data. `cache/` retains wiki API snapshots for repeatable offline use
 ## Refresh and validation
 
 ```powershell
-python -X utf8 scrape_digifuse.py
-python -X utf8 scrape_digifuse.py --offline
-python -X utf8 -m unittest test_scrape_digifuse -v
+python -X utf8 -m scripts.scrape_digifuse
+python -X utf8 -m scripts.scrape_digifuse --offline
+python -X utf8 -m unittest tests.test_scrape_digifuse -v
 ```
 
 Existing cached pages are reused. For fresh content, use a new output directory:
 
 ```powershell
-python -X utf8 scrape_digifuse.py --output digifuse_fresh
+python -X utf8 -m scripts.scrape_digifuse --output digifuse_fresh
 ```
 
 Requests are sequential and at least 1.5 seconds apart. Failed pages can be

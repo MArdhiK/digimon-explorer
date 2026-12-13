@@ -36,9 +36,9 @@ attack section. The six unreleased pages are excluded. Oujamon's source heading 
 are included in the export.
 
 ```powershell
-python -X utf8 scrape_appmon.py
-python -X utf8 scrape_appmon.py --offline
-python -X utf8 -m unittest test_scrape_appmon test_scrape_digimon -v
+python -X utf8 -m scripts.scrape_appmon
+python -X utf8 -m scripts.scrape_appmon --offline
+python -X utf8 -m unittest tests.test_scrape_appmon tests.test_scrape_digimon -v
 ```
 
 Reruns reuse cached articles and downloaded images, retrying failures. For a

@@ -6,7 +6,7 @@ import hashlib
 import json
 from pathlib import Path
 
-from scrape_digimon import WikiClient, export_results, parse_species
+from scripts.scrape_digimon import WikiClient, export_results, parse_species
 
 CATEGORY = 'Category:Appmon species'
 EXCLUDED = {'debut', 'buddies', 'buddy', 'voice actors', 'voice actor', 'voice actor(s)', 'other names', 'other name', 'gallery'}

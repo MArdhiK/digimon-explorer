@@ -3,10 +3,10 @@
 Jalankan dari folder proyek:
 
 ```powershell
-.\.venv\Scripts\python.exe -X utf8 prepare_powerbi.py
+.\.venv\Scripts\python.exe -X utf8 -m scripts.prepare_powerbi
 # Opsional: ubah jumlah pilihan bertahap (2 sampai 10):
-.\.venv\Scripts\python.exe -X utf8 prepare_powerbi.py --path-stages 6
-.\.venv\Scripts\python.exe -X utf8 -m unittest test_prepare_powerbi -v
+.\.venv\Scripts\python.exe -X utf8 -m scripts.prepare_powerbi --path-stages 6
+.\.venv\Scripts\python.exe -X utf8 -m unittest tests.test_prepare_powerbi -v
 ```
 
 Hasil disimpan di `powerbi_data/`. Script bekerja offline dari snapshot yang
@@ -201,9 +201,9 @@ menyediakan salinan PNG, tanpa mengganti gambar mentah:
 
 ```powershell
 # Memerlukan Pillow; Python sistem pada lingkungan ini sudah menyediakannya.
-python -X utf8 prepare_image_assets.py
+python -X utf8 -m scripts.prepare_image_assets
 # Setelah manifest gambar selesai, gabungkan manifest ke dataset:
-.\.venv\Scripts\python.exe -X utf8 prepare_powerbi.py
+.\.venv\Scripts\python.exe -X utf8 -m scripts.prepare_powerbi
 ```
 
 Paket `powerbi_assets/` memakai nama ID stabil seperti `D2886.png`. Manifest
@@ -230,8 +230,8 @@ Rujukan: [Persyaratan gambar Power BI](https://learn.microsoft.com/en-us/power-b
 ## Pemeriksaan tambahan
 
 ```powershell
-.\.venv\Scripts\python.exe -X utf8 -m unittest test_prepare_powerbi test_data_quality -v
-python -X utf8 -m unittest test_image_assets -v
+.\.venv\Scripts\python.exe -X utf8 -m unittest tests.test_prepare_powerbi tests.test_data_quality -v
+python -X utf8 -m unittest tests.test_image_assets -v
 ```
 
 SampleValidation memeriksa contoh Agumon, Gabumon, Greymon, WarGreymon,

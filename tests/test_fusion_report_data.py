@@ -2,12 +2,12 @@ import csv
 import unittest
 from pathlib import Path
 
-from fusion_report_data import canonical_recipes, RECOVERED_LABEL_NOTE
+from scripts.fusion_report_data import canonical_recipes, RECOVERED_LABEL_NOTE
 
 
 class RecipeGroupingTests(unittest.TestCase):
     def real_data(self):
-        root = Path(__file__).resolve().parent / "powerbi_data"
+        root = Path(__file__).resolve().parents[1] / "powerbi_data"
         def read(name):
             with (root / (name + ".csv")).open(encoding="utf-8-sig", newline="") as stream:
                 return list(csv.DictReader(stream))

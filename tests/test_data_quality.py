@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from data_quality import corrections, snapshot, compare, version_changes, commit_history
+from scripts.data_quality import corrections, snapshot, compare, version_changes, commit_history
 
 
 class QualityTests(unittest.TestCase):

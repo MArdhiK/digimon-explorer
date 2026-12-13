@@ -7,7 +7,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 from bs4 import BeautifulSoup
-from scrape_digimon import field_key, field_values
+from scripts.scrape_digimon import field_key, field_values
 
 
 def page_key(url):

@@ -1,16 +1,16 @@
 # DigimonWiki groups scraper
 
-`scrape_groups.py` scrapes every direct article entry in
+`scripts/scrape_groups.py` scrapes every direct article entry in
 [Category:Groups](https://digimon.fandom.com/wiki/Category:Groups), using the same
 public wiki API and dependencies as the species scraper. The source category
 currently contains 72 entries, including redirects and family categories.
 
 ## Run
 
-After the setup in [README.md](README.md), run:
+After the setup in [README.md](../README.md), run:
 
 ```powershell
-.\.venv\Scripts\python.exe -X utf8 scrape_groups.py
+.\.venv\Scripts\python.exe -X utf8 -m scripts.scrape_groups
 ```
 
 This reads **`full_output/digimon.csv`** and its `cache/category.json` to compare
@@ -19,13 +19,13 @@ The matching category cache is required to distinguish species missing from the
 CSV from pages outside the species category. Use a different input if needed:
 
 ```powershell
-.\.venv\Scripts\python.exe -X utf8 scrape_groups.py --species-csv full_output/digimon.csv --output groups_output
+.\.venv\Scripts\python.exe -X utf8 -m scripts.scrape_groups --species-csv full_output/digimon.csv --output groups_output
 
 # First five group entries only, in a separate folder:
-.\.venv\Scripts\python.exe -X utf8 scrape_groups.py --limit 5 --output groups_sample
+.\.venv\Scripts\python.exe -X utf8 -m scripts.scrape_groups --limit 5 --output groups_sample
 
 # Rebuild from cached pages, member resolutions and images without network:
-.\.venv\Scripts\python.exe -X utf8 scrape_groups.py --offline
+.\.venv\Scripts\python.exe -X utf8 -m scripts.scrape_groups --offline
 
 # All parser/comparison regression tests:
 .\.venv\Scripts\python.exe -m unittest -v

@@ -1,7 +1,7 @@
 """Download DigimonWiki species data and images, then export a wide CSV.
 
-Start with: python scrape_digimon.py
-Full category: python scrape_digimon.py --all
+Start with: python -m scripts.scrape_digimon
+Full category: python -m scripts.scrape_digimon --all
 
 We use MediaWiki's public API because regular article URLs returned HTTP 403
 during inspection. No account, Firecrawl subscription, browser, or LLM is needed.
@@ -23,7 +23,7 @@ from pathlib import Path
 from urllib.parse import quote, unquote, urljoin, urlparse
 
 import requests
-from incremental_wiki import check_pages, save_stats
+from scripts.incremental_wiki import check_pages, save_stats
 from bs4 import BeautifulSoup, NavigableString, Tag
 
 BASE_URL = "https://digimon.fandom.com"

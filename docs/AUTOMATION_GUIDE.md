@@ -38,7 +38,7 @@ jika sumber berubah, tinjau bukti dan perbarui aturan sebelum menjalankan ulang.
 ## 1. Periksa hasil lokal
 
 ```powershell
-.\.venv\Scripts\python.exe -m unittest test_refresh_dataset test_incremental_wiki -v
+.\.venv\Scripts\python.exe -m unittest tests.test_refresh_dataset tests.test_incremental_wiki -v
 # Latihan offline, tidak mengganti dataset aktif:
 .\.venv\Scripts\python.exe -u refresh_dataset.py --from-snapshot
 ```
@@ -96,7 +96,7 @@ publikasi dihentikan agar paket dapat dipecah terlebih dahulu.
 Untuk membuat baseline awal dari raw data lokal (sudah dilakukan pada proyek ini):
 
 ```powershell
-.\.venv\Scripts\python.exe scraper_state.py --seed
+.\.venv\Scripts\python.exe -m scripts.scraper_state --seed
 ```
 
 Untuk audit yang memang memerlukan unduhan ulang seluruh sumber:

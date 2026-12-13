@@ -54,6 +54,8 @@ class RefreshValidationTests(unittest.TestCase):
     def test_failed_scrape_preserves_published_data(self):
         root = Path(self.temp.name)
         (root / "data_corrections.csv").write_text("header\n")
+        (root / "refresh_dataset.py").write_text("# fixture runner\n")
+        (root / "scripts").mkdir()
         published = root / "powerbi_data"
         published.mkdir()
         sentinel = published / "Digimon.csv"

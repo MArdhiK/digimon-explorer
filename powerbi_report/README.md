@@ -77,7 +77,7 @@ one medium. The filter applies to complete materialized paths; a valid shorter
 prefix may be absent when its later continuation has requirement notes.
 
 Only saved raw data and cached HTML were used for this revision. No scraping or
-external source verification was performed. cached_relationship_evidence.py
+external source verification was performed. scripts/cached_relationship_evidence.py
 recovers each infobox entry's footnotes and resolves saved DigiFuse reference
 fragments. Citation titles are used as recorded context; no missing conditions
 are inferred. A recovered citation is evidence, not verification of a playable
@@ -114,8 +114,8 @@ the report definition and its prepared CSV files; Desktop does not automatically
 reload external changes. Desktop-authored changes should be backed up first.
 
 ```powershell
-python -X utf8 build_powerbi_report.py
-.\.venv\Scripts\python.exe -X utf8 validate_powerbi_report.py
+python -X utf8 -m scripts.build_powerbi_report
+.\.venv\Scripts\python.exe -X utf8 -m scripts.validate_powerbi_report
 ```
 
 For layout-only work with unchanged images, `--reuse-thumbnails` reuses previously
