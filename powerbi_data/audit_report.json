@@ -5,9 +5,9 @@
   },
   "dataset_version": {
     "baseline": false,
-    "change_count": 2179,
-    "current_version": "07142afb04c22cb7b839e45c573620a314f2babedc1a4c48ad91c31f8f1fe4ca",
-    "previous_version": "b910d0eeed929b0527caea332c6119458b14e8a87a84a7cd12a0cf574bb077f1"
+    "change_count": 535,
+    "current_version": "3d8945fac23466a0916947d58b2bc87d5e6df29bf2f45f03c510c97825375504",
+    "previous_version": "07142afb04c22cb7b839e45c573620a314f2babedc1a4c48ad91c31f8f1fe4ca"
   },
   "fusion_status_counts": {
     "matched": 407,
@@ -52,7 +52,7 @@
     "AliasEvidence": 534,
     "AppliedCorrection": 1,
     "ConditionalEvolution": 219,
-    "DatasetChanges": 2179,
+    "DatasetChanges": 535,
     "Digimon": 1605,
     "DigimonAttack": 5094,
     "DigimonGroup": 3314,
